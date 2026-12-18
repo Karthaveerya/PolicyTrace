@@ -1,0 +1,10 @@
+[
+  {"question":"Which committee recommended monthly arsenic tests for village wells?", "ids":["river.md:L6-L6"], "committee":"River Committee"},
+  {"question":"What did Delta recommend for flood warnings?", "ids":["delta.md:L3-L3"], "committee":"Delta Committee"},
+  {"question":"Who recommended printed maps?", "ids":["river.md:L9-L9"], "committee":"River Committee"},
+  {"question":"Who proposed quarterly lead tests?", "ids":["delta.md:L6-L6"], "committee":"Delta Committee"},
+  {"question":"Which committee recommended local languages for evacuation notices?", "ids":["delta.md:L9-L9"], "committee":"Delta Committee"},
+  {"question":"What reservoir alerts were recommended?", "ids":["river.md:L3-L3","delta.md:L3-L3"]},
+  {"question":"Who proposed solar subsidies?", "ids":[]},
+  {"question":"What did River recommend for airport funding?", "ids":[]}
+]
