@@ -1,0 +1,762 @@
+[
+  {
+    "source": "118srpt291",
+    "anchor": "PREPARED for AI",
+    "question": "Who introduced S. 4495?",
+    "answers": [
+      "Gary Peters"
+    ]
+  },
+  {
+    "source": "118srpt291",
+    "anchor": "original cosponsor",
+    "question": "Who was the original cosponsor of the PREPARED for AI Act?",
+    "answers": [
+      "Thomas Tillis"
+    ]
+  },
+  {
+    "source": "118srpt291",
+    "anchor": "original cosponsor",
+    "question": "When was the PREPARED for AI Act introduced?",
+    "answers": [
+      "June 11, 2024"
+    ]
+  },
+  {
+    "source": "118srpt291",
+    "anchor": "brief Congress",
+    "question": "Under S. 4495 how long after enactment must OMB brief Congress on implementation?",
+    "answers": [
+      "180 days"
+    ]
+  },
+  {
+    "source": "118srpt291",
+    "anchor": "AI Governance Board",
+    "question": "Which board must CFO Act agencies establish under PREPARED for AI?",
+    "answers": [
+      "AI Governance Board"
+    ]
+  },
+  {
+    "source": "118srpt291",
+    "anchor": "led by",
+    "question": "Who leads an agency's AI Governance Board under the PREPARED proposal?",
+    "answers": [
+      "deputy head and CAIO"
+    ]
+  },
+  {
+    "source": "118srpt291",
+    "anchor": "before procuring",
+    "question": "Within what period must PREPARED officials and bodies be in place before procuring AI?",
+    "answers": [
+      "120 days"
+    ]
+  },
+  {
+    "source": "118srpt291",
+    "anchor": "risk evaluation",
+    "question": "What is the PREPARED deadline to develop risk evaluation processes for high-risk use?",
+    "answers": [
+      "180 days"
+    ]
+  },
+  {
+    "source": "118srpt291",
+    "anchor": "already in use",
+    "question": "How long does PREPARED allow for compliance for AI already in use?",
+    "answers": [
+      "270 days"
+    ]
+  },
+  {
+    "source": "118srpt291",
+    "anchor": "commercial technology",
+    "question": "What is the maximum amount for the three-phase commercial technology pilot?",
+    "answers": [
+      "$25 million"
+    ]
+  },
+  {
+    "source": "118srpt291",
+    "anchor": "commercial technology",
+    "question": "How many phases does the voluntary commercial technology pilot have?",
+    "answers": [
+      "three"
+    ]
+  },
+  {
+    "source": "118srpt291",
+    "anchor": "follow-on contracts",
+    "question": "What is the limit for the research and development project pilot under section 11?",
+    "answers": [
+      "$10 million"
+    ]
+  },
+  {
+    "source": "118srpt291",
+    "anchor": "contracts to be reported",
+    "question": "Which system receives contract reports under the research and development pilot?",
+    "answers": [
+      "Federal Procurement Data System"
+    ]
+  },
+  {
+    "source": "118srpt291",
+    "anchor": "FAR updates",
+    "question": "How many years after FAR updates does the PREPARED test authority sunset?",
+    "answers": [
+      "5 years"
+    ]
+  },
+  {
+    "source": "118srpt291",
+    "anchor": "obstacles encountered",
+    "question": "Which council receives reports on AI testing obstacles from agency CAIOs?",
+    "answers": [
+      "CAIO Council"
+    ]
+  },
+  {
+    "source": "118srpt291",
+    "anchor": "inaccurate translation",
+    "question": "What language did the Afghan refugee in the translation example speak?",
+    "answers": [
+      "Pashto"
+    ]
+  },
+  {
+    "source": "117srpt270",
+    "anchor": "introduced S",
+    "question": "Who introduced S. 1353?",
+    "answers": [
+      "Gary Peters"
+    ]
+  },
+  {
+    "source": "117srpt270",
+    "anchor": "introduced S",
+    "question": "When was S. 1353 introduced?",
+    "answers": [
+      "April 22, 2021"
+    ]
+  },
+  {
+    "source": "117srpt270",
+    "anchor": "joined as a cosponsor",
+    "question": "Which senator joined the Advancing American AI Act as a cosponsor?",
+    "answers": [
+      "Rob Portman"
+    ]
+  },
+  {
+    "source": "117srpt270",
+    "anchor": "joined as a cosponsor",
+    "question": "On what date did Portman join S. 1353?",
+    "answers": [
+      "May 12, 2021"
+    ]
+  },
+  {
+    "source": "117srpt270",
+    "anchor": "policies for use",
+    "question": "How much time does DHS have to issue AI use policies under S. 1353?",
+    "answers": [
+      "180 days"
+    ]
+  },
+  {
+    "source": "117srpt270",
+    "anchor": "training and investments",
+    "question": "Who assesses training and investments needed for DHS employees to understand AI?",
+    "answers": [
+      "DHS Inspector General"
+    ]
+  },
+  {
+    "source": "117srpt270",
+    "anchor": "appropriate congressional",
+    "question": "Within how many days is the S. 1353 strategy briefing to congressional committees due?",
+    "answers": [
+      "90 days"
+    ]
+  },
+  {
+    "source": "117srpt270",
+    "anchor": "inventories available",
+    "question": "How soon after enactment must agencies prepare public inventories under S. 1353?",
+    "answers": [
+      "60 days"
+    ]
+  },
+  {
+    "source": "117srpt270",
+    "anchor": "maintained continuously",
+    "question": "For how long must the Advancing American AI inventories be maintained?",
+    "answers": [
+      "five years"
+    ]
+  },
+  {
+    "source": "117srpt270",
+    "anchor": "new use cases",
+    "question": "How many new use cases must OMB pilot for modernization under S. 1353?",
+    "answers": [
+      "four"
+    ]
+  },
+  {
+    "source": "117srpt270",
+    "anchor": "siloed",
+    "question": "What is the deadline for pilots linking siloed data sources?",
+    "answers": [
+      "270 days"
+    ]
+  },
+  {
+    "source": "117srpt270",
+    "anchor": "predictive logistics",
+    "question": "What disaster-related application illustrates predictive logistics?",
+    "answers": [
+      "disaster response"
+    ]
+  },
+  {
+    "source": "117srpt270",
+    "anchor": "manual scrubbing",
+    "question": "How long do agencies have to establish capabilities replacing manual data scrubbing in the four pilots?",
+    "answers": [
+      "three years"
+    ]
+  },
+  {
+    "source": "117srpt270",
+    "anchor": "commercial solutions opening",
+    "question": "Through which year would S. 1353 extend commercial solutions opening procedures?",
+    "answers": [
+      "2027"
+    ]
+  },
+  {
+    "source": "117srpt270",
+    "anchor": "dollar threshold",
+    "question": "What higher dollar threshold does section 7 of Advancing American AI propose?",
+    "answers": [
+      "$25 million"
+    ]
+  },
+  {
+    "source": "117srpt270",
+    "anchor": "other transaction authority",
+    "question": "Through which year does S. 1353 extend DHS other transaction authority?",
+    "answers": [
+      "2024"
+    ]
+  },
+  {
+    "source": "119hrpt887",
+    "anchor": "introduced H.R. 9381",
+    "question": "Who introduced the AWARE Act?",
+    "answers": [
+      "Tim Walberg"
+    ]
+  },
+  {
+    "source": "119hrpt887",
+    "anchor": "introduced H.R. 9381",
+    "question": "When was the AWARE Act introduced?",
+    "answers": [
+      "June 22, 2026"
+    ]
+  },
+  {
+    "source": "119hrpt887",
+    "anchor": "legislative session",
+    "question": "When did the committee consider H.R. 9381 in legislative session?",
+    "answers": [
+      "June 25, 2026"
+    ]
+  },
+  {
+    "source": "119hrpt887",
+    "anchor": "recorded vote",
+    "question": "What was the recorded committee vote on H.R. 9381?",
+    "answers": [
+      "19-14"
+    ]
+  },
+  {
+    "source": "119hrpt887",
+    "anchor": "technical changes",
+    "question": "How was the Walberg substitute making technical changes adopted?",
+    "answers": [
+      "voice vote"
+    ]
+  },
+  {
+    "source": "119hrpt887",
+    "anchor": "18 months",
+    "question": "Which agency collects workplace AI statistics under AWARE?",
+    "answers": [
+      "Bureau of Labor Statistics"
+    ]
+  },
+  {
+    "source": "119hrpt887",
+    "anchor": "initial collection",
+    "question": "What is the deadline for initial collection of workplace AI statistics?",
+    "answers": [
+      "18 months"
+    ]
+  },
+  {
+    "source": "119hrpt887",
+    "anchor": "Current Population Survey",
+    "question": "Who conducts the Current Population Survey for BLS?",
+    "answers": [
+      "U.S. Census Bureau"
+    ]
+  },
+  {
+    "source": "119hrpt887",
+    "anchor": "current population survey",
+    "question": "What record-low response rate was reported for the Current Population Survey in March 2026?",
+    "answers": [
+      "63.9 percent"
+    ]
+  },
+  {
+    "source": "119hrpt887",
+    "anchor": "record-low",
+    "question": "When was a record low response recorded for the Current Population Survey?",
+    "answers": [
+      "March 2026"
+    ]
+  },
+  {
+    "source": "119hrpt887",
+    "anchor": "FY 2027 budget request",
+    "question": "How large was the proposed FY 2027 BLS budget cut?",
+    "answers": [
+      "$40.5 million"
+    ]
+  },
+  {
+    "source": "119hrpt887",
+    "anchor": "BLS's budget",
+    "question": "To what amount would the FY 2027 request reduce BLS funding?",
+    "answers": [
+      "$668.0 million"
+    ]
+  },
+  {
+    "source": "119hrpt887",
+    "anchor": "task classification",
+    "question": "Which survey was proposed as a foundation for a comprehensive task classification system?",
+    "answers": [
+      "Occupational Requirements Survey"
+    ]
+  },
+  {
+    "source": "119hrpt887",
+    "anchor": "firm-side",
+    "question": "Which survey besides the Annual Business Survey was cited for firm-side measurement?",
+    "answers": [
+      "Business Trends and Outlook Survey"
+    ]
+  },
+  {
+    "source": "119hrpt887",
+    "anchor": "AI Action Plan",
+    "question": "How long did EO 14179 allow for the national AI Action Plan?",
+    "answers": [
+      "180 days"
+    ]
+  },
+  {
+    "source": "119hrpt887",
+    "anchor": "Removing Barriers",
+    "question": "What is the executive order number for Removing Barriers to American Leadership in Artificial Intelligence?",
+    "answers": [
+      "14179"
+    ]
+  },
+  {
+    "source": "119hrpt503",
+    "anchor": "was introduced",
+    "question": "When was H.R. 3679 introduced?",
+    "answers": [
+      "June 3, 2025"
+    ]
+  },
+  {
+    "source": "119hrpt503",
+    "anchor": "was introduced",
+    "question": "Who introduced the Small Business Artificial Intelligence Advancement Act in 2025?",
+    "answers": [
+      "Collins"
+    ]
+  },
+  {
+    "source": "119hrpt503",
+    "anchor": "met to consider",
+    "question": "When did the Science committee meet to consider H.R. 3679?",
+    "answers": [
+      "June 11, 2025"
+    ]
+  },
+  {
+    "source": "119hrpt503",
+    "anchor": "moved that",
+    "question": "Which chairman moved to report H.R. 3679 favorably?",
+    "answers": [
+      "Babin"
+    ]
+  },
+  {
+    "source": "119hrpt503",
+    "anchor": "yeas to",
+    "question": "How many yeas were recorded on the motion to report H.R. 3679?",
+    "answers": [
+      "35"
+    ]
+  },
+  {
+    "source": "119hrpt503",
+    "anchor": "voluntary resources",
+    "question": "Which institute develops voluntary AI resources for small businesses under H.R. 3679?",
+    "answers": [
+      "National Institute of Standards and Technology"
+    ]
+  },
+  {
+    "source": "119hrpt503",
+    "anchor": "bill amends",
+    "question": "Which law does the Small Business AI Advancement bill amend?",
+    "answers": [
+      "National Institute of Standards and Technology Act"
+    ]
+  },
+  {
+    "source": "119hrpt503",
+    "anchor": "updated every",
+    "question": "How often must small business AI resources be updated?",
+    "answers": [
+      "two years"
+    ]
+  },
+  {
+    "source": "119hrpt503",
+    "anchor": "report to the Congress",
+    "question": "How long does NIST have to report to Congress under H.R. 3679?",
+    "answers": [
+      "four years"
+    ]
+  },
+  {
+    "source": "119hrpt503",
+    "anchor": "annual per-person",
+    "question": "How many people did CBO expect NIST to need for the AI materials?",
+    "answers": [
+      "two"
+    ]
+  },
+  {
+    "source": "119hrpt503",
+    "anchor": "annual per-person",
+    "question": "How much per person annually did CBO assume in 2025 for the NIST materials?",
+    "answers": [
+      "$235,000"
+    ]
+  },
+  {
+    "source": "119hrpt503",
+    "anchor": "implementing H.R. 3679",
+    "question": "What is the estimated cost of implementing H.R. 3679 over 2025-2030?",
+    "answers": [
+      "$2 million"
+    ]
+  },
+  {
+    "source": "119hrpt503",
+    "anchor": "staff contact",
+    "question": "Who is the CBO staff contact for the H.R. 3679 estimate?",
+    "answers": [
+      "Margot Berman"
+    ]
+  },
+  {
+    "source": "119hrpt503",
+    "anchor": "practical application",
+    "question": "What examples of practical application across business sizes must NIST resources include?",
+    "answers": [
+      "case studies"
+    ]
+  },
+  {
+    "source": "119hrpt503",
+    "anchor": "international voluntary",
+    "question": "What kind of international standards should the small business AI resources follow?",
+    "answers": [
+      "voluntary"
+    ]
+  },
+  {
+    "source": "119hrpt503",
+    "anchor": "awareness and education program",
+    "question": "Which 2014 act is referenced for cybersecurity awareness and education in the NIST resources?",
+    "answers": [
+      "Cybersecurity Enhancement Act of 2014"
+    ]
+  },
+  {
+    "source": "119hrpt681",
+    "anchor": "introduced H.R. 8881",
+    "question": "When was H.R. 8881 introduced?",
+    "answers": [
+      "May 19, 2026"
+    ]
+  },
+  {
+    "source": "119hrpt681",
+    "anchor": "Brad Finstad",
+    "question": "Who introduced the SBA Utilization Act alongside Brad Finstad?",
+    "answers": [
+      "George Latimer"
+    ]
+  },
+  {
+    "source": "119hrpt681",
+    "anchor": "George Latimer",
+    "question": "Which Minnesota representative introduced H.R. 8881 with George Latimer?",
+    "answers": [
+      "Brad Finstad"
+    ]
+  },
+  {
+    "source": "119hrpt681",
+    "anchor": "annual report",
+    "question": "To whom must SBA submit its annual AI utilization report?",
+    "answers": [
+      "Congress"
+    ]
+  },
+  {
+    "source": "119hrpt681",
+    "anchor": "human oversight",
+    "question": "What oversight of decision-making must SBA maintain while improving operations?",
+    "answers": [
+      "human oversight"
+    ]
+  },
+  {
+    "source": "119hrpt681",
+    "anchor": "customer service",
+    "question": "Which detection activity is mentioned alongside customer service and program administration in the SBA report?",
+    "answers": [
+      "fraud detection"
+    ]
+  },
+  {
+    "source": "119hrpt681",
+    "anchor": "Hope on the Horizon",
+    "question": "When did the Hope on the Horizon small business hearing take place?",
+    "answers": [
+      "February 5, 2025"
+    ]
+  },
+  {
+    "source": "119hrpt681",
+    "anchor": "Budgeting for Growth",
+    "question": "On what date was the Budgeting for Growth hearing held?",
+    "answers": [
+      "June 4, 2025"
+    ]
+  },
+  {
+    "source": "119hrpt681",
+    "anchor": "Budgeting for Growth",
+    "question": "Which SBA administrator testified at Budgeting for Growth?",
+    "answers": [
+      "Kelly Loeffler"
+    ]
+  },
+  {
+    "source": "119hrpt681",
+    "anchor": "open session",
+    "question": "On what date did the Small Business Committee meet in open session to consider H.R. 8881?",
+    "answers": [
+      "May 20, 2026"
+    ]
+  },
+  {
+    "source": "119hrpt681",
+    "anchor": "roll call vote",
+    "question": "How many ayes were recorded in the H.R. 8881 roll call?",
+    "answers": [
+      "23"
+    ]
+  },
+  {
+    "source": "119hrpt681",
+    "anchor": "favorably report H.R. 8881",
+    "question": "At what time did the committee vote to favorably report H.R. 8881?",
+    "answers": [
+      "4:13 PM"
+    ]
+  },
+  {
+    "source": "119hrpt681",
+    "anchor": "list the recorded votes",
+    "question": "Which House rule requires listing recorded votes in the SBA utilization report?",
+    "answers": [
+      "rule XIII"
+    ]
+  },
+  {
+    "source": "119hrpt681",
+    "anchor": "annual reports",
+    "question": "What technology besides artificial intelligence is included in annual SBA reports under section 2?",
+    "answers": [
+      "machine learning"
+    ]
+  },
+  {
+    "source": "119hrpt681",
+    "anchor": "provide a briefing",
+    "question": "How soon after submitting each AI report must the SBA Administrator brief Congress?",
+    "answers": [
+      "30 days"
+    ]
+  },
+  {
+    "source": "119hrpt681",
+    "anchor": "maintains human",
+    "question": "What involvement must the SBA report maintaining in AI-informed decisions?",
+    "answers": [
+      "human involvement"
+    ]
+  },
+  {
+    "source": null,
+    "anchor": "",
+    "question": "What was the Senate floor vote tally for final passage of S. 4495?",
+    "answers": []
+  },
+  {
+    "source": null,
+    "anchor": "",
+    "question": "What is the email address of the chair of the CAIO Council?",
+    "answers": []
+  },
+  {
+    "source": null,
+    "anchor": "",
+    "question": "How many agencies completed the PREPARED commercial pilot in 2028?",
+    "answers": []
+  },
+  {
+    "source": null,
+    "anchor": "",
+    "question": "Which vendor won the PREPARED research pilot contract?",
+    "answers": []
+  },
+  {
+    "source": null,
+    "anchor": "",
+    "question": "What was the final dollar amount spent on the S. 1353 predictive logistics pilot?",
+    "answers": []
+  },
+  {
+    "source": null,
+    "anchor": "",
+    "question": "Which city hosted the launch ceremony for the four modernization pilots?",
+    "answers": []
+  },
+  {
+    "source": null,
+    "anchor": "",
+    "question": "How many AI inventories did DHS actually publish in 2029?",
+    "answers": []
+  },
+  {
+    "source": null,
+    "anchor": "",
+    "question": "What was the serial number of the first logistics server purchased under S. 1353?",
+    "answers": []
+  },
+  {
+    "source": null,
+    "anchor": "",
+    "question": "What was the April 2030 Current Population Survey response rate?",
+    "answers": []
+  },
+  {
+    "source": null,
+    "anchor": "",
+    "question": "What is the telephone number for the AWARE workplace AI survey hotline?",
+    "answers": []
+  },
+  {
+    "source": null,
+    "anchor": "",
+    "question": "Which contractor won the AWARE data collection tender?",
+    "answers": []
+  },
+  {
+    "source": null,
+    "anchor": "",
+    "question": "What was the final 2031 BLS appropriation?",
+    "answers": []
+  },
+  {
+    "source": null,
+    "anchor": "",
+    "question": "What software license did NIST choose for the finished H.R. 3679 training application?",
+    "answers": []
+  },
+  {
+    "source": null,
+    "anchor": "",
+    "question": "How many small businesses downloaded the NIST materials in 2030?",
+    "answers": []
+  },
+  {
+    "source": null,
+    "anchor": "",
+    "question": "What was the recorded vote on H.R. 3679 in the Australian Senate?",
+    "answers": []
+  },
+  {
+    "source": null,
+    "anchor": "",
+    "question": "Which printer produced the NIST small business AI handbooks?",
+    "answers": []
+  },
+  {
+    "source": null,
+    "anchor": "",
+    "question": "What was the attendance count at the Budgeting for Growth hearing?",
+    "answers": []
+  },
+  {
+    "source": null,
+    "anchor": "",
+    "question": "What was the administrator's travel reimbursement for the June 4 hearing?",
+    "answers": []
+  },
+  {
+    "source": null,
+    "anchor": "",
+    "question": "Which machine learning vendor won the SBA's 2030 procurement award?",
+    "answers": []
+  },
+  {
+    "source": null,
+    "anchor": "",
+    "question": "How many complaints were received after the third SBA annual AI utilization report?",
+    "answers": []
+  }
+]
