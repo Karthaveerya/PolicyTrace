@@ -1,30 +1,32 @@
 [
   {
-    "url": "https://publications.parliament.uk/pa/cm5804/cmselect/cmsctech/38/report.html",
-    "title": "Governance of artificial intelligence (AI)",
-    "committee": "Science, Innovation and Technology Committee",
-    "key": "governance",
-    "pdf": "https://committees.parliament.uk/publications/45145/documents/223578/default/"
+    "key": "118srpt291",
+    "committee": "Senate Committee on Homeland Security and Governmental Affairs",
+    "title": "Senate Report 118-291 - PROMOTING RESPONSIBLE EVALUATION AND PROCUREMENT TO ADVANCE READINESS FOR ENTERPRISE-WIDE DEPLOYMENT (PREPARED) FOR ARTIFICIAL INTELLIGENCE ACT",
+    "url": "https://www.govinfo.gov/content/pkg/CRPT-118srpt291/html/CRPT-118srpt291.htm"
   },
   {
-    "url": "https://publications.parliament.uk/pa/cm5901/cmselect/cmpubacc/356/report.html",
-    "title": "Use of AI in Government",
-    "committee": "Committee of Public Accounts",
-    "key": "accounts",
-    "pdf": "https://committees.parliament.uk/publications/47199/documents/244683/default/"
+    "key": "117srpt270",
+    "committee": "Senate Committee on Homeland Security and Governmental Affairs",
+    "title": "Senate Report 117-270 - ADVANCING AMERICAN AI ACT",
+    "url": "https://www.govinfo.gov/content/pkg/CRPT-117srpt270/html/CRPT-117srpt270.htm"
   },
   {
-    "url": "https://publications.parliament.uk/pa/jt5902/jtselect/jtrights/160/report.html",
-    "title": "Human Rights and the Regulation of AI",
-    "committee": "Joint Committee on Human Rights",
-    "key": "rights",
-    "pdf": "https://committees.parliament.uk/publications/54971/documents/304882/default/"
+    "key": "119hrpt887",
+    "committee": "House Committee on Education and Workforce",
+    "title": "House Report 119-887 - AI WORKFORCE ASSESSMENT AND RESEARCH ENHANCEMENT ACT",
+    "url": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt887/html/CRPT-119hrpt887.htm"
   },
   {
-    "url": "https://publications.parliament.uk/pa/cm5902/cmselect/cmbeis/689/report.html",
-    "title": "Guardrails for growth: AI safety and security",
-    "committee": "Business, Innovation, Science and Trade Committee",
-    "key": "safety",
-    "pdf": "https://committees.parliament.uk/publications/55827/standard/pdf/"
+    "key": "119hrpt503",
+    "committee": "House Committee on Science, Space, and Technology",
+    "title": "House Report 119-503 - SMALL BUSINESS ARTIFICIAL INTELLIGENCE ADVANCEMENT ACT",
+    "url": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt503/html/CRPT-119hrpt503.htm"
+  },
+  {
+    "key": "119hrpt681",
+    "committee": "House Committee on Small Business",
+    "title": "House Report 119-681 - SBA ARTIFICIAL INTELLIGENCE UTILIZATION ACT OF 2026",
+    "url": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt681/html/CRPT-119hrpt681.htm"
   }
 ]
