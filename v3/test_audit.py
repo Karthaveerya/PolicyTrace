@@ -43,3 +43,13 @@ class AuditTests(unittest.TestCase):
         cases = json.loads(Path("questions.json").read_text())
         self.assertEqual(len(cases), 100)
         self.assertEqual(sum(c["source"] is None for c in cases), 20)
+
+    def test_disagreement(self):
+        from evidence import verify
+        c = cite(self.hit, "15 million")
+        result = dict(raw="15 million", citation=c)
+        self.assertEqual(verify(result, [c])["status"], "answer")
+        self.assertEqual(verify(result, [None])["status"], "abstain")
+        self.assertEqual(verify(result, [dict(c, answer="16 million")])["status"], "abstain")
+        other = dict(c, url="https://example.net", answer="16 million")
+        self.assertEqual(verify(result, [c, other])["status"], "review")

@@ -54,3 +54,32 @@ def generate(rows, questions, rankings):
         for key, raw in zip(batch, tokenizer.batch_decode(generated, skip_special_tokens=True)):
             outputs[key] = dict(raw=raw, citation=cite(rows[key[1]], raw))
     return outputs
+
+
+@torch.inference_mode()
+def read_spans(rows, questions, rankings):
+    """Use a SQuAD2 reader's best short span vs. its explicit null prediction."""
+    from transformers import AutoModelForQuestionAnswering
+
+    name = "deepset/roberta-base-squad2"
+    tokenizer = AutoTokenizer.from_pretrained(name)
+    model = AutoModelForQuestionAnswering.from_pretrained(name).eval()
+    jobs = list(dict.fromkeys((q, i) for m in ("body", "hybrid")
+                              for q, ids in zip(questions, rankings[m]) for i in ids[:3]))
+    spans = {}
+    for start in range(0, len(jobs), 12):
+        batch = jobs[start:start + 12]
+        contexts = [" ".join(rows[i]["text"].split()) for _, i in batch]
+        encoded = tokenizer([q for q, _ in batch], contexts, return_offsets_mapping=True,
+                            truncation="only_second", padding=True, max_length=512, return_tensors="pt")
+        offsets = encoded.pop("offset_mapping").tolist()
+        output = model(**encoded)
+        for n, job in enumerate(batch):
+            left = output.start_logits[n].tolist()
+            right = output.end_logits[n].tolist()
+            ids = [i for i, seq in enumerate(encoded.sequence_ids(n)) if seq == 1]
+            margin, a, b = max((left[i] + right[j] - left[0] - right[0], i, j)
+                               for k, i in enumerate(ids) for j in ids[k:k+24])
+            phrase = contexts[n][offsets[n][a][0]:offsets[n][b][1]].strip()
+            spans[job] = cite(rows[job[1]], phrase) if margin > 0 else None
+    return spans

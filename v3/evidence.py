@@ -14,7 +14,7 @@ def chunks(rows, width=115, stride=68):
         raise ValueError("Invalid stride")
     for row in rows:
         headings = [(m.start(), " ".join(m.group().split())) for m in re.finditer(
-            r"(?im)^[ \t]*(?:(?:[IVX]+\.|Section \d+[.\-])[^\n]{3,110}|[A-Z][A-Z ,&-]{6,85})$", row["text"])]
+            r"(?m)^[ \t]*(?:(?:[IVX]+\.|(?i:Section) \d+[.\-])[^\n]{3,110}|[A-Z][A-Z ,&-]{6,85})$", row["text"])]
         words = list(re.finditer(r"\S+", row["text"]))
         for start in range(0, len(words), stride):
             end = min(start + width, len(words))
@@ -64,3 +64,19 @@ def validate(cases, rows):
             raise ValueError("Missing supporting passage for " + case["question"])
         if not case["source"] and (case["answers"] or case["anchor"]):
             raise ValueError("Unexpected label for unsupported question")
+
+
+def verify(result, candidates):
+    """Require independent span agreement. Surface conflicting sources."""
+    if result["citation"] is None:
+        return {"status": "abstain", "reason": "No verbatim generated answer"}
+    if not candidates or candidates[0] is None:
+        return {"status": "abstain", "reason": "No independent span in first passage"}
+    expected = normalize(result["raw"])
+    if not expected or normalize(candidates[0]["answer"]) != expected:
+        return {"status": "abstain", "reason": "Readers disagree"}
+    alternatives = [c for c in candidates[1:] if c and c["url"] != candidates[0]["url"]
+                    and normalize(c["answer"]) != expected]
+    if alternatives:
+        return {"status": "review", "alternatives": [candidates[0], *alternatives]}
+    return {"status": "answer", "citation": result["citation"]}
