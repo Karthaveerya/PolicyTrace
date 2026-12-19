@@ -1,4 +1,24 @@
-# PolicyTrace
+# PolicyTrace · Citation-grounded RAG for committee reports
+
+**Which committee made a recommendation, and where is the evidence?** PolicyTrace searches Markdown reports and quotes the matching paragraphs with committee names and line numbers. It preserves section ancestry, combines BM25 and MiniLM retrieval, then reranks candidates with a cross-encoder. Unresolved matches are shown together for review.
+
+## Start with the committee benchmark
+
+```sh
+cd benchmark
+python pipeline.py "What did Debroy say about railway regulation?"
+python -m pip install -r requirements-neural.txt
+python pipeline.py "What did Debroy say about railway regulation?" --mode rerank
+python challenge.py --modes body neural rerank
+```
+
+The first query runs offline. The neural modes download models once. No paid API or Docker is required.
+
+[100-question evaluation](benchmark/CHALLENGE.md) · [Recorded decisions](benchmark/recorded) · [Source register](benchmark/sources.psv) · [Development experiment](benchmark/README.md)
+
+The benchmark uses 20 paraphrased notes from five government releases. Quotes refer to those local notes. On 80 answerable questions, BM25 with SVD fusion retrieved the labelled passage in the top five 75 times and returned it in 38 answers. All 20 unsupported questions triggered abstention. The recorded comparison found no reduction in wrong committee citations. Neural and optional local generation runs are separate.
+
+## Original offline demo
 
 Who recommended a policy, and which lines support that attribution? PolicyTrace is a Python prototype for citation-grounded, extractive question answering over committee reports. When it finds evidence, it returns verbatim passages with committee names, filenames and line numbers. It flags multiple matches for review and abstains when no passage meets the evidence threshold.
 

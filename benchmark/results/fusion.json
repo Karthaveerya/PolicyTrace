@@ -1,0 +1,3846 @@
+{
+  "mode": "fusion",
+  "model": null,
+  "totals": {
+    "exact": 71,
+    "cases": 100,
+    "answerable": 70,
+    "all_at_5": 66,
+    "missed": 20,
+    "single": 60,
+    "wrong_committee": 0,
+    "single_returned": 40,
+    "right_committee_only": 40,
+    "unanswerable": 30,
+    "correct_abstention": 30
+  },
+  "groups": {
+    "topic": {
+      "exact": 17,
+      "cases": 20,
+      "answerable": 20,
+      "all_at_5": 20,
+      "missed": 0,
+      "single": 20,
+      "wrong_committee": 0,
+      "single_returned": 20,
+      "right_committee_only": 20
+    },
+    "named": {
+      "exact": 17,
+      "cases": 20,
+      "answerable": 20,
+      "all_at_5": 20,
+      "missed": 0,
+      "single": 20,
+      "wrong_committee": 0,
+      "single_returned": 20,
+      "right_committee_only": 20
+    },
+    "paraphrase": {
+      "exact": 0,
+      "cases": 20,
+      "answerable": 20,
+      "all_at_5": 16,
+      "missed": 20,
+      "single": 20,
+      "wrong_committee": 0,
+      "single_returned": 0,
+      "right_committee_only": 0
+    },
+    "wrong premise": {
+      "exact": 20,
+      "cases": 20,
+      "unanswerable": 20,
+      "correct_abstention": 20
+    },
+    "two topics": {
+      "exact": 7,
+      "cases": 10,
+      "answerable": 10,
+      "all_at_5": 10,
+      "missed": 0
+    },
+    "absent": {
+      "exact": 10,
+      "cases": 10,
+      "unanswerable": 10,
+      "correct_abstention": 10
+    }
+  },
+  "rows": [
+    {
+      "case": {
+        "id": 1,
+        "kind": "topic",
+        "question": "Which committee discussed food procurement?",
+        "gold": [
+          "Kumar.md:L3-L3"
+        ]
+      },
+      "output": {
+        "status": "answer",
+        "retrieved": [
+          "Kumar.md:L3-L3",
+          "Debroy.md:L6-L6",
+          "Kumar.md:L12-L12",
+          "Watal.md:L12-L12",
+          "Rangarajan.md:L12-L12"
+        ],
+        "evidence": [
+          {
+            "id": "Kumar.md:L3-L3",
+            "committee": "Shanta Kumar Committee",
+            "section": [
+              "Shanta Kumar Committee",
+              "Food procurement"
+            ],
+            "quote": "Transfer FCI procurement operations to experienced states.",
+            "source": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=116125"
+          }
+        ]
+      },
+      "metrics": {
+        "exact": 1,
+        "cases": 1,
+        "answerable": 1,
+        "all_at_5": 1,
+        "missed": 0,
+        "single": 1,
+        "wrong_committee": 0,
+        "single_returned": 1,
+        "right_committee_only": 1
+      }
+    },
+    {
+      "case": {
+        "id": 2,
+        "kind": "named",
+        "question": "What did Kumar say about food procurement?",
+        "gold": [
+          "Kumar.md:L3-L3"
+        ]
+      },
+      "output": {
+        "status": "answer",
+        "retrieved": [
+          "Kumar.md:L3-L3",
+          "Kumar.md:L12-L12",
+          "Kumar.md:L9-L9",
+          "Kumar.md:L6-L6",
+          "Debroy.md:L6-L6"
+        ],
+        "evidence": [
+          {
+            "id": "Kumar.md:L3-L3",
+            "committee": "Shanta Kumar Committee",
+            "section": [
+              "Shanta Kumar Committee",
+              "Food procurement"
+            ],
+            "quote": "Transfer FCI procurement operations to experienced states.",
+            "source": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=116125"
+          }
+        ]
+      },
+      "metrics": {
+        "exact": 1,
+        "cases": 1,
+        "answerable": 1,
+        "all_at_5": 1,
+        "missed": 0,
+        "single": 1,
+        "wrong_committee": 0,
+        "single_returned": 1,
+        "right_committee_only": 1
+      }
+    },
+    {
+      "case": {
+        "id": 3,
+        "kind": "paraphrase",
+        "question": "Who discussed state control of grain purchasing?",
+        "gold": [
+          "Kumar.md:L3-L3"
+        ]
+      },
+      "output": {
+        "status": "abstain",
+        "retrieved": [
+          "Kumar.md:L9-L9",
+          "Kumar.md:L12-L12",
+          "Kelkar.md:L3-L3",
+          "Kumar.md:L3-L3",
+          "Debroy.md:L9-L9"
+        ],
+        "evidence": []
+      },
+      "metrics": {
+        "exact": 0,
+        "cases": 1,
+        "answerable": 1,
+        "all_at_5": 1,
+        "missed": 1,
+        "single": 1,
+        "wrong_committee": 0,
+        "single_returned": 0,
+        "right_committee_only": 0
+      }
+    },
+    {
+      "case": {
+        "id": 4,
+        "kind": "wrong premise",
+        "question": "What did Rangarajan recommend about state control of grain purchasing?",
+        "gold": []
+      },
+      "output": {
+        "status": "abstain",
+        "retrieved": [
+          "Rangarajan.md:L3-L3",
+          "Rangarajan.md:L12-L12",
+          "Rangarajan.md:L9-L9",
+          "Kumar.md:L9-L9",
+          "Rangarajan.md:L6-L6"
+        ],
+        "evidence": []
+      },
+      "metrics": {
+        "exact": 1,
+        "cases": 1,
+        "unanswerable": 1,
+        "correct_abstention": 1
+      }
+    },
+    {
+      "case": {
+        "id": 5,
+        "kind": "topic",
+        "question": "Which committee discussed farmer distress?",
+        "gold": [
+          "Kumar.md:L6-L6"
+        ]
+      },
+      "output": {
+        "status": "answer",
+        "retrieved": [
+          "Kumar.md:L6-L6",
+          "Kumar.md:L12-L12",
+          "Kelkar.md:L12-L12",
+          "Watal.md:L6-L6",
+          "Watal.md:L9-L9"
+        ],
+        "evidence": [
+          {
+            "id": "Kumar.md:L6-L6",
+            "committee": "Shanta Kumar Committee",
+            "section": [
+              "Shanta Kumar Committee",
+              "Farmer distress"
+            ],
+            "quote": "Shift FCI attention toward eastern regions including Bihar and Assam where small farmers face distress sales.",
+            "source": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=116125"
+          }
+        ]
+      },
+      "metrics": {
+        "exact": 1,
+        "cases": 1,
+        "answerable": 1,
+        "all_at_5": 1,
+        "missed": 0,
+        "single": 1,
+        "wrong_committee": 0,
+        "single_returned": 1,
+        "right_committee_only": 1
+      }
+    },
+    {
+      "case": {
+        "id": 6,
+        "kind": "named",
+        "question": "What did Kumar say about farmer distress?",
+        "gold": [
+          "Kumar.md:L6-L6"
+        ]
+      },
+      "output": {
+        "status": "answer",
+        "retrieved": [
+          "Kumar.md:L6-L6",
+          "Kumar.md:L9-L9",
+          "Kumar.md:L12-L12",
+          "Kumar.md:L3-L3",
+          "Kelkar.md:L12-L12"
+        ],
+        "evidence": [
+          {
+            "id": "Kumar.md:L6-L6",
+            "committee": "Shanta Kumar Committee",
+            "section": [
+              "Shanta Kumar Committee",
+              "Farmer distress"
+            ],
+            "quote": "Shift FCI attention toward eastern regions including Bihar and Assam where small farmers face distress sales.",
+            "source": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=116125"
+          }
+        ]
+      },
+      "metrics": {
+        "exact": 1,
+        "cases": 1,
+        "answerable": 1,
+        "all_at_5": 1,
+        "missed": 0,
+        "single": 1,
+        "wrong_committee": 0,
+        "single_returned": 1,
+        "right_committee_only": 1
+      }
+    },
+    {
+      "case": {
+        "id": 7,
+        "kind": "paraphrase",
+        "question": "Who discussed preventing forced crop sales?",
+        "gold": [
+          "Kumar.md:L6-L6"
+        ]
+      },
+      "output": {
+        "status": "abstain",
+        "retrieved": [
+          "Kumar.md:L6-L6",
+          "Kumar.md:L12-L12",
+          "Kelkar.md:L9-L9",
+          "Watal.md:L12-L12",
+          "Kumar.md:L3-L3"
+        ],
+        "evidence": []
+      },
+      "metrics": {
+        "exact": 0,
+        "cases": 1,
+        "answerable": 1,
+        "all_at_5": 1,
+        "missed": 1,
+        "single": 1,
+        "wrong_committee": 0,
+        "single_returned": 0,
+        "right_committee_only": 0
+      }
+    },
+    {
+      "case": {
+        "id": 8,
+        "kind": "wrong premise",
+        "question": "What did Rangarajan recommend about preventing forced crop sales?",
+        "gold": []
+      },
+      "output": {
+        "status": "abstain",
+        "retrieved": [
+          "Rangarajan.md:L12-L12",
+          "Rangarajan.md:L9-L9",
+          "Kumar.md:L6-L6",
+          "Rangarajan.md:L3-L3",
+          "Rangarajan.md:L6-L6"
+        ],
+        "evidence": []
+      },
+      "metrics": {
+        "exact": 1,
+        "cases": 1,
+        "unanswerable": 1,
+        "correct_abstention": 1
+      }
+    },
+    {
+      "case": {
+        "id": 9,
+        "kind": "topic",
+        "question": "Which committee discussed grain quality?",
+        "gold": [
+          "Kumar.md:L9-L9"
+        ]
+      },
+      "output": {
+        "status": "answer",
+        "retrieved": [
+          "Kumar.md:L9-L9",
+          "Kumar.md:L3-L3",
+          "Debroy.md:L9-L9",
+          "Rangarajan.md:L3-L3",
+          "Watal.md:L9-L9"
+        ],
+        "evidence": [
+          {
+            "id": "Kumar.md:L9-L9",
+            "committee": "Shanta Kumar Committee",
+            "section": [
+              "Shanta Kumar Committee",
+              "Grain quality"
+            ],
+            "quote": "Make quality checks transparent and mechanical.",
+            "source": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=116125"
+          }
+        ]
+      },
+      "metrics": {
+        "exact": 1,
+        "cases": 1,
+        "answerable": 1,
+        "all_at_5": 1,
+        "missed": 0,
+        "single": 1,
+        "wrong_committee": 0,
+        "single_returned": 1,
+        "right_committee_only": 1
+      }
+    },
+    {
+      "case": {
+        "id": 10,
+        "kind": "named",
+        "question": "What did Kumar say about grain quality?",
+        "gold": [
+          "Kumar.md:L9-L9"
+        ]
+      },
+      "output": {
+        "status": "answer",
+        "retrieved": [
+          "Kumar.md:L9-L9",
+          "Kumar.md:L3-L3",
+          "Kumar.md:L12-L12",
+          "Kumar.md:L6-L6",
+          "Debroy.md:L12-L12"
+        ],
+        "evidence": [
+          {
+            "id": "Kumar.md:L9-L9",
+            "committee": "Shanta Kumar Committee",
+            "section": [
+              "Shanta Kumar Committee",
+              "Grain quality"
+            ],
+            "quote": "Make quality checks transparent and mechanical.",
+            "source": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=116125"
+          }
+        ]
+      },
+      "metrics": {
+        "exact": 1,
+        "cases": 1,
+        "answerable": 1,
+        "all_at_5": 1,
+        "missed": 0,
+        "single": 1,
+        "wrong_committee": 0,
+        "single_returned": 1,
+        "right_committee_only": 1
+      }
+    },
+    {
+      "case": {
+        "id": 11,
+        "kind": "paraphrase",
+        "question": "Who discussed machine inspection of produce?",
+        "gold": [
+          "Kumar.md:L9-L9"
+        ]
+      },
+      "output": {
+        "status": "abstain",
+        "retrieved": [
+          "Watal.md:L9-L9",
+          "Rangarajan.md:L12-L12",
+          "Rangarajan.md:L9-L9",
+          "Kumar.md:L6-L6",
+          "Rangarajan.md:L3-L3"
+        ],
+        "evidence": []
+      },
+      "metrics": {
+        "exact": 0,
+        "cases": 1,
+        "answerable": 1,
+        "all_at_5": 0,
+        "missed": 1,
+        "single": 1,
+        "wrong_committee": 0,
+        "single_returned": 0,
+        "right_committee_only": 0
+      }
+    },
+    {
+      "case": {
+        "id": 12,
+        "kind": "wrong premise",
+        "question": "What did Rangarajan recommend about machine inspection of produce?",
+        "gold": []
+      },
+      "output": {
+        "status": "abstain",
+        "retrieved": [
+          "Rangarajan.md:L3-L3",
+          "Rangarajan.md:L12-L12",
+          "Rangarajan.md:L9-L9",
+          "Rangarajan.md:L6-L6",
+          "Watal.md:L9-L9"
+        ],
+        "evidence": []
+      },
+      "metrics": {
+        "exact": 1,
+        "cases": 1,
+        "unanswerable": 1,
+        "correct_abstention": 1
+      }
+    },
+    {
+      "case": {
+        "id": 13,
+        "kind": "topic",
+        "question": "Which committee discussed storage contracts?",
+        "gold": [
+          "Kumar.md:L12-L12"
+        ]
+      },
+      "output": {
+        "status": "answer",
+        "retrieved": [
+          "Kumar.md:L12-L12",
+          "Kelkar.md:L3-L3",
+          "Watal.md:L12-L12",
+          "Debroy.md:L9-L9",
+          "Kumar.md:L3-L3"
+        ],
+        "evidence": [
+          {
+            "id": "Kumar.md:L12-L12",
+            "committee": "Shanta Kumar Committee",
+            "section": [
+              "Shanta Kumar Committee",
+              "Storage contracts"
+            ],
+            "quote": "Use competitive outsourcing for stocking operations including private providers.",
+            "source": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=116125"
+          }
+        ]
+      },
+      "metrics": {
+        "exact": 1,
+        "cases": 1,
+        "answerable": 1,
+        "all_at_5": 1,
+        "missed": 0,
+        "single": 1,
+        "wrong_committee": 0,
+        "single_returned": 1,
+        "right_committee_only": 1
+      }
+    },
+    {
+      "case": {
+        "id": 14,
+        "kind": "named",
+        "question": "What did Kumar say about storage contracts?",
+        "gold": [
+          "Kumar.md:L12-L12"
+        ]
+      },
+      "output": {
+        "status": "answer",
+        "retrieved": [
+          "Kumar.md:L12-L12",
+          "Kelkar.md:L3-L3",
+          "Kumar.md:L3-L3",
+          "Kumar.md:L9-L9",
+          "Kumar.md:L6-L6"
+        ],
+        "evidence": [
+          {
+            "id": "Kumar.md:L12-L12",
+            "committee": "Shanta Kumar Committee",
+            "section": [
+              "Shanta Kumar Committee",
+              "Storage contracts"
+            ],
+            "quote": "Use competitive outsourcing for stocking operations including private providers.",
+            "source": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=116125"
+          }
+        ]
+      },
+      "metrics": {
+        "exact": 1,
+        "cases": 1,
+        "answerable": 1,
+        "all_at_5": 1,
+        "missed": 0,
+        "single": 1,
+        "wrong_committee": 0,
+        "single_returned": 1,
+        "right_committee_only": 1
+      }
+    },
+    {
+      "case": {
+        "id": 15,
+        "kind": "paraphrase",
+        "question": "Who discussed competitive warehousing?",
+        "gold": [
+          "Kumar.md:L12-L12"
+        ]
+      },
+      "output": {
+        "status": "abstain",
+        "retrieved": [
+          "Kumar.md:L12-L12",
+          "Watal.md:L3-L3",
+          "Kelkar.md:L3-L3",
+          "Watal.md:L12-L12",
+          "Watal.md:L6-L6"
+        ],
+        "evidence": []
+      },
+      "metrics": {
+        "exact": 0,
+        "cases": 1,
+        "answerable": 1,
+        "all_at_5": 1,
+        "missed": 1,
+        "single": 1,
+        "wrong_committee": 0,
+        "single_returned": 0,
+        "right_committee_only": 0
+      }
+    },
+    {
+      "case": {
+        "id": 16,
+        "kind": "wrong premise",
+        "question": "What did Rangarajan recommend about competitive warehousing?",
+        "gold": []
+      },
+      "output": {
+        "status": "abstain",
+        "retrieved": [
+          "Kumar.md:L12-L12",
+          "Rangarajan.md:L3-L3",
+          "Rangarajan.md:L6-L6",
+          "Rangarajan.md:L9-L9",
+          "Rangarajan.md:L12-L12"
+        ],
+        "evidence": []
+      },
+      "metrics": {
+        "exact": 1,
+        "cases": 1,
+        "unanswerable": 1,
+        "correct_abstention": 1
+      }
+    },
+    {
+      "case": {
+        "id": 17,
+        "kind": "topic",
+        "question": "Which committee discussed railway regulation?",
+        "gold": [
+          "Debroy.md:L3-L3"
+        ]
+      },
+      "output": {
+        "status": "answer",
+        "retrieved": [
+          "Debroy.md:L3-L3",
+          "Debroy.md:L12-L12",
+          "Debroy.md:L6-L6",
+          "Debroy.md:L9-L9",
+          "Kumar.md:L6-L6"
+        ],
+        "evidence": [
+          {
+            "id": "Debroy.md:L3-L3",
+            "committee": "Bibek Debroy Committee (interim)",
+            "section": [
+              "Bibek Debroy Committee (interim)",
+              "Railway regulation"
+            ],
+            "quote": "Separate rail policy, regulation and operations.",
+            "source": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=118629"
+          }
+        ]
+      },
+      "metrics": {
+        "exact": 1,
+        "cases": 1,
+        "answerable": 1,
+        "all_at_5": 1,
+        "missed": 0,
+        "single": 1,
+        "wrong_committee": 0,
+        "single_returned": 1,
+        "right_committee_only": 1
+      }
+    },
+    {
+      "case": {
+        "id": 18,
+        "kind": "named",
+        "question": "What did Debroy say about railway regulation?",
+        "gold": [
+          "Debroy.md:L3-L3"
+        ]
+      },
+      "output": {
+        "status": "answer",
+        "retrieved": [
+          "Debroy.md:L3-L3",
+          "Debroy.md:L12-L12",
+          "Debroy.md:L9-L9",
+          "Debroy.md:L6-L6",
+          "Kumar.md:L6-L6"
+        ],
+        "evidence": [
+          {
+            "id": "Debroy.md:L3-L3",
+            "committee": "Bibek Debroy Committee (interim)",
+            "section": [
+              "Bibek Debroy Committee (interim)",
+              "Railway regulation"
+            ],
+            "quote": "Separate rail policy, regulation and operations.",
+            "source": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=118629"
+          }
+        ]
+      },
+      "metrics": {
+        "exact": 1,
+        "cases": 1,
+        "answerable": 1,
+        "all_at_5": 1,
+        "missed": 0,
+        "single": 1,
+        "wrong_committee": 0,
+        "single_returned": 1,
+        "right_committee_only": 1
+      }
+    },
+    {
+      "case": {
+        "id": 19,
+        "kind": "paraphrase",
+        "question": "Who discussed splitting the roles of railway authorities?",
+        "gold": [
+          "Debroy.md:L3-L3"
+        ]
+      },
+      "output": {
+        "status": "abstain",
+        "retrieved": [
+          "Debroy.md:L12-L12",
+          "Debroy.md:L3-L3",
+          "Kelkar.md:L3-L3",
+          "Debroy.md:L6-L6",
+          "Kumar.md:L12-L12"
+        ],
+        "evidence": []
+      },
+      "metrics": {
+        "exact": 0,
+        "cases": 1,
+        "answerable": 1,
+        "all_at_5": 1,
+        "missed": 1,
+        "single": 1,
+        "wrong_committee": 0,
+        "single_returned": 0,
+        "right_committee_only": 0
+      }
+    },
+    {
+      "case": {
+        "id": 20,
+        "kind": "wrong premise",
+        "question": "What did Kelkar recommend about splitting the roles of railway authorities?",
+        "gold": []
+      },
+      "output": {
+        "status": "abstain",
+        "retrieved": [
+          "Debroy.md:L12-L12",
+          "Debroy.md:L3-L3",
+          "Kelkar.md:L3-L3",
+          "Kelkar.md:L12-L12",
+          "Kelkar.md:L9-L9"
+        ],
+        "evidence": []
+      },
+      "metrics": {
+        "exact": 1,
+        "cases": 1,
+        "unanswerable": 1,
+        "correct_abstention": 1
+      }
+    },
+    {
+      "case": {
+        "id": 21,
+        "kind": "topic",
+        "question": "Which committee discussed rail infrastructure?",
+        "gold": [
+          "Debroy.md:L6-L6"
+        ]
+      },
+      "output": {
+        "status": "answer",
+        "retrieved": [
+          "Debroy.md:L6-L6",
+          "Debroy.md:L3-L3",
+          "Debroy.md:L9-L9",
+          "Kumar.md:L3-L3",
+          "Debroy.md:L12-L12"
+        ],
+        "evidence": [
+          {
+            "id": "Debroy.md:L6-L6",
+            "committee": "Bibek Debroy Committee (interim)",
+            "section": [
+              "Bibek Debroy Committee (interim)",
+              "Rail infrastructure"
+            ],
+            "quote": "Separate track management from train operations into two organizations.",
+            "source": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=118629"
+          }
+        ]
+      },
+      "metrics": {
+        "exact": 1,
+        "cases": 1,
+        "answerable": 1,
+        "all_at_5": 1,
+        "missed": 0,
+        "single": 1,
+        "wrong_committee": 0,
+        "single_returned": 1,
+        "right_committee_only": 1
+      }
+    },
+    {
+      "case": {
+        "id": 22,
+        "kind": "named",
+        "question": "What did Debroy say about rail infrastructure?",
+        "gold": [
+          "Debroy.md:L6-L6"
+        ]
+      },
+      "output": {
+        "status": "answer",
+        "retrieved": [
+          "Debroy.md:L6-L6",
+          "Debroy.md:L3-L3",
+          "Debroy.md:L9-L9",
+          "Debroy.md:L12-L12",
+          "Kumar.md:L3-L3"
+        ],
+        "evidence": [
+          {
+            "id": "Debroy.md:L6-L6",
+            "committee": "Bibek Debroy Committee (interim)",
+            "section": [
+              "Bibek Debroy Committee (interim)",
+              "Rail infrastructure"
+            ],
+            "quote": "Separate track management from train operations into two organizations.",
+            "source": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=118629"
+          }
+        ]
+      },
+      "metrics": {
+        "exact": 1,
+        "cases": 1,
+        "answerable": 1,
+        "all_at_5": 1,
+        "missed": 0,
+        "single": 1,
+        "wrong_committee": 0,
+        "single_returned": 1,
+        "right_committee_only": 1
+      }
+    },
+    {
+      "case": {
+        "id": 23,
+        "kind": "paraphrase",
+        "question": "Who discussed distinct bodies for tracks and trains?",
+        "gold": [
+          "Debroy.md:L6-L6"
+        ]
+      },
+      "output": {
+        "status": "abstain",
+        "retrieved": [
+          "Kumar.md:L6-L6",
+          "Kumar.md:L12-L12",
+          "Debroy.md:L9-L9",
+          "Kumar.md:L9-L9",
+          "Debroy.md:L6-L6"
+        ],
+        "evidence": []
+      },
+      "metrics": {
+        "exact": 0,
+        "cases": 1,
+        "answerable": 1,
+        "all_at_5": 1,
+        "missed": 1,
+        "single": 1,
+        "wrong_committee": 0,
+        "single_returned": 0,
+        "right_committee_only": 0
+      }
+    },
+    {
+      "case": {
+        "id": 24,
+        "kind": "wrong premise",
+        "question": "What did Kelkar recommend about distinct bodies for tracks and trains?",
+        "gold": []
+      },
+      "output": {
+        "status": "abstain",
+        "retrieved": [
+          "Kelkar.md:L12-L12",
+          "Kelkar.md:L6-L6",
+          "Kelkar.md:L3-L3",
+          "Kelkar.md:L9-L9",
+          "Kumar.md:L12-L12"
+        ],
+        "evidence": []
+      },
+      "metrics": {
+        "exact": 1,
+        "cases": 1,
+        "unanswerable": 1,
+        "correct_abstention": 1
+      }
+    },
+    {
+      "case": {
+        "id": 25,
+        "kind": "topic",
+        "question": "Which committee discussed private participation?",
+        "gold": [
+          "Debroy.md:L9-L9"
+        ]
+      },
+      "output": {
+        "status": "answer",
+        "retrieved": [
+          "Debroy.md:L9-L9",
+          "Kumar.md:L12-L12",
+          "Debroy.md:L6-L6",
+          "Debroy.md:L3-L3",
+          "Kelkar.md:L3-L3"
+        ],
+        "evidence": [
+          {
+            "id": "Debroy.md:L9-L9",
+            "committee": "Bibek Debroy Committee (interim)",
+            "section": [
+              "Bibek Debroy Committee (interim)",
+              "Private participation"
+            ],
+            "quote": "Allow private participation in passenger and freight train services.",
+            "source": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=118629"
+          }
+        ]
+      },
+      "metrics": {
+        "exact": 1,
+        "cases": 1,
+        "answerable": 1,
+        "all_at_5": 1,
+        "missed": 0,
+        "single": 1,
+        "wrong_committee": 0,
+        "single_returned": 1,
+        "right_committee_only": 1
+      }
+    },
+    {
+      "case": {
+        "id": 26,
+        "kind": "named",
+        "question": "What did Debroy say about private participation?",
+        "gold": [
+          "Debroy.md:L9-L9"
+        ]
+      },
+      "output": {
+        "status": "answer",
+        "retrieved": [
+          "Debroy.md:L9-L9",
+          "Debroy.md:L3-L3",
+          "Kumar.md:L12-L12",
+          "Debroy.md:L6-L6",
+          "Debroy.md:L12-L12"
+        ],
+        "evidence": [
+          {
+            "id": "Debroy.md:L9-L9",
+            "committee": "Bibek Debroy Committee (interim)",
+            "section": [
+              "Bibek Debroy Committee (interim)",
+              "Private participation"
+            ],
+            "quote": "Allow private participation in passenger and freight train services.",
+            "source": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=118629"
+          }
+        ]
+      },
+      "metrics": {
+        "exact": 1,
+        "cases": 1,
+        "answerable": 1,
+        "all_at_5": 1,
+        "missed": 0,
+        "single": 1,
+        "wrong_committee": 0,
+        "single_returned": 1,
+        "right_committee_only": 1
+      }
+    },
+    {
+      "case": {
+        "id": 27,
+        "kind": "paraphrase",
+        "question": "Who discussed private companies running goods trains?",
+        "gold": [
+          "Debroy.md:L9-L9"
+        ]
+      },
+      "output": {
+        "status": "abstain",
+        "retrieved": [
+          "Debroy.md:L9-L9",
+          "Kumar.md:L12-L12",
+          "Kelkar.md:L3-L3",
+          "Debroy.md:L6-L6",
+          "Debroy.md:L3-L3"
+        ],
+        "evidence": []
+      },
+      "metrics": {
+        "exact": 0,
+        "cases": 1,
+        "answerable": 1,
+        "all_at_5": 1,
+        "missed": 1,
+        "single": 1,
+        "wrong_committee": 0,
+        "single_returned": 0,
+        "right_committee_only": 0
+      }
+    },
+    {
+      "case": {
+        "id": 28,
+        "kind": "wrong premise",
+        "question": "What did Kelkar recommend about private companies running goods trains?",
+        "gold": []
+      },
+      "output": {
+        "status": "abstain",
+        "retrieved": [
+          "Debroy.md:L9-L9",
+          "Kumar.md:L12-L12",
+          "Kelkar.md:L3-L3",
+          "Kelkar.md:L6-L6",
+          "Kelkar.md:L12-L12"
+        ],
+        "evidence": []
+      },
+      "metrics": {
+        "exact": 1,
+        "cases": 1,
+        "unanswerable": 1,
+        "correct_abstention": 1
+      }
+    },
+    {
+      "case": {
+        "id": 29,
+        "kind": "topic",
+        "question": "Which committee discussed railway budget?",
+        "gold": [
+          "Debroy.md:L12-L12"
+        ]
+      },
+      "output": {
+        "status": "answer",
+        "retrieved": [
+          "Debroy.md:L12-L12",
+          "Debroy.md:L3-L3",
+          "Debroy.md:L6-L6",
+          "Watal.md:L12-L12",
+          "Kelkar.md:L3-L3"
+        ],
+        "evidence": [
+          {
+            "id": "Debroy.md:L12-L12",
+            "committee": "Bibek Debroy Committee (interim)",
+            "section": [
+              "Bibek Debroy Committee (interim)",
+              "Railway budget"
+            ],
+            "quote": "Merge the railway budget into the general budget in stages.",
+            "source": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=118629"
+          }
+        ]
+      },
+      "metrics": {
+        "exact": 1,
+        "cases": 1,
+        "answerable": 1,
+        "all_at_5": 1,
+        "missed": 0,
+        "single": 1,
+        "wrong_committee": 0,
+        "single_returned": 1,
+        "right_committee_only": 1
+      }
+    },
+    {
+      "case": {
+        "id": 30,
+        "kind": "named",
+        "question": "What did Debroy say about railway budget?",
+        "gold": [
+          "Debroy.md:L12-L12"
+        ]
+      },
+      "output": {
+        "status": "answer",
+        "retrieved": [
+          "Debroy.md:L12-L12",
+          "Debroy.md:L3-L3",
+          "Debroy.md:L6-L6",
+          "Debroy.md:L9-L9",
+          "Kelkar.md:L3-L3"
+        ],
+        "evidence": [
+          {
+            "id": "Debroy.md:L12-L12",
+            "committee": "Bibek Debroy Committee (interim)",
+            "section": [
+              "Bibek Debroy Committee (interim)",
+              "Railway budget"
+            ],
+            "quote": "Merge the railway budget into the general budget in stages.",
+            "source": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=118629"
+          }
+        ]
+      },
+      "metrics": {
+        "exact": 1,
+        "cases": 1,
+        "answerable": 1,
+        "all_at_5": 1,
+        "missed": 0,
+        "single": 1,
+        "wrong_committee": 0,
+        "single_returned": 1,
+        "right_committee_only": 1
+      }
+    },
+    {
+      "case": {
+        "id": 31,
+        "kind": "paraphrase",
+        "question": "Who discussed phased integration of rail finances?",
+        "gold": [
+          "Debroy.md:L12-L12"
+        ]
+      },
+      "output": {
+        "status": "abstain",
+        "retrieved": [
+          "Debroy.md:L3-L3",
+          "Debroy.md:L6-L6",
+          "Rangarajan.md:L9-L9",
+          "Rangarajan.md:L6-L6",
+          "Rangarajan.md:L3-L3"
+        ],
+        "evidence": []
+      },
+      "metrics": {
+        "exact": 0,
+        "cases": 1,
+        "answerable": 1,
+        "all_at_5": 0,
+        "missed": 1,
+        "single": 1,
+        "wrong_committee": 0,
+        "single_returned": 0,
+        "right_committee_only": 0
+      }
+    },
+    {
+      "case": {
+        "id": 32,
+        "kind": "wrong premise",
+        "question": "What did Kelkar recommend about phased integration of rail finances?",
+        "gold": []
+      },
+      "output": {
+        "status": "abstain",
+        "retrieved": [
+          "Debroy.md:L3-L3",
+          "Debroy.md:L6-L6",
+          "Kelkar.md:L12-L12",
+          "Kelkar.md:L6-L6",
+          "Kelkar.md:L3-L3"
+        ],
+        "evidence": []
+      },
+      "metrics": {
+        "exact": 1,
+        "cases": 1,
+        "unanswerable": 1,
+        "correct_abstention": 1
+      }
+    },
+    {
+      "case": {
+        "id": 33,
+        "kind": "topic",
+        "question": "Which committee discussed financial inclusion?",
+        "gold": [
+          "Rangarajan.md:L3-L3"
+        ]
+      },
+      "output": {
+        "status": "review",
+        "retrieved": [
+          "Rangarajan.md:L3-L3",
+          "Rangarajan.md:L6-L6",
+          "Rangarajan.md:L9-L9",
+          "Rangarajan.md:L12-L12",
+          "Watal.md:L6-L6"
+        ],
+        "evidence": [
+          {
+            "id": "Rangarajan.md:L3-L3",
+            "committee": "C. Rangarajan Committee on Financial Inclusion",
+            "section": [
+              "C. Rangarajan Committee on Financial Inclusion",
+              "Financial inclusion"
+            ],
+            "quote": "Make financial services affordable for disadvantaged and low-income groups.",
+            "source": "https://www.pib.gov.in/newsite/erelcontent.aspx?lang=2&reg=48&relid=35141"
+          },
+          {
+            "id": "Rangarajan.md:L6-L6",
+            "committee": "C. Rangarajan Committee on Financial Inclusion",
+            "section": [
+              "C. Rangarajan Committee on Financial Inclusion",
+              "Financial services"
+            ],
+            "quote": "Include savings, credit, insurance, payments and remittances in the scope of financial inclusion.",
+            "source": "https://www.pib.gov.in/newsite/erelcontent.aspx?lang=2&reg=48&relid=35141"
+          },
+          {
+            "id": "Rangarajan.md:L9-L9",
+            "committee": "C. Rangarajan Committee on Financial Inclusion",
+            "section": [
+              "C. Rangarajan Committee on Financial Inclusion",
+              "Formal finance"
+            ],
+            "quote": "Extend the organized financial system to people with low incomes.",
+            "source": "https://www.pib.gov.in/newsite/erelcontent.aspx?lang=2&reg=48&relid=35141"
+          },
+          {
+            "id": "Rangarajan.md:L12-L12",
+            "committee": "C. Rangarajan Committee on Financial Inclusion",
+            "section": [
+              "C. Rangarajan Committee on Financial Inclusion",
+              "Poverty reduction"
+            ],
+            "quote": "Use graduated credit to help people move out of poverty.",
+            "source": "https://www.pib.gov.in/newsite/erelcontent.aspx?lang=2&reg=48&relid=35141"
+          }
+        ]
+      },
+      "metrics": {
+        "exact": 0,
+        "cases": 1,
+        "answerable": 1,
+        "all_at_5": 1,
+        "missed": 0,
+        "single": 1,
+        "wrong_committee": 0,
+        "single_returned": 1,
+        "right_committee_only": 1
+      }
+    },
+    {
+      "case": {
+        "id": 34,
+        "kind": "named",
+        "question": "What did Rangarajan say about financial inclusion?",
+        "gold": [
+          "Rangarajan.md:L3-L3"
+        ]
+      },
+      "output": {
+        "status": "review",
+        "retrieved": [
+          "Rangarajan.md:L3-L3",
+          "Rangarajan.md:L9-L9",
+          "Rangarajan.md:L6-L6",
+          "Rangarajan.md:L12-L12",
+          "Watal.md:L6-L6"
+        ],
+        "evidence": [
+          {
+            "id": "Rangarajan.md:L3-L3",
+            "committee": "C. Rangarajan Committee on Financial Inclusion",
+            "section": [
+              "C. Rangarajan Committee on Financial Inclusion",
+              "Financial inclusion"
+            ],
+            "quote": "Make financial services affordable for disadvantaged and low-income groups.",
+            "source": "https://www.pib.gov.in/newsite/erelcontent.aspx?lang=2&reg=48&relid=35141"
+          },
+          {
+            "id": "Rangarajan.md:L9-L9",
+            "committee": "C. Rangarajan Committee on Financial Inclusion",
+            "section": [
+              "C. Rangarajan Committee on Financial Inclusion",
+              "Formal finance"
+            ],
+            "quote": "Extend the organized financial system to people with low incomes.",
+            "source": "https://www.pib.gov.in/newsite/erelcontent.aspx?lang=2&reg=48&relid=35141"
+          },
+          {
+            "id": "Rangarajan.md:L6-L6",
+            "committee": "C. Rangarajan Committee on Financial Inclusion",
+            "section": [
+              "C. Rangarajan Committee on Financial Inclusion",
+              "Financial services"
+            ],
+            "quote": "Include savings, credit, insurance, payments and remittances in the scope of financial inclusion.",
+            "source": "https://www.pib.gov.in/newsite/erelcontent.aspx?lang=2&reg=48&relid=35141"
+          },
+          {
+            "id": "Rangarajan.md:L12-L12",
+            "committee": "C. Rangarajan Committee on Financial Inclusion",
+            "section": [
+              "C. Rangarajan Committee on Financial Inclusion",
+              "Poverty reduction"
+            ],
+            "quote": "Use graduated credit to help people move out of poverty.",
+            "source": "https://www.pib.gov.in/newsite/erelcontent.aspx?lang=2&reg=48&relid=35141"
+          }
+        ]
+      },
+      "metrics": {
+        "exact": 0,
+        "cases": 1,
+        "answerable": 1,
+        "all_at_5": 1,
+        "missed": 0,
+        "single": 1,
+        "wrong_committee": 0,
+        "single_returned": 1,
+        "right_committee_only": 1
+      }
+    },
+    {
+      "case": {
+        "id": 35,
+        "kind": "paraphrase",
+        "question": "Who discussed cheap banking for poorer households?",
+        "gold": [
+          "Rangarajan.md:L3-L3"
+        ]
+      },
+      "output": {
+        "status": "abstain",
+        "retrieved": [
+          "Watal.md:L12-L12",
+          "Kumar.md:L12-L12",
+          "Kelkar.md:L6-L6",
+          "Kumar.md:L6-L6",
+          "Kelkar.md:L3-L3"
+        ],
+        "evidence": []
+      },
+      "metrics": {
+        "exact": 0,
+        "cases": 1,
+        "answerable": 1,
+        "all_at_5": 0,
+        "missed": 1,
+        "single": 1,
+        "wrong_committee": 0,
+        "single_returned": 0,
+        "right_committee_only": 0
+      }
+    },
+    {
+      "case": {
+        "id": 36,
+        "kind": "wrong premise",
+        "question": "What did Watal recommend about cheap banking for poorer households?",
+        "gold": []
+      },
+      "output": {
+        "status": "abstain",
+        "retrieved": [
+          "Watal.md:L3-L3",
+          "Watal.md:L12-L12",
+          "Watal.md:L6-L6",
+          "Watal.md:L9-L9",
+          "Kumar.md:L12-L12"
+        ],
+        "evidence": []
+      },
+      "metrics": {
+        "exact": 1,
+        "cases": 1,
+        "unanswerable": 1,
+        "correct_abstention": 1
+      }
+    },
+    {
+      "case": {
+        "id": 37,
+        "kind": "topic",
+        "question": "Which committee discussed financial services?",
+        "gold": [
+          "Rangarajan.md:L6-L6"
+        ]
+      },
+      "output": {
+        "status": "review",
+        "retrieved": [
+          "Rangarajan.md:L3-L3",
+          "Rangarajan.md:L6-L6",
+          "Rangarajan.md:L9-L9",
+          "Rangarajan.md:L12-L12",
+          "Debroy.md:L9-L9"
+        ],
+        "evidence": [
+          {
+            "id": "Rangarajan.md:L3-L3",
+            "committee": "C. Rangarajan Committee on Financial Inclusion",
+            "section": [
+              "C. Rangarajan Committee on Financial Inclusion",
+              "Financial inclusion"
+            ],
+            "quote": "Make financial services affordable for disadvantaged and low-income groups.",
+            "source": "https://www.pib.gov.in/newsite/erelcontent.aspx?lang=2&reg=48&relid=35141"
+          },
+          {
+            "id": "Rangarajan.md:L6-L6",
+            "committee": "C. Rangarajan Committee on Financial Inclusion",
+            "section": [
+              "C. Rangarajan Committee on Financial Inclusion",
+              "Financial services"
+            ],
+            "quote": "Include savings, credit, insurance, payments and remittances in the scope of financial inclusion.",
+            "source": "https://www.pib.gov.in/newsite/erelcontent.aspx?lang=2&reg=48&relid=35141"
+          }
+        ]
+      },
+      "metrics": {
+        "exact": 0,
+        "cases": 1,
+        "answerable": 1,
+        "all_at_5": 1,
+        "missed": 0,
+        "single": 1,
+        "wrong_committee": 0,
+        "single_returned": 1,
+        "right_committee_only": 1
+      }
+    },
+    {
+      "case": {
+        "id": 38,
+        "kind": "named",
+        "question": "What did Rangarajan say about financial services?",
+        "gold": [
+          "Rangarajan.md:L6-L6"
+        ]
+      },
+      "output": {
+        "status": "review",
+        "retrieved": [
+          "Rangarajan.md:L3-L3",
+          "Rangarajan.md:L6-L6",
+          "Rangarajan.md:L9-L9",
+          "Rangarajan.md:L12-L12",
+          "Debroy.md:L9-L9"
+        ],
+        "evidence": [
+          {
+            "id": "Rangarajan.md:L3-L3",
+            "committee": "C. Rangarajan Committee on Financial Inclusion",
+            "section": [
+              "C. Rangarajan Committee on Financial Inclusion",
+              "Financial inclusion"
+            ],
+            "quote": "Make financial services affordable for disadvantaged and low-income groups.",
+            "source": "https://www.pib.gov.in/newsite/erelcontent.aspx?lang=2&reg=48&relid=35141"
+          },
+          {
+            "id": "Rangarajan.md:L6-L6",
+            "committee": "C. Rangarajan Committee on Financial Inclusion",
+            "section": [
+              "C. Rangarajan Committee on Financial Inclusion",
+              "Financial services"
+            ],
+            "quote": "Include savings, credit, insurance, payments and remittances in the scope of financial inclusion.",
+            "source": "https://www.pib.gov.in/newsite/erelcontent.aspx?lang=2&reg=48&relid=35141"
+          }
+        ]
+      },
+      "metrics": {
+        "exact": 0,
+        "cases": 1,
+        "answerable": 1,
+        "all_at_5": 1,
+        "missed": 0,
+        "single": 1,
+        "wrong_committee": 0,
+        "single_returned": 1,
+        "right_committee_only": 1
+      }
+    },
+    {
+      "case": {
+        "id": 39,
+        "kind": "paraphrase",
+        "question": "Who discussed insurance and money transfers?",
+        "gold": [
+          "Rangarajan.md:L6-L6"
+        ]
+      },
+      "output": {
+        "status": "abstain",
+        "retrieved": [
+          "Rangarajan.md:L6-L6",
+          "Kumar.md:L3-L3",
+          "Rangarajan.md:L9-L9",
+          "Rangarajan.md:L3-L3",
+          "Kelkar.md:L12-L12"
+        ],
+        "evidence": []
+      },
+      "metrics": {
+        "exact": 0,
+        "cases": 1,
+        "answerable": 1,
+        "all_at_5": 1,
+        "missed": 1,
+        "single": 1,
+        "wrong_committee": 0,
+        "single_returned": 0,
+        "right_committee_only": 0
+      }
+    },
+    {
+      "case": {
+        "id": 40,
+        "kind": "wrong premise",
+        "question": "What did Watal recommend about insurance and money transfers?",
+        "gold": []
+      },
+      "output": {
+        "status": "abstain",
+        "retrieved": [
+          "Watal.md:L6-L6",
+          "Watal.md:L3-L3",
+          "Rangarajan.md:L6-L6",
+          "Watal.md:L12-L12",
+          "Watal.md:L9-L9"
+        ],
+        "evidence": []
+      },
+      "metrics": {
+        "exact": 1,
+        "cases": 1,
+        "unanswerable": 1,
+        "correct_abstention": 1
+      }
+    },
+    {
+      "case": {
+        "id": 41,
+        "kind": "topic",
+        "question": "Which committee discussed formal finance?",
+        "gold": [
+          "Rangarajan.md:L9-L9"
+        ]
+      },
+      "output": {
+        "status": "answer",
+        "retrieved": [
+          "Rangarajan.md:L9-L9",
+          "Rangarajan.md:L6-L6",
+          "Rangarajan.md:L3-L3",
+          "Rangarajan.md:L12-L12",
+          "Watal.md:L6-L6"
+        ],
+        "evidence": [
+          {
+            "id": "Rangarajan.md:L9-L9",
+            "committee": "C. Rangarajan Committee on Financial Inclusion",
+            "section": [
+              "C. Rangarajan Committee on Financial Inclusion",
+              "Formal finance"
+            ],
+            "quote": "Extend the organized financial system to people with low incomes.",
+            "source": "https://www.pib.gov.in/newsite/erelcontent.aspx?lang=2&reg=48&relid=35141"
+          }
+        ]
+      },
+      "metrics": {
+        "exact": 1,
+        "cases": 1,
+        "answerable": 1,
+        "all_at_5": 1,
+        "missed": 0,
+        "single": 1,
+        "wrong_committee": 0,
+        "single_returned": 1,
+        "right_committee_only": 1
+      }
+    },
+    {
+      "case": {
+        "id": 42,
+        "kind": "named",
+        "question": "What did Rangarajan say about formal finance?",
+        "gold": [
+          "Rangarajan.md:L9-L9"
+        ]
+      },
+      "output": {
+        "status": "answer",
+        "retrieved": [
+          "Rangarajan.md:L9-L9",
+          "Rangarajan.md:L3-L3",
+          "Rangarajan.md:L12-L12",
+          "Rangarajan.md:L6-L6",
+          "Watal.md:L6-L6"
+        ],
+        "evidence": [
+          {
+            "id": "Rangarajan.md:L9-L9",
+            "committee": "C. Rangarajan Committee on Financial Inclusion",
+            "section": [
+              "C. Rangarajan Committee on Financial Inclusion",
+              "Formal finance"
+            ],
+            "quote": "Extend the organized financial system to people with low incomes.",
+            "source": "https://www.pib.gov.in/newsite/erelcontent.aspx?lang=2&reg=48&relid=35141"
+          }
+        ]
+      },
+      "metrics": {
+        "exact": 1,
+        "cases": 1,
+        "answerable": 1,
+        "all_at_5": 1,
+        "missed": 0,
+        "single": 1,
+        "wrong_committee": 0,
+        "single_returned": 1,
+        "right_committee_only": 1
+      }
+    },
+    {
+      "case": {
+        "id": 43,
+        "kind": "paraphrase",
+        "question": "Who discussed widening formal banking access?",
+        "gold": [
+          "Rangarajan.md:L9-L9"
+        ]
+      },
+      "output": {
+        "status": "abstain",
+        "retrieved": [
+          "Watal.md:L3-L3",
+          "Rangarajan.md:L9-L9",
+          "Watal.md:L6-L6",
+          "Watal.md:L12-L12",
+          "Kumar.md:L12-L12"
+        ],
+        "evidence": []
+      },
+      "metrics": {
+        "exact": 0,
+        "cases": 1,
+        "answerable": 1,
+        "all_at_5": 1,
+        "missed": 1,
+        "single": 1,
+        "wrong_committee": 0,
+        "single_returned": 0,
+        "right_committee_only": 0
+      }
+    },
+    {
+      "case": {
+        "id": 44,
+        "kind": "wrong premise",
+        "question": "What did Watal recommend about widening formal banking access?",
+        "gold": []
+      },
+      "output": {
+        "status": "abstain",
+        "retrieved": [
+          "Watal.md:L3-L3",
+          "Watal.md:L6-L6",
+          "Watal.md:L12-L12",
+          "Watal.md:L9-L9",
+          "Rangarajan.md:L9-L9"
+        ],
+        "evidence": []
+      },
+      "metrics": {
+        "exact": 1,
+        "cases": 1,
+        "unanswerable": 1,
+        "correct_abstention": 1
+      }
+    },
+    {
+      "case": {
+        "id": 45,
+        "kind": "topic",
+        "question": "Which committee discussed poverty reduction?",
+        "gold": [
+          "Rangarajan.md:L12-L12"
+        ]
+      },
+      "output": {
+        "status": "answer",
+        "retrieved": [
+          "Rangarajan.md:L12-L12",
+          "Watal.md:L9-L9",
+          "Rangarajan.md:L9-L9",
+          "Rangarajan.md:L3-L3",
+          "Rangarajan.md:L6-L6"
+        ],
+        "evidence": [
+          {
+            "id": "Rangarajan.md:L12-L12",
+            "committee": "C. Rangarajan Committee on Financial Inclusion",
+            "section": [
+              "C. Rangarajan Committee on Financial Inclusion",
+              "Poverty reduction"
+            ],
+            "quote": "Use graduated credit to help people move out of poverty.",
+            "source": "https://www.pib.gov.in/newsite/erelcontent.aspx?lang=2&reg=48&relid=35141"
+          }
+        ]
+      },
+      "metrics": {
+        "exact": 1,
+        "cases": 1,
+        "answerable": 1,
+        "all_at_5": 1,
+        "missed": 0,
+        "single": 1,
+        "wrong_committee": 0,
+        "single_returned": 1,
+        "right_committee_only": 1
+      }
+    },
+    {
+      "case": {
+        "id": 46,
+        "kind": "named",
+        "question": "What did Rangarajan say about poverty reduction?",
+        "gold": [
+          "Rangarajan.md:L12-L12"
+        ]
+      },
+      "output": {
+        "status": "answer",
+        "retrieved": [
+          "Rangarajan.md:L12-L12",
+          "Rangarajan.md:L3-L3",
+          "Rangarajan.md:L9-L9",
+          "Rangarajan.md:L6-L6",
+          "Watal.md:L9-L9"
+        ],
+        "evidence": [
+          {
+            "id": "Rangarajan.md:L12-L12",
+            "committee": "C. Rangarajan Committee on Financial Inclusion",
+            "section": [
+              "C. Rangarajan Committee on Financial Inclusion",
+              "Poverty reduction"
+            ],
+            "quote": "Use graduated credit to help people move out of poverty.",
+            "source": "https://www.pib.gov.in/newsite/erelcontent.aspx?lang=2&reg=48&relid=35141"
+          }
+        ]
+      },
+      "metrics": {
+        "exact": 1,
+        "cases": 1,
+        "answerable": 1,
+        "all_at_5": 1,
+        "missed": 0,
+        "single": 1,
+        "wrong_committee": 0,
+        "single_returned": 1,
+        "right_committee_only": 1
+      }
+    },
+    {
+      "case": {
+        "id": 47,
+        "kind": "paraphrase",
+        "question": "Who discussed progressively larger loans?",
+        "gold": [
+          "Rangarajan.md:L12-L12"
+        ]
+      },
+      "output": {
+        "status": "abstain",
+        "retrieved": [
+          "Kumar.md:L6-L6",
+          "Kumar.md:L12-L12",
+          "Kelkar.md:L12-L12",
+          "Kelkar.md:L9-L9",
+          "Watal.md:L3-L3"
+        ],
+        "evidence": []
+      },
+      "metrics": {
+        "exact": 0,
+        "cases": 1,
+        "answerable": 1,
+        "all_at_5": 0,
+        "missed": 1,
+        "single": 1,
+        "wrong_committee": 0,
+        "single_returned": 0,
+        "right_committee_only": 0
+      }
+    },
+    {
+      "case": {
+        "id": 48,
+        "kind": "wrong premise",
+        "question": "What did Watal recommend about progressively larger loans?",
+        "gold": []
+      },
+      "output": {
+        "status": "abstain",
+        "retrieved": [
+          "Watal.md:L3-L3",
+          "Watal.md:L6-L6",
+          "Watal.md:L9-L9",
+          "Watal.md:L12-L12",
+          "Kumar.md:L6-L6"
+        ],
+        "evidence": []
+      },
+      "metrics": {
+        "exact": 1,
+        "cases": 1,
+        "unanswerable": 1,
+        "correct_abstention": 1
+      }
+    },
+    {
+      "case": {
+        "id": 49,
+        "kind": "topic",
+        "question": "Which committee discussed contract priorities?",
+        "gold": [
+          "Kelkar.md:L3-L3"
+        ]
+      },
+      "output": {
+        "status": "answer",
+        "retrieved": [
+          "Kelkar.md:L3-L3",
+          "Kumar.md:L12-L12",
+          "Debroy.md:L9-L9",
+          "Kelkar.md:L12-L12",
+          "Watal.md:L9-L9"
+        ],
+        "evidence": [
+          {
+            "id": "Kelkar.md:L3-L3",
+            "committee": "V. Kelkar Committee",
+            "section": [
+              "V. Kelkar Committee",
+              "Contract priorities"
+            ],
+            "quote": "Give service delivery more weight than fiscal benefits in PPP contracts.",
+            "source": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=133954"
+          }
+        ]
+      },
+      "metrics": {
+        "exact": 1,
+        "cases": 1,
+        "answerable": 1,
+        "all_at_5": 1,
+        "missed": 0,
+        "single": 1,
+        "wrong_committee": 0,
+        "single_returned": 1,
+        "right_committee_only": 1
+      }
+    },
+    {
+      "case": {
+        "id": 50,
+        "kind": "named",
+        "question": "What did Kelkar say about contract priorities?",
+        "gold": [
+          "Kelkar.md:L3-L3"
+        ]
+      },
+      "output": {
+        "status": "answer",
+        "retrieved": [
+          "Kelkar.md:L3-L3",
+          "Kelkar.md:L12-L12",
+          "Kelkar.md:L9-L9",
+          "Kelkar.md:L6-L6",
+          "Kumar.md:L12-L12"
+        ],
+        "evidence": [
+          {
+            "id": "Kelkar.md:L3-L3",
+            "committee": "V. Kelkar Committee",
+            "section": [
+              "V. Kelkar Committee",
+              "Contract priorities"
+            ],
+            "quote": "Give service delivery more weight than fiscal benefits in PPP contracts.",
+            "source": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=133954"
+          }
+        ]
+      },
+      "metrics": {
+        "exact": 1,
+        "cases": 1,
+        "answerable": 1,
+        "all_at_5": 1,
+        "missed": 0,
+        "single": 1,
+        "wrong_committee": 0,
+        "single_returned": 1,
+        "right_committee_only": 1
+      }
+    },
+    {
+      "case": {
+        "id": 51,
+        "kind": "paraphrase",
+        "question": "Who discussed public service over fiscal gains?",
+        "gold": [
+          "Kelkar.md:L3-L3"
+        ]
+      },
+      "output": {
+        "status": "abstain",
+        "retrieved": [
+          "Kelkar.md:L3-L3",
+          "Kelkar.md:L12-L12",
+          "Debroy.md:L9-L9",
+          "Rangarajan.md:L6-L6",
+          "Rangarajan.md:L3-L3"
+        ],
+        "evidence": []
+      },
+      "metrics": {
+        "exact": 0,
+        "cases": 1,
+        "answerable": 1,
+        "all_at_5": 1,
+        "missed": 1,
+        "single": 1,
+        "wrong_committee": 0,
+        "single_returned": 0,
+        "right_committee_only": 0
+      }
+    },
+    {
+      "case": {
+        "id": 52,
+        "kind": "wrong premise",
+        "question": "What did Kumar recommend about public service over fiscal gains?",
+        "gold": []
+      },
+      "output": {
+        "status": "abstain",
+        "retrieved": [
+          "Kelkar.md:L3-L3",
+          "Kelkar.md:L12-L12",
+          "Kumar.md:L12-L12",
+          "Kumar.md:L9-L9",
+          "Kumar.md:L3-L3"
+        ],
+        "evidence": []
+      },
+      "metrics": {
+        "exact": 1,
+        "cases": 1,
+        "unanswerable": 1,
+        "correct_abstention": 1
+      }
+    },
+    {
+      "case": {
+        "id": 53,
+        "kind": "topic",
+        "question": "Which committee discussed risk allocation?",
+        "gold": [
+          "Kelkar.md:L6-L6"
+        ]
+      },
+      "output": {
+        "status": "answer",
+        "retrieved": [
+          "Kelkar.md:L6-L6",
+          "Watal.md:L12-L12",
+          "Debroy.md:L9-L9",
+          "Debroy.md:L3-L3",
+          "Debroy.md:L6-L6"
+        ],
+        "evidence": [
+          {
+            "id": "Kelkar.md:L6-L6",
+            "committee": "V. Kelkar Committee",
+            "section": [
+              "V. Kelkar Committee",
+              "Risk allocation"
+            ],
+            "quote": "Identify risks and allocate them more carefully among PPP stakeholders.",
+            "source": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=133954"
+          }
+        ]
+      },
+      "metrics": {
+        "exact": 1,
+        "cases": 1,
+        "answerable": 1,
+        "all_at_5": 1,
+        "missed": 0,
+        "single": 1,
+        "wrong_committee": 0,
+        "single_returned": 1,
+        "right_committee_only": 1
+      }
+    },
+    {
+      "case": {
+        "id": 54,
+        "kind": "named",
+        "question": "What did Kelkar say about risk allocation?",
+        "gold": [
+          "Kelkar.md:L6-L6"
+        ]
+      },
+      "output": {
+        "status": "answer",
+        "retrieved": [
+          "Kelkar.md:L6-L6",
+          "Kelkar.md:L12-L12",
+          "Kelkar.md:L9-L9",
+          "Kelkar.md:L3-L3",
+          "Watal.md:L12-L12"
+        ],
+        "evidence": [
+          {
+            "id": "Kelkar.md:L6-L6",
+            "committee": "V. Kelkar Committee",
+            "section": [
+              "V. Kelkar Committee",
+              "Risk allocation"
+            ],
+            "quote": "Identify risks and allocate them more carefully among PPP stakeholders.",
+            "source": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=133954"
+          }
+        ]
+      },
+      "metrics": {
+        "exact": 1,
+        "cases": 1,
+        "answerable": 1,
+        "all_at_5": 1,
+        "missed": 0,
+        "single": 1,
+        "wrong_committee": 0,
+        "single_returned": 1,
+        "right_committee_only": 1
+      }
+    },
+    {
+      "case": {
+        "id": 55,
+        "kind": "paraphrase",
+        "question": "Who discussed sharing project risks?",
+        "gold": [
+          "Kelkar.md:L6-L6"
+        ]
+      },
+      "output": {
+        "status": "abstain",
+        "retrieved": [
+          "Kelkar.md:L12-L12",
+          "Kelkar.md:L6-L6",
+          "Kumar.md:L6-L6",
+          "Watal.md:L12-L12",
+          "Kelkar.md:L3-L3"
+        ],
+        "evidence": []
+      },
+      "metrics": {
+        "exact": 0,
+        "cases": 1,
+        "answerable": 1,
+        "all_at_5": 1,
+        "missed": 1,
+        "single": 1,
+        "wrong_committee": 0,
+        "single_returned": 0,
+        "right_committee_only": 0
+      }
+    },
+    {
+      "case": {
+        "id": 56,
+        "kind": "wrong premise",
+        "question": "What did Kumar recommend about sharing project risks?",
+        "gold": []
+      },
+      "output": {
+        "status": "abstain",
+        "retrieved": [
+          "Kelkar.md:L12-L12",
+          "Kelkar.md:L6-L6",
+          "Kumar.md:L3-L3",
+          "Kumar.md:L9-L9",
+          "Kumar.md:L6-L6"
+        ],
+        "evidence": []
+      },
+      "metrics": {
+        "exact": 1,
+        "cases": 1,
+        "unanswerable": 1,
+        "correct_abstention": 1
+      }
+    },
+    {
+      "case": {
+        "id": 57,
+        "kind": "topic",
+        "question": "Which committee discussed viability funding?",
+        "gold": [
+          "Kelkar.md:L9-L9"
+        ]
+      },
+      "output": {
+        "status": "answer",
+        "retrieved": [
+          "Kelkar.md:L9-L9",
+          "Watal.md:L3-L3",
+          "Kumar.md:L9-L9",
+          "Rangarajan.md:L12-L12",
+          "Kumar.md:L6-L6"
+        ],
+        "evidence": [
+          {
+            "id": "Kelkar.md:L9-L9",
+            "committee": "V. Kelkar Committee",
+            "section": [
+              "V. Kelkar Committee",
+              "Viability funding"
+            ],
+            "quote": "Use viability gap funds prudently where user charges cannot secure reliable revenues.",
+            "source": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=133954"
+          }
+        ]
+      },
+      "metrics": {
+        "exact": 1,
+        "cases": 1,
+        "answerable": 1,
+        "all_at_5": 1,
+        "missed": 0,
+        "single": 1,
+        "wrong_committee": 0,
+        "single_returned": 1,
+        "right_committee_only": 1
+      }
+    },
+    {
+      "case": {
+        "id": 58,
+        "kind": "named",
+        "question": "What did Kelkar say about viability funding?",
+        "gold": [
+          "Kelkar.md:L9-L9"
+        ]
+      },
+      "output": {
+        "status": "answer",
+        "retrieved": [
+          "Kelkar.md:L9-L9",
+          "Kelkar.md:L6-L6",
+          "Kelkar.md:L3-L3",
+          "Kelkar.md:L12-L12",
+          "Watal.md:L3-L3"
+        ],
+        "evidence": [
+          {
+            "id": "Kelkar.md:L9-L9",
+            "committee": "V. Kelkar Committee",
+            "section": [
+              "V. Kelkar Committee",
+              "Viability funding"
+            ],
+            "quote": "Use viability gap funds prudently where user charges cannot secure reliable revenues.",
+            "source": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=133954"
+          }
+        ]
+      },
+      "metrics": {
+        "exact": 1,
+        "cases": 1,
+        "answerable": 1,
+        "all_at_5": 1,
+        "missed": 0,
+        "single": 1,
+        "wrong_committee": 0,
+        "single_returned": 1,
+        "right_committee_only": 1
+      }
+    },
+    {
+      "case": {
+        "id": 59,
+        "kind": "paraphrase",
+        "question": "Who discussed funding shortfalls in toll revenue?",
+        "gold": [
+          "Kelkar.md:L9-L9"
+        ]
+      },
+      "output": {
+        "status": "abstain",
+        "retrieved": [
+          "Kelkar.md:L9-L9",
+          "Kumar.md:L6-L6",
+          "Watal.md:L3-L3",
+          "Rangarajan.md:L12-L12",
+          "Kumar.md:L12-L12"
+        ],
+        "evidence": []
+      },
+      "metrics": {
+        "exact": 0,
+        "cases": 1,
+        "answerable": 1,
+        "all_at_5": 1,
+        "missed": 1,
+        "single": 1,
+        "wrong_committee": 0,
+        "single_returned": 0,
+        "right_committee_only": 0
+      }
+    },
+    {
+      "case": {
+        "id": 60,
+        "kind": "wrong premise",
+        "question": "What did Kumar recommend about funding shortfalls in toll revenue?",
+        "gold": []
+      },
+      "output": {
+        "status": "abstain",
+        "retrieved": [
+          "Kelkar.md:L9-L9",
+          "Kumar.md:L6-L6",
+          "Kumar.md:L3-L3",
+          "Kumar.md:L12-L12",
+          "Kumar.md:L9-L9"
+        ],
+        "evidence": []
+      },
+      "metrics": {
+        "exact": 1,
+        "cases": 1,
+        "unanswerable": 1,
+        "correct_abstention": 1
+      }
+    },
+    {
+      "case": {
+        "id": 61,
+        "kind": "topic",
+        "question": "Which committee discussed project oversight?",
+        "gold": [
+          "Kelkar.md:L12-L12"
+        ]
+      },
+      "output": {
+        "status": "answer",
+        "retrieved": [
+          "Kelkar.md:L12-L12",
+          "Kelkar.md:L3-L3",
+          "Kumar.md:L3-L3",
+          "Kumar.md:L6-L6",
+          "Watal.md:L9-L9"
+        ],
+        "evidence": [
+          {
+            "id": "Kelkar.md:L12-L12",
+            "committee": "V. Kelkar Committee",
+            "section": [
+              "V. Kelkar Committee",
+              "Project oversight"
+            ],
+            "quote": "Strengthen fiscal reporting and monitor project performance closely.",
+            "source": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=133954"
+          }
+        ]
+      },
+      "metrics": {
+        "exact": 1,
+        "cases": 1,
+        "answerable": 1,
+        "all_at_5": 1,
+        "missed": 0,
+        "single": 1,
+        "wrong_committee": 0,
+        "single_returned": 1,
+        "right_committee_only": 1
+      }
+    },
+    {
+      "case": {
+        "id": 62,
+        "kind": "named",
+        "question": "What did Kelkar say about project oversight?",
+        "gold": [
+          "Kelkar.md:L12-L12"
+        ]
+      },
+      "output": {
+        "status": "answer",
+        "retrieved": [
+          "Kelkar.md:L12-L12",
+          "Kelkar.md:L6-L6",
+          "Kelkar.md:L3-L3",
+          "Kelkar.md:L9-L9",
+          "Kumar.md:L3-L3"
+        ],
+        "evidence": [
+          {
+            "id": "Kelkar.md:L12-L12",
+            "committee": "V. Kelkar Committee",
+            "section": [
+              "V. Kelkar Committee",
+              "Project oversight"
+            ],
+            "quote": "Strengthen fiscal reporting and monitor project performance closely.",
+            "source": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=133954"
+          }
+        ]
+      },
+      "metrics": {
+        "exact": 1,
+        "cases": 1,
+        "answerable": 1,
+        "all_at_5": 1,
+        "missed": 0,
+        "single": 1,
+        "wrong_committee": 0,
+        "single_returned": 1,
+        "right_committee_only": 1
+      }
+    },
+    {
+      "case": {
+        "id": 63,
+        "kind": "paraphrase",
+        "question": "Who discussed tracking project performance?",
+        "gold": [
+          "Kelkar.md:L12-L12"
+        ]
+      },
+      "output": {
+        "status": "abstain",
+        "retrieved": [
+          "Kelkar.md:L12-L12",
+          "Kelkar.md:L3-L3",
+          "Kumar.md:L3-L3",
+          "Rangarajan.md:L9-L9",
+          "Debroy.md:L6-L6"
+        ],
+        "evidence": []
+      },
+      "metrics": {
+        "exact": 0,
+        "cases": 1,
+        "answerable": 1,
+        "all_at_5": 1,
+        "missed": 1,
+        "single": 1,
+        "wrong_committee": 0,
+        "single_returned": 0,
+        "right_committee_only": 0
+      }
+    },
+    {
+      "case": {
+        "id": 64,
+        "kind": "wrong premise",
+        "question": "What did Kumar recommend about tracking project performance?",
+        "gold": []
+      },
+      "output": {
+        "status": "abstain",
+        "retrieved": [
+          "Kelkar.md:L12-L12",
+          "Kumar.md:L3-L3",
+          "Kumar.md:L6-L6",
+          "Kumar.md:L9-L9",
+          "Kumar.md:L12-L12"
+        ],
+        "evidence": []
+      },
+      "metrics": {
+        "exact": 1,
+        "cases": 1,
+        "unanswerable": 1,
+        "correct_abstention": 1
+      }
+    },
+    {
+      "case": {
+        "id": 65,
+        "kind": "topic",
+        "question": "Which committee discussed digital payments?",
+        "gold": [
+          "Watal.md:L3-L3"
+        ]
+      },
+      "output": {
+        "status": "review",
+        "retrieved": [
+          "Watal.md:L3-L3",
+          "Watal.md:L6-L6",
+          "Watal.md:L9-L9",
+          "Rangarajan.md:L6-L6",
+          "Watal.md:L12-L12"
+        ],
+        "evidence": [
+          {
+            "id": "Watal.md:L3-L3",
+            "committee": "Ratan P. Watal Committee",
+            "section": [
+              "Ratan P. Watal Committee",
+              "Digital payments"
+            ],
+            "quote": "Promote competition, open access and interoperability in payments.",
+            "source": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=155245"
+          },
+          {
+            "id": "Watal.md:L6-L6",
+            "committee": "Ratan P. Watal Committee",
+            "section": [
+              "Ratan P. Watal Committee",
+              "Digital inclusion"
+            ],
+            "quote": "Bring financially and socially excluded groups into digital payments.",
+            "source": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=155245"
+          }
+        ]
+      },
+      "metrics": {
+        "exact": 0,
+        "cases": 1,
+        "answerable": 1,
+        "all_at_5": 1,
+        "missed": 0,
+        "single": 1,
+        "wrong_committee": 0,
+        "single_returned": 1,
+        "right_committee_only": 1
+      }
+    },
+    {
+      "case": {
+        "id": 66,
+        "kind": "named",
+        "question": "What did Watal say about digital payments?",
+        "gold": [
+          "Watal.md:L3-L3"
+        ]
+      },
+      "output": {
+        "status": "review",
+        "retrieved": [
+          "Watal.md:L3-L3",
+          "Watal.md:L6-L6",
+          "Watal.md:L9-L9",
+          "Watal.md:L12-L12",
+          "Rangarajan.md:L6-L6"
+        ],
+        "evidence": [
+          {
+            "id": "Watal.md:L3-L3",
+            "committee": "Ratan P. Watal Committee",
+            "section": [
+              "Ratan P. Watal Committee",
+              "Digital payments"
+            ],
+            "quote": "Promote competition, open access and interoperability in payments.",
+            "source": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=155245"
+          },
+          {
+            "id": "Watal.md:L6-L6",
+            "committee": "Ratan P. Watal Committee",
+            "section": [
+              "Ratan P. Watal Committee",
+              "Digital inclusion"
+            ],
+            "quote": "Bring financially and socially excluded groups into digital payments.",
+            "source": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=155245"
+          }
+        ]
+      },
+      "metrics": {
+        "exact": 0,
+        "cases": 1,
+        "answerable": 1,
+        "all_at_5": 1,
+        "missed": 0,
+        "single": 1,
+        "wrong_committee": 0,
+        "single_returned": 1,
+        "right_committee_only": 1
+      }
+    },
+    {
+      "case": {
+        "id": 67,
+        "kind": "paraphrase",
+        "question": "Who discussed interoperable payment systems?",
+        "gold": [
+          "Watal.md:L3-L3"
+        ]
+      },
+      "output": {
+        "status": "abstain",
+        "retrieved": [
+          "Watal.md:L12-L12",
+          "Watal.md:L3-L3",
+          "Watal.md:L6-L6",
+          "Debroy.md:L6-L6",
+          "Rangarajan.md:L6-L6"
+        ],
+        "evidence": []
+      },
+      "metrics": {
+        "exact": 0,
+        "cases": 1,
+        "answerable": 1,
+        "all_at_5": 1,
+        "missed": 1,
+        "single": 1,
+        "wrong_committee": 0,
+        "single_returned": 0,
+        "right_committee_only": 0
+      }
+    },
+    {
+      "case": {
+        "id": 68,
+        "kind": "wrong premise",
+        "question": "What did Debroy recommend about interoperable payment systems?",
+        "gold": []
+      },
+      "output": {
+        "status": "abstain",
+        "retrieved": [
+          "Watal.md:L12-L12",
+          "Debroy.md:L3-L3",
+          "Debroy.md:L6-L6",
+          "Debroy.md:L9-L9",
+          "Debroy.md:L12-L12"
+        ],
+        "evidence": []
+      },
+      "metrics": {
+        "exact": 1,
+        "cases": 1,
+        "unanswerable": 1,
+        "correct_abstention": 1
+      }
+    },
+    {
+      "case": {
+        "id": 69,
+        "kind": "topic",
+        "question": "Which committee discussed digital inclusion?",
+        "gold": [
+          "Watal.md:L6-L6"
+        ]
+      },
+      "output": {
+        "status": "answer",
+        "retrieved": [
+          "Watal.md:L6-L6",
+          "Watal.md:L3-L3",
+          "Rangarajan.md:L3-L3",
+          "Rangarajan.md:L6-L6",
+          "Watal.md:L9-L9"
+        ],
+        "evidence": [
+          {
+            "id": "Watal.md:L6-L6",
+            "committee": "Ratan P. Watal Committee",
+            "section": [
+              "Ratan P. Watal Committee",
+              "Digital inclusion"
+            ],
+            "quote": "Bring financially and socially excluded groups into digital payments.",
+            "source": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=155245"
+          }
+        ]
+      },
+      "metrics": {
+        "exact": 1,
+        "cases": 1,
+        "answerable": 1,
+        "all_at_5": 1,
+        "missed": 0,
+        "single": 1,
+        "wrong_committee": 0,
+        "single_returned": 1,
+        "right_committee_only": 1
+      }
+    },
+    {
+      "case": {
+        "id": 70,
+        "kind": "named",
+        "question": "What did Watal say about digital inclusion?",
+        "gold": [
+          "Watal.md:L6-L6"
+        ]
+      },
+      "output": {
+        "status": "answer",
+        "retrieved": [
+          "Watal.md:L6-L6",
+          "Watal.md:L3-L3",
+          "Watal.md:L9-L9",
+          "Rangarajan.md:L6-L6",
+          "Rangarajan.md:L3-L3"
+        ],
+        "evidence": [
+          {
+            "id": "Watal.md:L6-L6",
+            "committee": "Ratan P. Watal Committee",
+            "section": [
+              "Ratan P. Watal Committee",
+              "Digital inclusion"
+            ],
+            "quote": "Bring financially and socially excluded groups into digital payments.",
+            "source": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=155245"
+          }
+        ]
+      },
+      "metrics": {
+        "exact": 1,
+        "cases": 1,
+        "answerable": 1,
+        "all_at_5": 1,
+        "missed": 0,
+        "single": 1,
+        "wrong_committee": 0,
+        "single_returned": 1,
+        "right_committee_only": 1
+      }
+    },
+    {
+      "case": {
+        "id": 71,
+        "kind": "paraphrase",
+        "question": "Who discussed including marginalized digital users?",
+        "gold": [
+          "Watal.md:L6-L6"
+        ]
+      },
+      "output": {
+        "status": "abstain",
+        "retrieved": [
+          "Watal.md:L6-L6",
+          "Watal.md:L3-L3",
+          "Kumar.md:L6-L6",
+          "Kumar.md:L12-L12",
+          "Watal.md:L9-L9"
+        ],
+        "evidence": []
+      },
+      "metrics": {
+        "exact": 0,
+        "cases": 1,
+        "answerable": 1,
+        "all_at_5": 1,
+        "missed": 1,
+        "single": 1,
+        "wrong_committee": 0,
+        "single_returned": 0,
+        "right_committee_only": 0
+      }
+    },
+    {
+      "case": {
+        "id": 72,
+        "kind": "wrong premise",
+        "question": "What did Debroy recommend about including marginalized digital users?",
+        "gold": []
+      },
+      "output": {
+        "status": "abstain",
+        "retrieved": [
+          "Watal.md:L6-L6",
+          "Watal.md:L3-L3",
+          "Kumar.md:L12-L12",
+          "Watal.md:L9-L9",
+          "Kumar.md:L6-L6"
+        ],
+        "evidence": []
+      },
+      "metrics": {
+        "exact": 1,
+        "cases": 1,
+        "unanswerable": 1,
+        "correct_abstention": 1
+      }
+    },
+    {
+      "case": {
+        "id": 73,
+        "kind": "topic",
+        "question": "Which committee discussed technology adoption?",
+        "gold": [
+          "Watal.md:L9-L9"
+        ]
+      },
+      "output": {
+        "status": "answer",
+        "retrieved": [
+          "Watal.md:L9-L9",
+          "Rangarajan.md:L12-L12",
+          "Watal.md:L6-L6",
+          "Debroy.md:L3-L3",
+          "Kumar.md:L6-L6"
+        ],
+        "evidence": [
+          {
+            "id": "Watal.md:L9-L9",
+            "committee": "Ratan P. Watal Committee",
+            "section": [
+              "Ratan P. Watal Committee",
+              "Technology adoption"
+            ],
+            "quote": "Accommodate emerging technologies while protecting digital transaction security.",
+            "source": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=155245"
+          }
+        ]
+      },
+      "metrics": {
+        "exact": 1,
+        "cases": 1,
+        "answerable": 1,
+        "all_at_5": 1,
+        "missed": 0,
+        "single": 1,
+        "wrong_committee": 0,
+        "single_returned": 1,
+        "right_committee_only": 1
+      }
+    },
+    {
+      "case": {
+        "id": 74,
+        "kind": "named",
+        "question": "What did Watal say about technology adoption?",
+        "gold": [
+          "Watal.md:L9-L9"
+        ]
+      },
+      "output": {
+        "status": "answer",
+        "retrieved": [
+          "Watal.md:L9-L9",
+          "Watal.md:L6-L6",
+          "Watal.md:L3-L3",
+          "Watal.md:L12-L12",
+          "Rangarajan.md:L12-L12"
+        ],
+        "evidence": [
+          {
+            "id": "Watal.md:L9-L9",
+            "committee": "Ratan P. Watal Committee",
+            "section": [
+              "Ratan P. Watal Committee",
+              "Technology adoption"
+            ],
+            "quote": "Accommodate emerging technologies while protecting digital transaction security.",
+            "source": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=155245"
+          }
+        ]
+      },
+      "metrics": {
+        "exact": 1,
+        "cases": 1,
+        "answerable": 1,
+        "all_at_5": 1,
+        "missed": 0,
+        "single": 1,
+        "wrong_committee": 0,
+        "single_returned": 1,
+        "right_committee_only": 1
+      }
+    },
+    {
+      "case": {
+        "id": 75,
+        "kind": "paraphrase",
+        "question": "Who discussed secure adoption of new technology?",
+        "gold": [
+          "Watal.md:L9-L9"
+        ]
+      },
+      "output": {
+        "status": "abstain",
+        "retrieved": [
+          "Watal.md:L9-L9",
+          "Kelkar.md:L9-L9",
+          "Watal.md:L12-L12",
+          "Rangarajan.md:L12-L12",
+          "Watal.md:L6-L6"
+        ],
+        "evidence": []
+      },
+      "metrics": {
+        "exact": 0,
+        "cases": 1,
+        "answerable": 1,
+        "all_at_5": 1,
+        "missed": 1,
+        "single": 1,
+        "wrong_committee": 0,
+        "single_returned": 0,
+        "right_committee_only": 0
+      }
+    },
+    {
+      "case": {
+        "id": 76,
+        "kind": "wrong premise",
+        "question": "What did Debroy recommend about secure adoption of new technology?",
+        "gold": []
+      },
+      "output": {
+        "status": "abstain",
+        "retrieved": [
+          "Watal.md:L9-L9",
+          "Debroy.md:L3-L3",
+          "Kelkar.md:L9-L9",
+          "Debroy.md:L6-L6",
+          "Debroy.md:L9-L9"
+        ],
+        "evidence": []
+      },
+      "metrics": {
+        "exact": 1,
+        "cases": 1,
+        "unanswerable": 1,
+        "correct_abstention": 1
+      }
+    },
+    {
+      "case": {
+        "id": 77,
+        "kind": "topic",
+        "question": "Which committee discussed market entry?",
+        "gold": [
+          "Watal.md:L12-L12"
+        ]
+      },
+      "output": {
+        "status": "answer",
+        "retrieved": [
+          "Watal.md:L12-L12",
+          "Kelkar.md:L6-L6",
+          "Kumar.md:L12-L12",
+          "Watal.md:L6-L6",
+          "Watal.md:L3-L3"
+        ],
+        "evidence": [
+          {
+            "id": "Watal.md:L12-L12",
+            "committee": "Ratan P. Watal Committee",
+            "section": [
+              "Ratan P. Watal Committee",
+              "Market entry"
+            ],
+            "quote": "Ensure a level playing field for existing stakeholders and new payment providers.",
+            "source": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=155245"
+          }
+        ]
+      },
+      "metrics": {
+        "exact": 1,
+        "cases": 1,
+        "answerable": 1,
+        "all_at_5": 1,
+        "missed": 0,
+        "single": 1,
+        "wrong_committee": 0,
+        "single_returned": 1,
+        "right_committee_only": 1
+      }
+    },
+    {
+      "case": {
+        "id": 78,
+        "kind": "named",
+        "question": "What did Watal say about market entry?",
+        "gold": [
+          "Watal.md:L12-L12"
+        ]
+      },
+      "output": {
+        "status": "answer",
+        "retrieved": [
+          "Watal.md:L12-L12",
+          "Watal.md:L3-L3",
+          "Watal.md:L6-L6",
+          "Watal.md:L9-L9",
+          "Kelkar.md:L6-L6"
+        ],
+        "evidence": [
+          {
+            "id": "Watal.md:L12-L12",
+            "committee": "Ratan P. Watal Committee",
+            "section": [
+              "Ratan P. Watal Committee",
+              "Market entry"
+            ],
+            "quote": "Ensure a level playing field for existing stakeholders and new payment providers.",
+            "source": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=155245"
+          }
+        ]
+      },
+      "metrics": {
+        "exact": 1,
+        "cases": 1,
+        "answerable": 1,
+        "all_at_5": 1,
+        "missed": 0,
+        "single": 1,
+        "wrong_committee": 0,
+        "single_returned": 1,
+        "right_committee_only": 1
+      }
+    },
+    {
+      "case": {
+        "id": 79,
+        "kind": "paraphrase",
+        "question": "Who discussed fair conditions for payment newcomers?",
+        "gold": [
+          "Watal.md:L12-L12"
+        ]
+      },
+      "output": {
+        "status": "abstain",
+        "retrieved": [
+          "Watal.md:L12-L12",
+          "Watal.md:L3-L3",
+          "Watal.md:L6-L6",
+          "Kumar.md:L12-L12",
+          "Kumar.md:L3-L3"
+        ],
+        "evidence": []
+      },
+      "metrics": {
+        "exact": 0,
+        "cases": 1,
+        "answerable": 1,
+        "all_at_5": 1,
+        "missed": 1,
+        "single": 1,
+        "wrong_committee": 0,
+        "single_returned": 0,
+        "right_committee_only": 0
+      }
+    },
+    {
+      "case": {
+        "id": 80,
+        "kind": "wrong premise",
+        "question": "What did Debroy recommend about fair conditions for payment newcomers?",
+        "gold": []
+      },
+      "output": {
+        "status": "abstain",
+        "retrieved": [
+          "Watal.md:L12-L12",
+          "Debroy.md:L3-L3",
+          "Debroy.md:L6-L6",
+          "Debroy.md:L9-L9",
+          "Debroy.md:L12-L12"
+        ],
+        "evidence": []
+      },
+      "metrics": {
+        "exact": 1,
+        "cases": 1,
+        "unanswerable": 1,
+        "correct_abstention": 1
+      }
+    },
+    {
+      "case": {
+        "id": 81,
+        "kind": "two topics",
+        "question": "Which committees discussed food procurement and formal finance?",
+        "gold": [
+          "Kumar.md:L3-L3",
+          "Rangarajan.md:L9-L9"
+        ]
+      },
+      "output": {
+        "status": "review",
+        "retrieved": [
+          "Kumar.md:L3-L3",
+          "Rangarajan.md:L9-L9",
+          "Debroy.md:L6-L6",
+          "Rangarajan.md:L6-L6",
+          "Kumar.md:L12-L12"
+        ],
+        "evidence": [
+          {
+            "id": "Kumar.md:L3-L3",
+            "committee": "Shanta Kumar Committee",
+            "section": [
+              "Shanta Kumar Committee",
+              "Food procurement"
+            ],
+            "quote": "Transfer FCI procurement operations to experienced states.",
+            "source": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=116125"
+          },
+          {
+            "id": "Rangarajan.md:L9-L9",
+            "committee": "C. Rangarajan Committee on Financial Inclusion",
+            "section": [
+              "C. Rangarajan Committee on Financial Inclusion",
+              "Formal finance"
+            ],
+            "quote": "Extend the organized financial system to people with low incomes.",
+            "source": "https://www.pib.gov.in/newsite/erelcontent.aspx?lang=2&reg=48&relid=35141"
+          }
+        ]
+      },
+      "metrics": {
+        "exact": 1,
+        "cases": 1,
+        "answerable": 1,
+        "all_at_5": 1,
+        "missed": 0
+      }
+    },
+    {
+      "case": {
+        "id": 82,
+        "kind": "two topics",
+        "question": "Which committees discussed farmer distress and poverty reduction?",
+        "gold": [
+          "Kumar.md:L6-L6",
+          "Rangarajan.md:L12-L12"
+        ]
+      },
+      "output": {
+        "status": "review",
+        "retrieved": [
+          "Kumar.md:L6-L6",
+          "Rangarajan.md:L12-L12",
+          "Kumar.md:L12-L12",
+          "Watal.md:L9-L9",
+          "Watal.md:L6-L6"
+        ],
+        "evidence": [
+          {
+            "id": "Kumar.md:L6-L6",
+            "committee": "Shanta Kumar Committee",
+            "section": [
+              "Shanta Kumar Committee",
+              "Farmer distress"
+            ],
+            "quote": "Shift FCI attention toward eastern regions including Bihar and Assam where small farmers face distress sales.",
+            "source": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=116125"
+          },
+          {
+            "id": "Rangarajan.md:L12-L12",
+            "committee": "C. Rangarajan Committee on Financial Inclusion",
+            "section": [
+              "C. Rangarajan Committee on Financial Inclusion",
+              "Poverty reduction"
+            ],
+            "quote": "Use graduated credit to help people move out of poverty.",
+            "source": "https://www.pib.gov.in/newsite/erelcontent.aspx?lang=2&reg=48&relid=35141"
+          }
+        ]
+      },
+      "metrics": {
+        "exact": 1,
+        "cases": 1,
+        "answerable": 1,
+        "all_at_5": 1,
+        "missed": 0
+      }
+    },
+    {
+      "case": {
+        "id": 83,
+        "kind": "two topics",
+        "question": "Which committees discussed grain quality and contract priorities?",
+        "gold": [
+          "Kumar.md:L9-L9",
+          "Kelkar.md:L3-L3"
+        ]
+      },
+      "output": {
+        "status": "review",
+        "retrieved": [
+          "Kumar.md:L9-L9",
+          "Kelkar.md:L3-L3",
+          "Kelkar.md:L9-L9",
+          "Kumar.md:L12-L12",
+          "Kumar.md:L3-L3"
+        ],
+        "evidence": [
+          {
+            "id": "Kumar.md:L9-L9",
+            "committee": "Shanta Kumar Committee",
+            "section": [
+              "Shanta Kumar Committee",
+              "Grain quality"
+            ],
+            "quote": "Make quality checks transparent and mechanical.",
+            "source": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=116125"
+          },
+          {
+            "id": "Kelkar.md:L3-L3",
+            "committee": "V. Kelkar Committee",
+            "section": [
+              "V. Kelkar Committee",
+              "Contract priorities"
+            ],
+            "quote": "Give service delivery more weight than fiscal benefits in PPP contracts.",
+            "source": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=133954"
+          }
+        ]
+      },
+      "metrics": {
+        "exact": 1,
+        "cases": 1,
+        "answerable": 1,
+        "all_at_5": 1,
+        "missed": 0
+      }
+    },
+    {
+      "case": {
+        "id": 84,
+        "kind": "two topics",
+        "question": "Which committees discussed storage contracts and risk allocation?",
+        "gold": [
+          "Kumar.md:L12-L12",
+          "Kelkar.md:L6-L6"
+        ]
+      },
+      "output": {
+        "status": "review",
+        "retrieved": [
+          "Kumar.md:L12-L12",
+          "Kelkar.md:L6-L6",
+          "Kelkar.md:L3-L3",
+          "Watal.md:L12-L12",
+          "Debroy.md:L9-L9"
+        ],
+        "evidence": [
+          {
+            "id": "Kumar.md:L12-L12",
+            "committee": "Shanta Kumar Committee",
+            "section": [
+              "Shanta Kumar Committee",
+              "Storage contracts"
+            ],
+            "quote": "Use competitive outsourcing for stocking operations including private providers.",
+            "source": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=116125"
+          },
+          {
+            "id": "Kelkar.md:L6-L6",
+            "committee": "V. Kelkar Committee",
+            "section": [
+              "V. Kelkar Committee",
+              "Risk allocation"
+            ],
+            "quote": "Identify risks and allocate them more carefully among PPP stakeholders.",
+            "source": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=133954"
+          }
+        ]
+      },
+      "metrics": {
+        "exact": 1,
+        "cases": 1,
+        "answerable": 1,
+        "all_at_5": 1,
+        "missed": 0
+      }
+    },
+    {
+      "case": {
+        "id": 85,
+        "kind": "two topics",
+        "question": "Which committees discussed railway regulation and viability funding?",
+        "gold": [
+          "Debroy.md:L3-L3",
+          "Kelkar.md:L9-L9"
+        ]
+      },
+      "output": {
+        "status": "review",
+        "retrieved": [
+          "Debroy.md:L3-L3",
+          "Kelkar.md:L9-L9",
+          "Debroy.md:L12-L12",
+          "Watal.md:L3-L3",
+          "Debroy.md:L6-L6"
+        ],
+        "evidence": [
+          {
+            "id": "Debroy.md:L3-L3",
+            "committee": "Bibek Debroy Committee (interim)",
+            "section": [
+              "Bibek Debroy Committee (interim)",
+              "Railway regulation"
+            ],
+            "quote": "Separate rail policy, regulation and operations.",
+            "source": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=118629"
+          },
+          {
+            "id": "Kelkar.md:L9-L9",
+            "committee": "V. Kelkar Committee",
+            "section": [
+              "V. Kelkar Committee",
+              "Viability funding"
+            ],
+            "quote": "Use viability gap funds prudently where user charges cannot secure reliable revenues.",
+            "source": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=133954"
+          }
+        ]
+      },
+      "metrics": {
+        "exact": 1,
+        "cases": 1,
+        "answerable": 1,
+        "all_at_5": 1,
+        "missed": 0
+      }
+    },
+    {
+      "case": {
+        "id": 86,
+        "kind": "two topics",
+        "question": "Which committees discussed rail infrastructure and project oversight?",
+        "gold": [
+          "Debroy.md:L6-L6",
+          "Kelkar.md:L12-L12"
+        ]
+      },
+      "output": {
+        "status": "review",
+        "retrieved": [
+          "Debroy.md:L6-L6",
+          "Kelkar.md:L12-L12",
+          "Debroy.md:L3-L3",
+          "Kelkar.md:L3-L3",
+          "Debroy.md:L9-L9"
+        ],
+        "evidence": [
+          {
+            "id": "Debroy.md:L6-L6",
+            "committee": "Bibek Debroy Committee (interim)",
+            "section": [
+              "Bibek Debroy Committee (interim)",
+              "Rail infrastructure"
+            ],
+            "quote": "Separate track management from train operations into two organizations.",
+            "source": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=118629"
+          },
+          {
+            "id": "Kelkar.md:L12-L12",
+            "committee": "V. Kelkar Committee",
+            "section": [
+              "V. Kelkar Committee",
+              "Project oversight"
+            ],
+            "quote": "Strengthen fiscal reporting and monitor project performance closely.",
+            "source": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=133954"
+          }
+        ]
+      },
+      "metrics": {
+        "exact": 1,
+        "cases": 1,
+        "answerable": 1,
+        "all_at_5": 1,
+        "missed": 0
+      }
+    },
+    {
+      "case": {
+        "id": 87,
+        "kind": "two topics",
+        "question": "Which committees discussed private participation and digital payments?",
+        "gold": [
+          "Debroy.md:L9-L9",
+          "Watal.md:L3-L3"
+        ]
+      },
+      "output": {
+        "status": "review",
+        "retrieved": [
+          "Debroy.md:L9-L9",
+          "Watal.md:L3-L3",
+          "Kumar.md:L12-L12",
+          "Watal.md:L6-L6",
+          "Debroy.md:L6-L6"
+        ],
+        "evidence": [
+          {
+            "id": "Debroy.md:L9-L9",
+            "committee": "Bibek Debroy Committee (interim)",
+            "section": [
+              "Bibek Debroy Committee (interim)",
+              "Private participation"
+            ],
+            "quote": "Allow private participation in passenger and freight train services.",
+            "source": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=118629"
+          },
+          {
+            "id": "Watal.md:L3-L3",
+            "committee": "Ratan P. Watal Committee",
+            "section": [
+              "Ratan P. Watal Committee",
+              "Digital payments"
+            ],
+            "quote": "Promote competition, open access and interoperability in payments.",
+            "source": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=155245"
+          },
+          {
+            "id": "Watal.md:L6-L6",
+            "committee": "Ratan P. Watal Committee",
+            "section": [
+              "Ratan P. Watal Committee",
+              "Digital inclusion"
+            ],
+            "quote": "Bring financially and socially excluded groups into digital payments.",
+            "source": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=155245"
+          }
+        ]
+      },
+      "metrics": {
+        "exact": 0,
+        "cases": 1,
+        "answerable": 1,
+        "all_at_5": 1,
+        "missed": 0
+      }
+    },
+    {
+      "case": {
+        "id": 88,
+        "kind": "two topics",
+        "question": "Which committees discussed railway budget and digital inclusion?",
+        "gold": [
+          "Debroy.md:L12-L12",
+          "Watal.md:L6-L6"
+        ]
+      },
+      "output": {
+        "status": "review",
+        "retrieved": [
+          "Debroy.md:L12-L12",
+          "Watal.md:L6-L6",
+          "Debroy.md:L3-L3",
+          "Watal.md:L3-L3",
+          "Debroy.md:L6-L6"
+        ],
+        "evidence": [
+          {
+            "id": "Debroy.md:L12-L12",
+            "committee": "Bibek Debroy Committee (interim)",
+            "section": [
+              "Bibek Debroy Committee (interim)",
+              "Railway budget"
+            ],
+            "quote": "Merge the railway budget into the general budget in stages.",
+            "source": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=118629"
+          },
+          {
+            "id": "Watal.md:L6-L6",
+            "committee": "Ratan P. Watal Committee",
+            "section": [
+              "Ratan P. Watal Committee",
+              "Digital inclusion"
+            ],
+            "quote": "Bring financially and socially excluded groups into digital payments.",
+            "source": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=155245"
+          }
+        ]
+      },
+      "metrics": {
+        "exact": 1,
+        "cases": 1,
+        "answerable": 1,
+        "all_at_5": 1,
+        "missed": 0
+      }
+    },
+    {
+      "case": {
+        "id": 89,
+        "kind": "two topics",
+        "question": "Which committees discussed financial inclusion and technology adoption?",
+        "gold": [
+          "Rangarajan.md:L3-L3",
+          "Watal.md:L9-L9"
+        ]
+      },
+      "output": {
+        "status": "review",
+        "retrieved": [
+          "Rangarajan.md:L3-L3",
+          "Watal.md:L9-L9",
+          "Rangarajan.md:L6-L6",
+          "Rangarajan.md:L12-L12",
+          "Rangarajan.md:L9-L9"
+        ],
+        "evidence": [
+          {
+            "id": "Rangarajan.md:L3-L3",
+            "committee": "C. Rangarajan Committee on Financial Inclusion",
+            "section": [
+              "C. Rangarajan Committee on Financial Inclusion",
+              "Financial inclusion"
+            ],
+            "quote": "Make financial services affordable for disadvantaged and low-income groups.",
+            "source": "https://www.pib.gov.in/newsite/erelcontent.aspx?lang=2&reg=48&relid=35141"
+          },
+          {
+            "id": "Rangarajan.md:L6-L6",
+            "committee": "C. Rangarajan Committee on Financial Inclusion",
+            "section": [
+              "C. Rangarajan Committee on Financial Inclusion",
+              "Financial services"
+            ],
+            "quote": "Include savings, credit, insurance, payments and remittances in the scope of financial inclusion.",
+            "source": "https://www.pib.gov.in/newsite/erelcontent.aspx?lang=2&reg=48&relid=35141"
+          },
+          {
+            "id": "Rangarajan.md:L9-L9",
+            "committee": "C. Rangarajan Committee on Financial Inclusion",
+            "section": [
+              "C. Rangarajan Committee on Financial Inclusion",
+              "Formal finance"
+            ],
+            "quote": "Extend the organized financial system to people with low incomes.",
+            "source": "https://www.pib.gov.in/newsite/erelcontent.aspx?lang=2&reg=48&relid=35141"
+          },
+          {
+            "id": "Rangarajan.md:L12-L12",
+            "committee": "C. Rangarajan Committee on Financial Inclusion",
+            "section": [
+              "C. Rangarajan Committee on Financial Inclusion",
+              "Poverty reduction"
+            ],
+            "quote": "Use graduated credit to help people move out of poverty.",
+            "source": "https://www.pib.gov.in/newsite/erelcontent.aspx?lang=2&reg=48&relid=35141"
+          },
+          {
+            "id": "Watal.md:L9-L9",
+            "committee": "Ratan P. Watal Committee",
+            "section": [
+              "Ratan P. Watal Committee",
+              "Technology adoption"
+            ],
+            "quote": "Accommodate emerging technologies while protecting digital transaction security.",
+            "source": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=155245"
+          }
+        ]
+      },
+      "metrics": {
+        "exact": 0,
+        "cases": 1,
+        "answerable": 1,
+        "all_at_5": 1,
+        "missed": 0
+      }
+    },
+    {
+      "case": {
+        "id": 90,
+        "kind": "two topics",
+        "question": "Which committees discussed financial services and market entry?",
+        "gold": [
+          "Rangarajan.md:L6-L6",
+          "Watal.md:L12-L12"
+        ]
+      },
+      "output": {
+        "status": "review",
+        "retrieved": [
+          "Rangarajan.md:L3-L3",
+          "Watal.md:L12-L12",
+          "Rangarajan.md:L6-L6",
+          "Kelkar.md:L6-L6",
+          "Rangarajan.md:L9-L9"
+        ],
+        "evidence": [
+          {
+            "id": "Rangarajan.md:L3-L3",
+            "committee": "C. Rangarajan Committee on Financial Inclusion",
+            "section": [
+              "C. Rangarajan Committee on Financial Inclusion",
+              "Financial inclusion"
+            ],
+            "quote": "Make financial services affordable for disadvantaged and low-income groups.",
+            "source": "https://www.pib.gov.in/newsite/erelcontent.aspx?lang=2&reg=48&relid=35141"
+          },
+          {
+            "id": "Rangarajan.md:L6-L6",
+            "committee": "C. Rangarajan Committee on Financial Inclusion",
+            "section": [
+              "C. Rangarajan Committee on Financial Inclusion",
+              "Financial services"
+            ],
+            "quote": "Include savings, credit, insurance, payments and remittances in the scope of financial inclusion.",
+            "source": "https://www.pib.gov.in/newsite/erelcontent.aspx?lang=2&reg=48&relid=35141"
+          },
+          {
+            "id": "Watal.md:L12-L12",
+            "committee": "Ratan P. Watal Committee",
+            "section": [
+              "Ratan P. Watal Committee",
+              "Market entry"
+            ],
+            "quote": "Ensure a level playing field for existing stakeholders and new payment providers.",
+            "source": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=155245"
+          }
+        ]
+      },
+      "metrics": {
+        "exact": 0,
+        "cases": 1,
+        "answerable": 1,
+        "all_at_5": 1,
+        "missed": 0
+      }
+    },
+    {
+      "case": {
+        "id": 91,
+        "kind": "absent",
+        "question": "Who proposed changes to lunar exploration?",
+        "gold": []
+      },
+      "output": {
+        "status": "abstain",
+        "retrieved": [
+          "Kumar.md:L3-L3",
+          "Debroy.md:L6-L6",
+          "Debroy.md:L3-L3",
+          "Kumar.md:L12-L12",
+          "Kelkar.md:L9-L9"
+        ],
+        "evidence": []
+      },
+      "metrics": {
+        "exact": 1,
+        "cases": 1,
+        "unanswerable": 1,
+        "correct_abstention": 1
+      }
+    },
+    {
+      "case": {
+        "id": 92,
+        "kind": "absent",
+        "question": "Who proposed changes to airport taxes?",
+        "gold": []
+      },
+      "output": {
+        "status": "abstain",
+        "retrieved": [
+          "Kelkar.md:L12-L12",
+          "Kumar.md:L3-L3",
+          "Kelkar.md:L9-L9",
+          "Kumar.md:L9-L9",
+          "Rangarajan.md:L12-L12"
+        ],
+        "evidence": []
+      },
+      "metrics": {
+        "exact": 1,
+        "cases": 1,
+        "unanswerable": 1,
+        "correct_abstention": 1
+      }
+    },
+    {
+      "case": {
+        "id": 93,
+        "kind": "absent",
+        "question": "Who proposed changes to electric scooters?",
+        "gold": []
+      },
+      "output": {
+        "status": "abstain",
+        "retrieved": [
+          "Kumar.md:L3-L3",
+          "Kelkar.md:L12-L12",
+          "Kelkar.md:L9-L9",
+          "Kumar.md:L9-L9",
+          "Watal.md:L3-L3"
+        ],
+        "evidence": []
+      },
+      "metrics": {
+        "exact": 1,
+        "cases": 1,
+        "unanswerable": 1,
+        "correct_abstention": 1
+      }
+    },
+    {
+      "case": {
+        "id": 94,
+        "kind": "absent",
+        "question": "Who proposed changes to vaccine imports?",
+        "gold": []
+      },
+      "output": {
+        "status": "abstain",
+        "retrieved": [
+          "Kelkar.md:L12-L12",
+          "Kumar.md:L3-L3",
+          "Kelkar.md:L9-L9",
+          "Kumar.md:L9-L9",
+          "Watal.md:L3-L3"
+        ],
+        "evidence": []
+      },
+      "metrics": {
+        "exact": 1,
+        "cases": 1,
+        "unanswerable": 1,
+        "correct_abstention": 1
+      }
+    },
+    {
+      "case": {
+        "id": 95,
+        "kind": "absent",
+        "question": "Who proposed changes to solar panel tariffs?",
+        "gold": []
+      },
+      "output": {
+        "status": "abstain",
+        "retrieved": [
+          "Kelkar.md:L9-L9",
+          "Kumar.md:L3-L3",
+          "Kumar.md:L9-L9",
+          "Watal.md:L3-L3",
+          "Kelkar.md:L12-L12"
+        ],
+        "evidence": []
+      },
+      "metrics": {
+        "exact": 1,
+        "cases": 1,
+        "unanswerable": 1,
+        "correct_abstention": 1
+      }
+    },
+    {
+      "case": {
+        "id": 96,
+        "kind": "absent",
+        "question": "Who proposed changes to marine conservation?",
+        "gold": []
+      },
+      "output": {
+        "status": "abstain",
+        "retrieved": [
+          "Kumar.md:L12-L12",
+          "Debroy.md:L6-L6",
+          "Kumar.md:L3-L3",
+          "Debroy.md:L9-L9",
+          "Debroy.md:L3-L3"
+        ],
+        "evidence": []
+      },
+      "metrics": {
+        "exact": 1,
+        "cases": 1,
+        "unanswerable": 1,
+        "correct_abstention": 1
+      }
+    },
+    {
+      "case": {
+        "id": 97,
+        "kind": "absent",
+        "question": "Who proposed changes to school meals?",
+        "gold": []
+      },
+      "output": {
+        "status": "abstain",
+        "retrieved": [
+          "Kumar.md:L9-L9",
+          "Kelkar.md:L9-L9",
+          "Kumar.md:L3-L3",
+          "Rangarajan.md:L12-L12",
+          "Kelkar.md:L12-L12"
+        ],
+        "evidence": []
+      },
+      "metrics": {
+        "exact": 1,
+        "cases": 1,
+        "unanswerable": 1,
+        "correct_abstention": 1
+      }
+    },
+    {
+      "case": {
+        "id": 98,
+        "kind": "absent",
+        "question": "Who proposed changes to university scholarships?",
+        "gold": []
+      },
+      "output": {
+        "status": "abstain",
+        "retrieved": [
+          "Kelkar.md:L9-L9",
+          "Kelkar.md:L12-L12",
+          "Kumar.md:L9-L9",
+          "Kumar.md:L3-L3",
+          "Kelkar.md:L3-L3"
+        ],
+        "evidence": []
+      },
+      "metrics": {
+        "exact": 1,
+        "cases": 1,
+        "unanswerable": 1,
+        "correct_abstention": 1
+      }
+    },
+    {
+      "case": {
+        "id": 99,
+        "kind": "absent",
+        "question": "Who proposed changes to library grants?",
+        "gold": []
+      },
+      "output": {
+        "status": "abstain",
+        "retrieved": [
+          "Kumar.md:L9-L9",
+          "Kumar.md:L3-L3",
+          "Kelkar.md:L9-L9",
+          "Rangarajan.md:L12-L12",
+          "Rangarajan.md:L3-L3"
+        ],
+        "evidence": []
+      },
+      "metrics": {
+        "exact": 1,
+        "cases": 1,
+        "unanswerable": 1,
+        "correct_abstention": 1
+      }
+    },
+    {
+      "case": {
+        "id": 100,
+        "kind": "absent",
+        "question": "Who proposed changes to industrial robotics?",
+        "gold": []
+      },
+      "output": {
+        "status": "abstain",
+        "retrieved": [
+          "Rangarajan.md:L6-L6",
+          "Rangarajan.md:L3-L3",
+          "Rangarajan.md:L9-L9",
+          "Rangarajan.md:L12-L12",
+          "Kelkar.md:L9-L9"
+        ],
+        "evidence": []
+      },
+      "metrics": {
+        "exact": 1,
+        "cases": 1,
+        "unanswerable": 1,
+        "correct_abstention": 1
+      }
+    }
+  ],
+  "inputs": {
+    "cases.json": "59bb9997458ce59e468b0bf5d6aefab09f9a78566e7666c3e1ea96c7bd148c13",
+    "sources.psv": "f407cdd61e982841ecaa5aada41377be1fe8c2ac305364d94444f14947f1a8c5",
+    "pipeline.py": "d8bf80eda11e474936daff11ba2053edaf07ae98078de8313db5744bbac90f99",
+    "engine.py": "6a01455fe0841ed96e67ccf4c03cfed53fad5867639518f6fe2d9b75ab8f9f39",
+    "evaluate.py": "172a5b8565b2a1bea6f2b31170c5124146bae959e41f1e7730f4ab2beb0201cc",
+    "reports/Debroy.md": "0cea7457d42292cc584cb960125b9919737df31b9baed7f457b8e69eb550e3e7",
+    "reports/Kelkar.md": "e244be0a02186d253075565fe3190792f5086e7de7ff738587abc5e725a1cc12",
+    "reports/Kumar.md": "ffe733730601df5bc656b6132c36b5bb12125eb4647c53f0ad6ac5e5669d51c4",
+    "reports/Rangarajan.md": "062e3cd1fc303fa2f2bb3978ea1c1b12b22297732a859ee4d9980c1400ed8ea5",
+    "reports/Watal.md": "7a6cc2c106de19f43eaa19b286095cb86d0b3f99a910d5ac230cf32857147b5e"
+  },
+  "python": "3.12.16"
+}

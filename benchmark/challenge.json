@@ -1,0 +1,762 @@
+[
+  {
+    "kind": "attribution",
+    "question": "Who proposed transferring FCI procurement operations to states?",
+    "gold": [
+      "Kumar.md:L3-L3"
+    ],
+    "id": 1
+  },
+  {
+    "kind": "detail",
+    "question": "Which states would take over food procurement?",
+    "gold": [
+      "Kumar.md:L3-L3"
+    ],
+    "id": 2
+  },
+  {
+    "kind": "named",
+    "question": "What did Kumar recommend for FCI procurement operations?",
+    "gold": [
+      "Kumar.md:L3-L3"
+    ],
+    "id": 3
+  },
+  {
+    "kind": "paraphrase",
+    "question": "Who would devolve grain buying responsibilities?",
+    "gold": [
+      "Kumar.md:L3-L3"
+    ],
+    "id": 4
+  },
+  {
+    "kind": "attribution",
+    "question": "Who highlighted distress sales in Bihar and Assam?",
+    "gold": [
+      "Kumar.md:L6-L6"
+    ],
+    "id": 5
+  },
+  {
+    "kind": "detail",
+    "question": "Where should FCI focus on small farmers?",
+    "gold": [
+      "Kumar.md:L6-L6"
+    ],
+    "id": 6
+  },
+  {
+    "kind": "named",
+    "question": "What did Kumar propose for eastern regions?",
+    "gold": [
+      "Kumar.md:L6-L6"
+    ],
+    "id": 7
+  },
+  {
+    "kind": "paraphrase",
+    "question": "Which panel drew attention to farmers forced to sell cheaply?",
+    "gold": [
+      "Kumar.md:L6-L6"
+    ],
+    "id": 8
+  },
+  {
+    "kind": "attribution",
+    "question": "Who recommended mechanical quality checks?",
+    "gold": [
+      "Kumar.md:L9-L9"
+    ],
+    "id": 9
+  },
+  {
+    "kind": "detail",
+    "question": "How should grain quality checks change?",
+    "gold": [
+      "Kumar.md:L9-L9"
+    ],
+    "id": 10
+  },
+  {
+    "kind": "named",
+    "question": "What did Kumar say about transparent quality checks?",
+    "gold": [
+      "Kumar.md:L9-L9"
+    ],
+    "id": 11
+  },
+  {
+    "kind": "paraphrase",
+    "question": "Which panel wanted objective inspection of grain?",
+    "gold": [
+      "Kumar.md:L9-L9"
+    ],
+    "id": 12
+  },
+  {
+    "kind": "attribution",
+    "question": "Who recommended competitive outsourcing for stocking operations?",
+    "gold": [
+      "Kumar.md:L12-L12"
+    ],
+    "id": 13
+  },
+  {
+    "kind": "detail",
+    "question": "How should storage contracts involve private providers?",
+    "gold": [
+      "Kumar.md:L12-L12"
+    ],
+    "id": 14
+  },
+  {
+    "kind": "named",
+    "question": "What did Kumar propose for stocking operations?",
+    "gold": [
+      "Kumar.md:L12-L12"
+    ],
+    "id": 15
+  },
+  {
+    "kind": "paraphrase",
+    "question": "Who suggested putting warehousing out to tender?",
+    "gold": [
+      "Kumar.md:L12-L12"
+    ],
+    "id": 16
+  },
+  {
+    "kind": "attribution",
+    "question": "Who would separate rail policy and regulation?",
+    "gold": [
+      "Debroy.md:L3-L3"
+    ],
+    "id": 17
+  },
+  {
+    "kind": "detail",
+    "question": "What railway functions should be separate?",
+    "gold": [
+      "Debroy.md:L3-L3"
+    ],
+    "id": 18
+  },
+  {
+    "kind": "named",
+    "question": "What did Debroy recommend for rail policy and operations?",
+    "gold": [
+      "Debroy.md:L3-L3"
+    ],
+    "id": 19
+  },
+  {
+    "kind": "paraphrase",
+    "question": "Which panel wanted distinct roles for railway rulemaking and service delivery?",
+    "gold": [
+      "Debroy.md:L3-L3"
+    ],
+    "id": 20
+  },
+  {
+    "kind": "attribution",
+    "question": "Who would separate track management from train operations?",
+    "gold": [
+      "Debroy.md:L6-L6"
+    ],
+    "id": 21
+  },
+  {
+    "kind": "detail",
+    "question": "How many organizations should manage tracks and trains?",
+    "gold": [
+      "Debroy.md:L6-L6"
+    ],
+    "id": 22
+  },
+  {
+    "kind": "named",
+    "question": "What did Debroy propose for track management?",
+    "gold": [
+      "Debroy.md:L6-L6"
+    ],
+    "id": 23
+  },
+  {
+    "kind": "paraphrase",
+    "question": "Who wanted different entities to run trains and infrastructure?",
+    "gold": [
+      "Debroy.md:L6-L6"
+    ],
+    "id": 24
+  },
+  {
+    "kind": "attribution",
+    "question": "Who endorsed private participation in passenger and freight train services?",
+    "gold": [
+      "Debroy.md:L9-L9"
+    ],
+    "id": 25
+  },
+  {
+    "kind": "detail",
+    "question": "Which train services could private firms operate?",
+    "gold": [
+      "Debroy.md:L9-L9"
+    ],
+    "id": 26
+  },
+  {
+    "kind": "named",
+    "question": "What did Debroy propose for freight train services?",
+    "gold": [
+      "Debroy.md:L9-L9"
+    ],
+    "id": 27
+  },
+  {
+    "kind": "paraphrase",
+    "question": "Who backed commercial operators carrying passengers and cargo?",
+    "gold": [
+      "Debroy.md:L9-L9"
+    ],
+    "id": 28
+  },
+  {
+    "kind": "attribution",
+    "question": "Who proposed merging the railway budget in stages?",
+    "gold": [
+      "Debroy.md:L12-L12"
+    ],
+    "id": 29
+  },
+  {
+    "kind": "detail",
+    "question": "What should happen to the railway budget?",
+    "gold": [
+      "Debroy.md:L12-L12"
+    ],
+    "id": 30
+  },
+  {
+    "kind": "named",
+    "question": "What did Debroy recommend for the general budget?",
+    "gold": [
+      "Debroy.md:L12-L12"
+    ],
+    "id": 31
+  },
+  {
+    "kind": "paraphrase",
+    "question": "Which panel advocated gradual consolidation of rail spending plans?",
+    "gold": [
+      "Debroy.md:L12-L12"
+    ],
+    "id": 32
+  },
+  {
+    "kind": "attribution",
+    "question": "Who wanted affordable financial services for disadvantaged groups?",
+    "gold": [
+      "Rangarajan.md:L3-L3"
+    ],
+    "id": 33
+  },
+  {
+    "kind": "detail",
+    "question": "For whom should financial services be affordable?",
+    "gold": [
+      "Rangarajan.md:L3-L3"
+    ],
+    "id": 34
+  },
+  {
+    "kind": "named",
+    "question": "What did Rangarajan say about low-income groups?",
+    "gold": [
+      "Rangarajan.md:L3-L3"
+    ],
+    "id": 35
+  },
+  {
+    "kind": "paraphrase",
+    "question": "Which panel addressed the cost of banking for the disadvantaged?",
+    "gold": [
+      "Rangarajan.md:L3-L3"
+    ],
+    "id": 36
+  },
+  {
+    "kind": "attribution",
+    "question": "Who listed savings and remittances under financial inclusion?",
+    "gold": [
+      "Rangarajan.md:L6-L6"
+    ],
+    "id": 37
+  },
+  {
+    "kind": "detail",
+    "question": "Which financial services include insurance and payments?",
+    "gold": [
+      "Rangarajan.md:L6-L6"
+    ],
+    "id": 38
+  },
+  {
+    "kind": "named",
+    "question": "What did Rangarajan recommend about savings and credit?",
+    "gold": [
+      "Rangarajan.md:L6-L6"
+    ],
+    "id": 39
+  },
+  {
+    "kind": "paraphrase",
+    "question": "Which panel counted money transfers among basic banking services?",
+    "gold": [
+      "Rangarajan.md:L6-L6"
+    ],
+    "id": 40
+  },
+  {
+    "kind": "attribution",
+    "question": "Who proposed extending the organized financial system?",
+    "gold": [
+      "Rangarajan.md:L9-L9"
+    ],
+    "id": 41
+  },
+  {
+    "kind": "detail",
+    "question": "To whom should formal finance extend?",
+    "gold": [
+      "Rangarajan.md:L9-L9"
+    ],
+    "id": 42
+  },
+  {
+    "kind": "named",
+    "question": "What did Rangarajan say about people with low incomes?",
+    "gold": [
+      "Rangarajan.md:L9-L9"
+    ],
+    "id": 43
+  },
+  {
+    "kind": "paraphrase",
+    "question": "Who wanted poorer citizens brought into organized finance?",
+    "gold": [
+      "Rangarajan.md:L9-L9"
+    ],
+    "id": 44
+  },
+  {
+    "kind": "attribution",
+    "question": "Who recommended graduated credit for poverty reduction?",
+    "gold": [
+      "Rangarajan.md:L12-L12"
+    ],
+    "id": 45
+  },
+  {
+    "kind": "detail",
+    "question": "How could credit help people move out of poverty?",
+    "gold": [
+      "Rangarajan.md:L12-L12"
+    ],
+    "id": 46
+  },
+  {
+    "kind": "named",
+    "question": "What did Rangarajan propose for poverty reduction?",
+    "gold": [
+      "Rangarajan.md:L12-L12"
+    ],
+    "id": 47
+  },
+  {
+    "kind": "paraphrase",
+    "question": "Who linked rising loan sizes to escaping poverty?",
+    "gold": [
+      "Rangarajan.md:L12-L12"
+    ],
+    "id": 48
+  },
+  {
+    "kind": "attribution",
+    "question": "Who gave service delivery more weight than fiscal benefits?",
+    "gold": [
+      "Kelkar.md:L3-L3"
+    ],
+    "id": 49
+  },
+  {
+    "kind": "detail",
+    "question": "What matters most in PPP contracts?",
+    "gold": [
+      "Kelkar.md:L3-L3"
+    ],
+    "id": 50
+  },
+  {
+    "kind": "named",
+    "question": "What did Kelkar recommend about service delivery?",
+    "gold": [
+      "Kelkar.md:L3-L3"
+    ],
+    "id": 51
+  },
+  {
+    "kind": "paraphrase",
+    "question": "Who prioritized public services over financial returns?",
+    "gold": [
+      "Kelkar.md:L3-L3"
+    ],
+    "id": 52
+  },
+  {
+    "kind": "attribution",
+    "question": "Who discussed risks among PPP stakeholders?",
+    "gold": [
+      "Kelkar.md:L6-L6"
+    ],
+    "id": 53
+  },
+  {
+    "kind": "detail",
+    "question": "How should project risks be allocated?",
+    "gold": [
+      "Kelkar.md:L6-L6"
+    ],
+    "id": 54
+  },
+  {
+    "kind": "named",
+    "question": "What did Kelkar propose for risk allocation in PPPs?",
+    "gold": [
+      "Kelkar.md:L6-L6"
+    ],
+    "id": 55
+  },
+  {
+    "kind": "paraphrase",
+    "question": "Which panel urged more care when assigning project liabilities?",
+    "gold": [
+      "Kelkar.md:L6-L6"
+    ],
+    "id": 56
+  },
+  {
+    "kind": "attribution",
+    "question": "Who advised using viability gap funds prudently?",
+    "gold": [
+      "Kelkar.md:L9-L9"
+    ],
+    "id": 57
+  },
+  {
+    "kind": "detail",
+    "question": "When are user charges insufficient for reliable revenues?",
+    "gold": [
+      "Kelkar.md:L9-L9"
+    ],
+    "id": 58
+  },
+  {
+    "kind": "named",
+    "question": "What did Kelkar say about viability gap funds?",
+    "gold": [
+      "Kelkar.md:L9-L9"
+    ],
+    "id": 59
+  },
+  {
+    "kind": "paraphrase",
+    "question": "Which panel discussed support for projects unable to cover costs through fees?",
+    "gold": [
+      "Kelkar.md:L9-L9"
+    ],
+    "id": 60
+  },
+  {
+    "kind": "attribution",
+    "question": "Who sought stronger fiscal reporting?",
+    "gold": [
+      "Kelkar.md:L12-L12"
+    ],
+    "id": 61
+  },
+  {
+    "kind": "detail",
+    "question": "How closely should project performance be monitored?",
+    "gold": [
+      "Kelkar.md:L12-L12"
+    ],
+    "id": 62
+  },
+  {
+    "kind": "named",
+    "question": "What did Kelkar recommend for project performance?",
+    "gold": [
+      "Kelkar.md:L12-L12"
+    ],
+    "id": 63
+  },
+  {
+    "kind": "paraphrase",
+    "question": "Who paired budget transparency with project monitoring?",
+    "gold": [
+      "Kelkar.md:L12-L12"
+    ],
+    "id": 64
+  },
+  {
+    "kind": "attribution",
+    "question": "Who promoted competition and interoperability in payments?",
+    "gold": [
+      "Watal.md:L3-L3"
+    ],
+    "id": 65
+  },
+  {
+    "kind": "detail",
+    "question": "What should open access in payments accompany?",
+    "gold": [
+      "Watal.md:L3-L3"
+    ],
+    "id": 66
+  },
+  {
+    "kind": "named",
+    "question": "What did Watal recommend about interoperability?",
+    "gold": [
+      "Watal.md:L3-L3"
+    ],
+    "id": 67
+  },
+  {
+    "kind": "paraphrase",
+    "question": "Which panel wanted payment networks to work together?",
+    "gold": [
+      "Watal.md:L3-L3"
+    ],
+    "id": 68
+  },
+  {
+    "kind": "attribution",
+    "question": "Who discussed socially excluded groups in digital payments?",
+    "gold": [
+      "Watal.md:L6-L6"
+    ],
+    "id": 69
+  },
+  {
+    "kind": "detail",
+    "question": "Which groups should digital payments reach?",
+    "gold": [
+      "Watal.md:L6-L6"
+    ],
+    "id": 70
+  },
+  {
+    "kind": "named",
+    "question": "What did Watal say about financially excluded groups?",
+    "gold": [
+      "Watal.md:L6-L6"
+    ],
+    "id": 71
+  },
+  {
+    "kind": "paraphrase",
+    "question": "Who wanted electronic transactions to reach marginalized communities?",
+    "gold": [
+      "Watal.md:L6-L6"
+    ],
+    "id": 72
+  },
+  {
+    "kind": "attribution",
+    "question": "Who linked emerging technologies with transaction security?",
+    "gold": [
+      "Watal.md:L9-L9"
+    ],
+    "id": 73
+  },
+  {
+    "kind": "detail",
+    "question": "What should be protected during technology adoption?",
+    "gold": [
+      "Watal.md:L9-L9"
+    ],
+    "id": 74
+  },
+  {
+    "kind": "named",
+    "question": "What did Watal propose for digital transaction security?",
+    "gold": [
+      "Watal.md:L9-L9"
+    ],
+    "id": 75
+  },
+  {
+    "kind": "paraphrase",
+    "question": "Which panel balanced innovation with safe online transactions?",
+    "gold": [
+      "Watal.md:L9-L9"
+    ],
+    "id": 76
+  },
+  {
+    "kind": "attribution",
+    "question": "Who proposed a level playing field for new payment providers?",
+    "gold": [
+      "Watal.md:L12-L12"
+    ],
+    "id": 77
+  },
+  {
+    "kind": "detail",
+    "question": "How should existing stakeholders and new payment providers compete?",
+    "gold": [
+      "Watal.md:L12-L12"
+    ],
+    "id": 78
+  },
+  {
+    "kind": "named",
+    "question": "What did Watal recommend for market entry by payment providers?",
+    "gold": [
+      "Watal.md:L12-L12"
+    ],
+    "id": 79
+  },
+  {
+    "kind": "paraphrase",
+    "question": "Which panel sought equal treatment of payment incumbents and entrants?",
+    "gold": [
+      "Watal.md:L12-L12"
+    ],
+    "id": 80
+  },
+  {
+    "kind": "unsupported",
+    "question": "What was the exact deadline for transferring FCI procurement operations?",
+    "gold": [],
+    "id": 81
+  },
+  {
+    "kind": "unsupported",
+    "question": "How much compensation was proposed for distress sales in Bihar?",
+    "gold": [],
+    "id": 82
+  },
+  {
+    "kind": "unsupported",
+    "question": "Which brand of mechanical grain testing equipment was selected?",
+    "gold": [],
+    "id": 83
+  },
+  {
+    "kind": "unsupported",
+    "question": "How long would the storage contracts last?",
+    "gold": [],
+    "id": 84
+  },
+  {
+    "kind": "unsupported",
+    "question": "Who was appointed railway regulator?",
+    "gold": [],
+    "id": 85
+  },
+  {
+    "kind": "unsupported",
+    "question": "Where would the track management headquarters be located?",
+    "gold": [],
+    "id": 86
+  },
+  {
+    "kind": "unsupported",
+    "question": "What fare cap applied to private passenger trains?",
+    "gold": [],
+    "id": 87
+  },
+  {
+    "kind": "unsupported",
+    "question": "In what year was the railway budget merger completed?",
+    "gold": [],
+    "id": 88
+  },
+  {
+    "kind": "unsupported",
+    "question": "What was the maximum bank account fee?",
+    "gold": [],
+    "id": 89
+  },
+  {
+    "kind": "unsupported",
+    "question": "Which insurance company was chosen for remittances?",
+    "gold": [],
+    "id": 90
+  },
+  {
+    "kind": "unsupported",
+    "question": "How many bank branches were opened?",
+    "gold": [],
+    "id": 91
+  },
+  {
+    "kind": "unsupported",
+    "question": "What interest rate applied to graduated credit?",
+    "gold": [],
+    "id": 92
+  },
+  {
+    "kind": "unsupported",
+    "question": "Which PPP contract was cancelled?",
+    "gold": [],
+    "id": 93
+  },
+  {
+    "kind": "unsupported",
+    "question": "What percentage of risk went to each PPP stakeholder?",
+    "gold": [],
+    "id": 94
+  },
+  {
+    "kind": "unsupported",
+    "question": "What was the annual ceiling for viability gap funds?",
+    "gold": [],
+    "id": 95
+  },
+  {
+    "kind": "unsupported",
+    "question": "How often were project performance audits required?",
+    "gold": [],
+    "id": 96
+  },
+  {
+    "kind": "unsupported",
+    "question": "Which software standard was mandated for payment interoperability?",
+    "gold": [],
+    "id": 97
+  },
+  {
+    "kind": "unsupported",
+    "question": "How many digital payment accounts were opened?",
+    "gold": [],
+    "id": 98
+  },
+  {
+    "kind": "unsupported",
+    "question": "Which encryption standard was selected for digital transactions?",
+    "gold": [],
+    "id": 99
+  },
+  {
+    "kind": "unsupported",
+    "question": "What license fee did new payment providers pay?",
+    "gold": [],
+    "id": 100
+  }
+]

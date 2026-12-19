@@ -1,0 +1,752 @@
+[
+  {
+    "id": 1,
+    "kind": "topic",
+    "question": "Which committee discussed food procurement?",
+    "gold": [
+      "Kumar.md:L3-L3"
+    ]
+  },
+  {
+    "id": 2,
+    "kind": "named",
+    "question": "What did Kumar say about food procurement?",
+    "gold": [
+      "Kumar.md:L3-L3"
+    ]
+  },
+  {
+    "id": 3,
+    "kind": "paraphrase",
+    "question": "Who discussed state control of grain purchasing?",
+    "gold": [
+      "Kumar.md:L3-L3"
+    ]
+  },
+  {
+    "id": 4,
+    "kind": "wrong premise",
+    "question": "What did Rangarajan recommend about state control of grain purchasing?",
+    "gold": []
+  },
+  {
+    "id": 5,
+    "kind": "topic",
+    "question": "Which committee discussed farmer distress?",
+    "gold": [
+      "Kumar.md:L6-L6"
+    ]
+  },
+  {
+    "id": 6,
+    "kind": "named",
+    "question": "What did Kumar say about farmer distress?",
+    "gold": [
+      "Kumar.md:L6-L6"
+    ]
+  },
+  {
+    "id": 7,
+    "kind": "paraphrase",
+    "question": "Who discussed preventing forced crop sales?",
+    "gold": [
+      "Kumar.md:L6-L6"
+    ]
+  },
+  {
+    "id": 8,
+    "kind": "wrong premise",
+    "question": "What did Rangarajan recommend about preventing forced crop sales?",
+    "gold": []
+  },
+  {
+    "id": 9,
+    "kind": "topic",
+    "question": "Which committee discussed grain quality?",
+    "gold": [
+      "Kumar.md:L9-L9"
+    ]
+  },
+  {
+    "id": 10,
+    "kind": "named",
+    "question": "What did Kumar say about grain quality?",
+    "gold": [
+      "Kumar.md:L9-L9"
+    ]
+  },
+  {
+    "id": 11,
+    "kind": "paraphrase",
+    "question": "Who discussed machine inspection of produce?",
+    "gold": [
+      "Kumar.md:L9-L9"
+    ]
+  },
+  {
+    "id": 12,
+    "kind": "wrong premise",
+    "question": "What did Rangarajan recommend about machine inspection of produce?",
+    "gold": []
+  },
+  {
+    "id": 13,
+    "kind": "topic",
+    "question": "Which committee discussed storage contracts?",
+    "gold": [
+      "Kumar.md:L12-L12"
+    ]
+  },
+  {
+    "id": 14,
+    "kind": "named",
+    "question": "What did Kumar say about storage contracts?",
+    "gold": [
+      "Kumar.md:L12-L12"
+    ]
+  },
+  {
+    "id": 15,
+    "kind": "paraphrase",
+    "question": "Who discussed competitive warehousing?",
+    "gold": [
+      "Kumar.md:L12-L12"
+    ]
+  },
+  {
+    "id": 16,
+    "kind": "wrong premise",
+    "question": "What did Rangarajan recommend about competitive warehousing?",
+    "gold": []
+  },
+  {
+    "id": 17,
+    "kind": "topic",
+    "question": "Which committee discussed railway regulation?",
+    "gold": [
+      "Debroy.md:L3-L3"
+    ]
+  },
+  {
+    "id": 18,
+    "kind": "named",
+    "question": "What did Debroy say about railway regulation?",
+    "gold": [
+      "Debroy.md:L3-L3"
+    ]
+  },
+  {
+    "id": 19,
+    "kind": "paraphrase",
+    "question": "Who discussed splitting the roles of railway authorities?",
+    "gold": [
+      "Debroy.md:L3-L3"
+    ]
+  },
+  {
+    "id": 20,
+    "kind": "wrong premise",
+    "question": "What did Kelkar recommend about splitting the roles of railway authorities?",
+    "gold": []
+  },
+  {
+    "id": 21,
+    "kind": "topic",
+    "question": "Which committee discussed rail infrastructure?",
+    "gold": [
+      "Debroy.md:L6-L6"
+    ]
+  },
+  {
+    "id": 22,
+    "kind": "named",
+    "question": "What did Debroy say about rail infrastructure?",
+    "gold": [
+      "Debroy.md:L6-L6"
+    ]
+  },
+  {
+    "id": 23,
+    "kind": "paraphrase",
+    "question": "Who discussed distinct bodies for tracks and trains?",
+    "gold": [
+      "Debroy.md:L6-L6"
+    ]
+  },
+  {
+    "id": 24,
+    "kind": "wrong premise",
+    "question": "What did Kelkar recommend about distinct bodies for tracks and trains?",
+    "gold": []
+  },
+  {
+    "id": 25,
+    "kind": "topic",
+    "question": "Which committee discussed private participation?",
+    "gold": [
+      "Debroy.md:L9-L9"
+    ]
+  },
+  {
+    "id": 26,
+    "kind": "named",
+    "question": "What did Debroy say about private participation?",
+    "gold": [
+      "Debroy.md:L9-L9"
+    ]
+  },
+  {
+    "id": 27,
+    "kind": "paraphrase",
+    "question": "Who discussed private companies running goods trains?",
+    "gold": [
+      "Debroy.md:L9-L9"
+    ]
+  },
+  {
+    "id": 28,
+    "kind": "wrong premise",
+    "question": "What did Kelkar recommend about private companies running goods trains?",
+    "gold": []
+  },
+  {
+    "id": 29,
+    "kind": "topic",
+    "question": "Which committee discussed railway budget?",
+    "gold": [
+      "Debroy.md:L12-L12"
+    ]
+  },
+  {
+    "id": 30,
+    "kind": "named",
+    "question": "What did Debroy say about railway budget?",
+    "gold": [
+      "Debroy.md:L12-L12"
+    ]
+  },
+  {
+    "id": 31,
+    "kind": "paraphrase",
+    "question": "Who discussed phased integration of rail finances?",
+    "gold": [
+      "Debroy.md:L12-L12"
+    ]
+  },
+  {
+    "id": 32,
+    "kind": "wrong premise",
+    "question": "What did Kelkar recommend about phased integration of rail finances?",
+    "gold": []
+  },
+  {
+    "id": 33,
+    "kind": "topic",
+    "question": "Which committee discussed financial inclusion?",
+    "gold": [
+      "Rangarajan.md:L3-L3"
+    ]
+  },
+  {
+    "id": 34,
+    "kind": "named",
+    "question": "What did Rangarajan say about financial inclusion?",
+    "gold": [
+      "Rangarajan.md:L3-L3"
+    ]
+  },
+  {
+    "id": 35,
+    "kind": "paraphrase",
+    "question": "Who discussed cheap banking for poorer households?",
+    "gold": [
+      "Rangarajan.md:L3-L3"
+    ]
+  },
+  {
+    "id": 36,
+    "kind": "wrong premise",
+    "question": "What did Watal recommend about cheap banking for poorer households?",
+    "gold": []
+  },
+  {
+    "id": 37,
+    "kind": "topic",
+    "question": "Which committee discussed financial services?",
+    "gold": [
+      "Rangarajan.md:L6-L6"
+    ]
+  },
+  {
+    "id": 38,
+    "kind": "named",
+    "question": "What did Rangarajan say about financial services?",
+    "gold": [
+      "Rangarajan.md:L6-L6"
+    ]
+  },
+  {
+    "id": 39,
+    "kind": "paraphrase",
+    "question": "Who discussed insurance and money transfers?",
+    "gold": [
+      "Rangarajan.md:L6-L6"
+    ]
+  },
+  {
+    "id": 40,
+    "kind": "wrong premise",
+    "question": "What did Watal recommend about insurance and money transfers?",
+    "gold": []
+  },
+  {
+    "id": 41,
+    "kind": "topic",
+    "question": "Which committee discussed formal finance?",
+    "gold": [
+      "Rangarajan.md:L9-L9"
+    ]
+  },
+  {
+    "id": 42,
+    "kind": "named",
+    "question": "What did Rangarajan say about formal finance?",
+    "gold": [
+      "Rangarajan.md:L9-L9"
+    ]
+  },
+  {
+    "id": 43,
+    "kind": "paraphrase",
+    "question": "Who discussed widening formal banking access?",
+    "gold": [
+      "Rangarajan.md:L9-L9"
+    ]
+  },
+  {
+    "id": 44,
+    "kind": "wrong premise",
+    "question": "What did Watal recommend about widening formal banking access?",
+    "gold": []
+  },
+  {
+    "id": 45,
+    "kind": "topic",
+    "question": "Which committee discussed poverty reduction?",
+    "gold": [
+      "Rangarajan.md:L12-L12"
+    ]
+  },
+  {
+    "id": 46,
+    "kind": "named",
+    "question": "What did Rangarajan say about poverty reduction?",
+    "gold": [
+      "Rangarajan.md:L12-L12"
+    ]
+  },
+  {
+    "id": 47,
+    "kind": "paraphrase",
+    "question": "Who discussed progressively larger loans?",
+    "gold": [
+      "Rangarajan.md:L12-L12"
+    ]
+  },
+  {
+    "id": 48,
+    "kind": "wrong premise",
+    "question": "What did Watal recommend about progressively larger loans?",
+    "gold": []
+  },
+  {
+    "id": 49,
+    "kind": "topic",
+    "question": "Which committee discussed contract priorities?",
+    "gold": [
+      "Kelkar.md:L3-L3"
+    ]
+  },
+  {
+    "id": 50,
+    "kind": "named",
+    "question": "What did Kelkar say about contract priorities?",
+    "gold": [
+      "Kelkar.md:L3-L3"
+    ]
+  },
+  {
+    "id": 51,
+    "kind": "paraphrase",
+    "question": "Who discussed public service over fiscal gains?",
+    "gold": [
+      "Kelkar.md:L3-L3"
+    ]
+  },
+  {
+    "id": 52,
+    "kind": "wrong premise",
+    "question": "What did Kumar recommend about public service over fiscal gains?",
+    "gold": []
+  },
+  {
+    "id": 53,
+    "kind": "topic",
+    "question": "Which committee discussed risk allocation?",
+    "gold": [
+      "Kelkar.md:L6-L6"
+    ]
+  },
+  {
+    "id": 54,
+    "kind": "named",
+    "question": "What did Kelkar say about risk allocation?",
+    "gold": [
+      "Kelkar.md:L6-L6"
+    ]
+  },
+  {
+    "id": 55,
+    "kind": "paraphrase",
+    "question": "Who discussed sharing project risks?",
+    "gold": [
+      "Kelkar.md:L6-L6"
+    ]
+  },
+  {
+    "id": 56,
+    "kind": "wrong premise",
+    "question": "What did Kumar recommend about sharing project risks?",
+    "gold": []
+  },
+  {
+    "id": 57,
+    "kind": "topic",
+    "question": "Which committee discussed viability funding?",
+    "gold": [
+      "Kelkar.md:L9-L9"
+    ]
+  },
+  {
+    "id": 58,
+    "kind": "named",
+    "question": "What did Kelkar say about viability funding?",
+    "gold": [
+      "Kelkar.md:L9-L9"
+    ]
+  },
+  {
+    "id": 59,
+    "kind": "paraphrase",
+    "question": "Who discussed funding shortfalls in toll revenue?",
+    "gold": [
+      "Kelkar.md:L9-L9"
+    ]
+  },
+  {
+    "id": 60,
+    "kind": "wrong premise",
+    "question": "What did Kumar recommend about funding shortfalls in toll revenue?",
+    "gold": []
+  },
+  {
+    "id": 61,
+    "kind": "topic",
+    "question": "Which committee discussed project oversight?",
+    "gold": [
+      "Kelkar.md:L12-L12"
+    ]
+  },
+  {
+    "id": 62,
+    "kind": "named",
+    "question": "What did Kelkar say about project oversight?",
+    "gold": [
+      "Kelkar.md:L12-L12"
+    ]
+  },
+  {
+    "id": 63,
+    "kind": "paraphrase",
+    "question": "Who discussed tracking project performance?",
+    "gold": [
+      "Kelkar.md:L12-L12"
+    ]
+  },
+  {
+    "id": 64,
+    "kind": "wrong premise",
+    "question": "What did Kumar recommend about tracking project performance?",
+    "gold": []
+  },
+  {
+    "id": 65,
+    "kind": "topic",
+    "question": "Which committee discussed digital payments?",
+    "gold": [
+      "Watal.md:L3-L3"
+    ]
+  },
+  {
+    "id": 66,
+    "kind": "named",
+    "question": "What did Watal say about digital payments?",
+    "gold": [
+      "Watal.md:L3-L3"
+    ]
+  },
+  {
+    "id": 67,
+    "kind": "paraphrase",
+    "question": "Who discussed interoperable payment systems?",
+    "gold": [
+      "Watal.md:L3-L3"
+    ]
+  },
+  {
+    "id": 68,
+    "kind": "wrong premise",
+    "question": "What did Debroy recommend about interoperable payment systems?",
+    "gold": []
+  },
+  {
+    "id": 69,
+    "kind": "topic",
+    "question": "Which committee discussed digital inclusion?",
+    "gold": [
+      "Watal.md:L6-L6"
+    ]
+  },
+  {
+    "id": 70,
+    "kind": "named",
+    "question": "What did Watal say about digital inclusion?",
+    "gold": [
+      "Watal.md:L6-L6"
+    ]
+  },
+  {
+    "id": 71,
+    "kind": "paraphrase",
+    "question": "Who discussed including marginalized digital users?",
+    "gold": [
+      "Watal.md:L6-L6"
+    ]
+  },
+  {
+    "id": 72,
+    "kind": "wrong premise",
+    "question": "What did Debroy recommend about including marginalized digital users?",
+    "gold": []
+  },
+  {
+    "id": 73,
+    "kind": "topic",
+    "question": "Which committee discussed technology adoption?",
+    "gold": [
+      "Watal.md:L9-L9"
+    ]
+  },
+  {
+    "id": 74,
+    "kind": "named",
+    "question": "What did Watal say about technology adoption?",
+    "gold": [
+      "Watal.md:L9-L9"
+    ]
+  },
+  {
+    "id": 75,
+    "kind": "paraphrase",
+    "question": "Who discussed secure adoption of new technology?",
+    "gold": [
+      "Watal.md:L9-L9"
+    ]
+  },
+  {
+    "id": 76,
+    "kind": "wrong premise",
+    "question": "What did Debroy recommend about secure adoption of new technology?",
+    "gold": []
+  },
+  {
+    "id": 77,
+    "kind": "topic",
+    "question": "Which committee discussed market entry?",
+    "gold": [
+      "Watal.md:L12-L12"
+    ]
+  },
+  {
+    "id": 78,
+    "kind": "named",
+    "question": "What did Watal say about market entry?",
+    "gold": [
+      "Watal.md:L12-L12"
+    ]
+  },
+  {
+    "id": 79,
+    "kind": "paraphrase",
+    "question": "Who discussed fair conditions for payment newcomers?",
+    "gold": [
+      "Watal.md:L12-L12"
+    ]
+  },
+  {
+    "id": 80,
+    "kind": "wrong premise",
+    "question": "What did Debroy recommend about fair conditions for payment newcomers?",
+    "gold": []
+  },
+  {
+    "id": 81,
+    "kind": "two topics",
+    "question": "Which committees discussed food procurement and formal finance?",
+    "gold": [
+      "Kumar.md:L3-L3",
+      "Rangarajan.md:L9-L9"
+    ]
+  },
+  {
+    "id": 82,
+    "kind": "two topics",
+    "question": "Which committees discussed farmer distress and poverty reduction?",
+    "gold": [
+      "Kumar.md:L6-L6",
+      "Rangarajan.md:L12-L12"
+    ]
+  },
+  {
+    "id": 83,
+    "kind": "two topics",
+    "question": "Which committees discussed grain quality and contract priorities?",
+    "gold": [
+      "Kumar.md:L9-L9",
+      "Kelkar.md:L3-L3"
+    ]
+  },
+  {
+    "id": 84,
+    "kind": "two topics",
+    "question": "Which committees discussed storage contracts and risk allocation?",
+    "gold": [
+      "Kumar.md:L12-L12",
+      "Kelkar.md:L6-L6"
+    ]
+  },
+  {
+    "id": 85,
+    "kind": "two topics",
+    "question": "Which committees discussed railway regulation and viability funding?",
+    "gold": [
+      "Debroy.md:L3-L3",
+      "Kelkar.md:L9-L9"
+    ]
+  },
+  {
+    "id": 86,
+    "kind": "two topics",
+    "question": "Which committees discussed rail infrastructure and project oversight?",
+    "gold": [
+      "Debroy.md:L6-L6",
+      "Kelkar.md:L12-L12"
+    ]
+  },
+  {
+    "id": 87,
+    "kind": "two topics",
+    "question": "Which committees discussed private participation and digital payments?",
+    "gold": [
+      "Debroy.md:L9-L9",
+      "Watal.md:L3-L3"
+    ]
+  },
+  {
+    "id": 88,
+    "kind": "two topics",
+    "question": "Which committees discussed railway budget and digital inclusion?",
+    "gold": [
+      "Debroy.md:L12-L12",
+      "Watal.md:L6-L6"
+    ]
+  },
+  {
+    "id": 89,
+    "kind": "two topics",
+    "question": "Which committees discussed financial inclusion and technology adoption?",
+    "gold": [
+      "Rangarajan.md:L3-L3",
+      "Watal.md:L9-L9"
+    ]
+  },
+  {
+    "id": 90,
+    "kind": "two topics",
+    "question": "Which committees discussed financial services and market entry?",
+    "gold": [
+      "Rangarajan.md:L6-L6",
+      "Watal.md:L12-L12"
+    ]
+  },
+  {
+    "id": 91,
+    "kind": "absent",
+    "question": "Who proposed changes to lunar exploration?",
+    "gold": []
+  },
+  {
+    "id": 92,
+    "kind": "absent",
+    "question": "Who proposed changes to airport taxes?",
+    "gold": []
+  },
+  {
+    "id": 93,
+    "kind": "absent",
+    "question": "Who proposed changes to electric scooters?",
+    "gold": []
+  },
+  {
+    "id": 94,
+    "kind": "absent",
+    "question": "Who proposed changes to vaccine imports?",
+    "gold": []
+  },
+  {
+    "id": 95,
+    "kind": "absent",
+    "question": "Who proposed changes to solar panel tariffs?",
+    "gold": []
+  },
+  {
+    "id": 96,
+    "kind": "absent",
+    "question": "Who proposed changes to marine conservation?",
+    "gold": []
+  },
+  {
+    "id": 97,
+    "kind": "absent",
+    "question": "Who proposed changes to school meals?",
+    "gold": []
+  },
+  {
+    "id": 98,
+    "kind": "absent",
+    "question": "Who proposed changes to university scholarships?",
+    "gold": []
+  },
+  {
+    "id": 99,
+    "kind": "absent",
+    "question": "Who proposed changes to library grants?",
+    "gold": []
+  },
+  {
+    "id": 100,
+    "kind": "absent",
+    "question": "Who proposed changes to industrial robotics?",
+    "gold": []
+  }
+]
