@@ -4,6 +4,12 @@ PolicyTrace retrieves evidence from committee reports, generates a short answer 
 
 [Evaluation run](https://github.com/Karthaveerya/PolicyTrace/actions/runs/50445118201) · [Methods and limitations](METHODS.md) · [Source register](v3/sources.json) · [Questions](v3/questions.json) · [Per-question results](results/congress/decisions.csv) · [Metrics](results/congress/summary.json)
 
+## Comparing dense retrieval with hybrid retrieval
+
+Run `cd v3 && python run.py` after setup below. Open `out/comparison.md` in the workflow artifact or locally. Compare `naive` (body-only MiniLM) with `hybrid` on identical windows and questions. All five methods now use the same generator, citation rule and second reader. Ranking errors, cited errors and verified errors have different denominators. Check coverage alongside each error rate. See `out/decisions.json` for individual passages and decisions.
+
+The tables below describe the archived run, which evaluated generation only for body BM25 and hybrid. The existing questions are an internal evaluation set. For a new held-out claim, freeze the system before evaluating independently reviewed unseen questions.
+
 ## Full-report benchmark
 
 Five US congressional reports from four committees produced 280 overlapping windows. The same 100 AI-authored questions were used across methods. The benchmark includes 80 answerable questions and 20 unsupported ones. The questions have automated source checks and still need independent label review.

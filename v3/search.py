@@ -28,12 +28,14 @@ def rank(rows, questions):
     vectors = encoder.encode(docs, normalize_embeddings=True, show_progress_bar=False)
     queries = encoder.encode(questions, normalize_embeddings=True, show_progress_bar=False)
     dense = np.argsort(-(queries @ vectors.T), axis=1).tolist()
+    vectors = encoder.encode(body, normalize_embeddings=True, show_progress_bar=False)
+    naive = np.argsort(-(queries @ vectors.T), axis=1, kind="stable").tolist()
     pools = [fuse(a, b) for a, b in zip(heading, dense)]
     model = CrossEncoder(RERANK, device="cpu", max_length=384)
     pairs = [(question, docs[i]) for question, pool in zip(questions, pools) for i in pool]
     scores = model.predict(pairs, batch_size=16, show_progress_bar=False).reshape(len(pools), -1)
     hybrid = [[pool[i] for i in np.argsort(-s)] for pool, s in zip(pools, scores)]
-    return dict(body=plain, heading=heading, dense=dense, hybrid=hybrid)
+    return dict(body=plain, heading=heading, dense=dense, hybrid=hybrid, naive=naive)
 
 
 @torch.inference_mode()
@@ -41,7 +43,7 @@ def generate(rows, questions, rankings):
     tokenizer = AutoTokenizer.from_pretrained(GEN)
     model = AutoModelForSeq2SeqLM.from_pretrained(GEN).eval()
     # Identical top-one context shares an inference across methods.
-    jobs = list(dict.fromkeys((q, ids[0]) for mode in ("body", "hybrid")
+    jobs = list(dict.fromkeys((q, ids[0]) for mode in rankings
                               for q, ids in zip(questions, rankings[mode])))
     outputs = {}
     for start in range(0, len(jobs), 8):
@@ -64,7 +66,7 @@ def read_spans(rows, questions, rankings):
     name = "deepset/roberta-base-squad2"
     tokenizer = AutoTokenizer.from_pretrained(name)
     model = AutoModelForQuestionAnswering.from_pretrained(name).eval()
-    jobs = list(dict.fromkeys((q, i) for m in ("body", "hybrid")
+    jobs = list(dict.fromkeys((q, i) for m in rankings
                               for q, ids in zip(questions, rankings[m]) for i in ids[:3]))
     spans = {}
     for start in range(0, len(jobs), 12):
