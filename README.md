@@ -16,7 +16,18 @@ The first query runs offline. The neural modes download models once. No paid API
 
 [100-question evaluation](benchmark/CHALLENGE.md) · [Recorded decisions](benchmark/recorded) · [Source register](benchmark/sources.psv) · [Development experiment](benchmark/README.md)
 
-The benchmark uses 20 paraphrased notes from five government releases. Quotes refer to those local notes. On 80 answerable questions, BM25 with SVD fusion retrieved the labelled passage in the top five 75 times and returned it in 38 answers. All 20 unsupported questions triggered abstention. The recorded comparison found no reduction in wrong committee citations. Neural and optional local generation runs are separate.
+The benchmark uses 20 paraphrased notes from five government releases. Quotes refer to those local notes. The [GitHub Actions evaluation](https://github.com/Karthaveerya/PolicyTrace/actions/runs/50443923770) used 80 answerable and 20 unsupported prompts held out from tuning. The prompts reuse the development notes.
+
+| Method | Correct first passage /80 | Correct passage in top five /80 | Wrong committee at rank one /80 | Exact cited answers /80 |
+|---|---:|---:|---:|---:|
+| Body-only BM25 | 61 | 65 | 6 | 27 |
+| Heading BM25 | 66 | 71 | 6 | 38 |
+| MiniLM | 73 | 80 | 0 | 38 |
+| BM25 + MiniLM + cross-encoder | 76 | 79 | 1 | 38 |
+
+Reranking gave the highest first-passage accuracy. MiniLM alone had the best top-five recall. The hybrid pipeline abstained on all 20 unsupported prompts and 42 answerable ones. The filter rejected 41 questions even though the correct passage was in the top five. Improving answer coverage remains the main challenge.
+
+**Attribution matters at two stages.** The baseline's first hit pointed to a different committee six times and the hybrid method's once. Among final answers, neither cited a wrong committee (0/27 and 0/38). These results measure extractive answers. Optional Ollama generation was tested with mock responses only.
 
 ## Original offline demo
 
