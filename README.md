@@ -1,6 +1,15 @@
 # PolicyTrace
 
-Who recommended a policy, and which lines support that attribution? PolicyTrace is a Python prototype for citation-grounded, extractive question answering over committee reports. Each response quotes the source verbatim and includes a file and line range.
+Who recommended a policy, and which lines support that attribution? PolicyTrace is a Python prototype for citation-grounded, extractive question answering over committee reports. When it finds evidence, it returns verbatim passages with committee names, filenames and line numbers. It flags multiple matches for review and abstains when no passage meets the evidence threshold.
+
+## What changes when headings are indexed?
+
+Two fictional committees recommend different intervals for reservoir alerts. Searching for the topic alone returns both recommendations. Including the committee name lets the system use the report heading to narrow the answer. Try both queries below.
+
+```bash
+python policytrace.py --ask "What reservoir alerts were recommended?"
+python policytrace.py --ask "What did Delta recommend for reservoir alerts?"
+```
 
 ## Try it offline
 
@@ -8,12 +17,11 @@ Use Python 3.10+ from the repository root. No API keys or packages are needed fo
 
 ```sh
 python policytrace.py --ask "What did Delta recommend for flood warnings?"
-python policytrace.py --ask "What reservoir alerts were recommended?"
 python policytrace.py --ask "Who proposed solar subsidies?"
 python -m unittest -v
 ```
 
-The second question returns both recommendations for review:
+The topic-only reservoir question returns both recommendations for review:
 
 ```text
 Multiple matches. Compare sources.
@@ -41,14 +49,14 @@ python policytrace.py --mode hybrid --evaluate cases.json
 
 The first run downloads all-MiniLM-L6-v2 and ms-marco-MiniLM-L-6-v2 from Hugging Face. Inference runs locally. The index is built in memory on each invocation. Keep paragraphs short to limit model truncation.
 
-## Reproduce the smoke test
+## Evaluate retrieval and citation accuracy
 
 ```sh
 python policytrace.py --mode baseline --evaluate cases.json
 python policytrace.py --mode bm25 --evaluate cases.json
 ```
 
-The two fictional reports and eight hand-written questions are development fixtures, not a held-out benchmark. Results on Python 3.12:
+The two fictional reports and eight hand-written questions are development fixtures, not a held-out benchmark. The comparison below uses BM25 in both modes. Only the heading context changes. Results on Python 3.12 follow.
 
 | Check | Body only | With headings |
 |---|---:|---:|
