@@ -1,0 +1,24 @@
+name: Parliamentary report audit
+on:
+  workflow_dispatch:
+  push:
+    paths: ['v3/**', '.github/workflows/reports.yml']
+permissions:
+  contents: read
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      OMP_NUM_THREADS: '2'
+      HF_HUB_DISABLE_PROGRESS_BARS: '1'
+    defaults:
+      run:
+        working-directory: v3
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: python -m pip install beautifulsoup4==4.13.5
+      - run: python corpus.py
