@@ -37,30 +37,40 @@ def parse(source, raw):
                    text=text, anchor=node.get("id", ""))
 
 
+def pages(source, raw):
+    import io
+    import pypdf
+    reader = pypdf.PdfReader(io.BytesIO(raw))
+    for n, page in enumerate(reader.pages, 1):
+        text = clean(page.extract_text())
+        if text:
+            yield dict(source, id=f"{source['key']}-p{n}", section=[f"PDF page {n}"],
+                       text=text, anchor=f"page={n}")
+
+
 def build(folder):
     folder.mkdir(parents=True, exist_ok=True)
     rows = []
+    errors = []
     for src in json.loads(Path("sources.json").read_text()):
-        target = folder / (src["key"] + ".html")
-        if not target.exists():
-            for attempt in range(3):
-                try:
-                    with urlopen(Request(src["url"], headers={"User-Agent": "PolicyTrace/3.0"}), timeout=30) as response:
-                        raw = response.read()
-                    if len(list(parse(src, raw))) < 25:
-                        raise ValueError("Unexpected report layout")
-                    target.write_bytes(raw)
-                    break
-                except OSError:
-                    if attempt == 2:
-                        raise
-                    time.sleep(3)
-        raw = target.read_bytes()
-        parsed = list(parse(src, raw))
-        print(src["key"], len(parsed), hashlib.sha256(raw).hexdigest(), flush=True)
-        if len(parsed) < 25:
-            raise ValueError("Too few paragraphs")
-        rows.extend(parsed)
+        target = folder / (src["key"] + ".pdf")
+        try:
+            if not target.exists():
+                with urlopen(Request(src["pdf"]), timeout=40) as response:
+                    raw = response.read()
+                if not raw.startswith(b"%PDF"):
+                    raise ValueError("Unexpected PDF format")
+                target.write_bytes(raw)
+            raw = target.read_bytes()
+            parsed = list(pages(src, raw))
+            print(src["key"], len(parsed), hashlib.sha256(raw).hexdigest(), flush=True)
+            if len(parsed) < 20:
+                raise ValueError("Too few pages")
+            rows.extend(parsed)
+        except (OSError, ValueError) as exc:
+            errors.append((src["key"], str(exc)))
+    if errors:
+        raise ValueError(errors)
     (folder / "corpus.json").write_text(json.dumps(rows, ensure_ascii=False, indent=2))
     return rows
 

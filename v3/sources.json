@@ -3,24 +3,28 @@
     "url": "https://publications.parliament.uk/pa/cm5804/cmselect/cmsctech/38/report.html",
     "title": "Governance of artificial intelligence (AI)",
     "committee": "Science, Innovation and Technology Committee",
-    "key": "governance"
+    "key": "governance",
+    "pdf": "https://committees.parliament.uk/publications/45145/documents/223578/default/"
   },
   {
     "url": "https://publications.parliament.uk/pa/cm5901/cmselect/cmpubacc/356/report.html",
     "title": "Use of AI in Government",
     "committee": "Committee of Public Accounts",
-    "key": "accounts"
+    "key": "accounts",
+    "pdf": "https://committees.parliament.uk/publications/47199/documents/244683/default/"
   },
   {
     "url": "https://publications.parliament.uk/pa/jt5902/jtselect/jtrights/160/report.html",
     "title": "Human Rights and the Regulation of AI",
     "committee": "Joint Committee on Human Rights",
-    "key": "rights"
+    "key": "rights",
+    "pdf": "https://committees.parliament.uk/publications/54971/documents/304882/default/"
   },
   {
     "url": "https://publications.parliament.uk/pa/cm5902/cmselect/cmbeis/689/report.html",
     "title": "Guardrails for growth: AI safety and security",
     "committee": "Business, Innovation, Science and Trade Committee",
-    "key": "safety"
+    "key": "safety",
+    "pdf": "https://committees.parliament.uk/publications/55827/standard/pdf/"
   }
 ]
