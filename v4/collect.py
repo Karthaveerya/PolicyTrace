@@ -16,9 +16,12 @@ def fetch(key):
             time.sleep(2)
 
 if __name__ == "__main__":
-    for n in range(200, 230):
+    for n in [202,208,210,211,212,214,215,216,217,218,219,220,221,222,223,224,225,226,228,229]:
         try:
             r = fetch(f"118srpt{n}")
-            print("SOURCE",r["key"],r["sha256"]," ".join(r["text"].split())[:1350],flush=True)
+            import re
+            s = " ".join(r["text"].split())
+            m = re.search(r"(?i)was introduced|introduced (?:S\\.|by)|introduced on|introduced the|introduced in",s)
+            print("DETAIL",n,s[m.start()-100:m.start()+250] if m else s[1600:1950],flush=True)
         except Exception as e:
             print("SKIP",n,str(e))
