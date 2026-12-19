@@ -1,6 +1,61 @@
-# PolicyTrace · Citation-grounded RAG for committee reports
+# PolicyTrace · Citation-grounded policy question answering
 
-**Which committee made a recommendation, and where is the evidence?** PolicyTrace searches Markdown reports and quotes the matching paragraphs with committee names and line numbers. It preserves section ancestry, combines BM25 and MiniLM retrieval, then reranks candidates with a cross-encoder. Unresolved matches are shown together for review.
+PolicyTrace retrieves evidence from committee reports, generates a short answer locally and checks it against a second reader. It returns an answer with its source passage, abstains, or flags competing evidence for review.
+
+[Evaluation run](https://github.com/Karthaveerya/PolicyTrace/actions/runs/50445118201) · [Methods and limitations](METHODS.md) · [Source register](v3/sources.json) · [Questions](v3/questions.json) · [Per-question results](results/congress/decisions.csv) · [Metrics](results/congress/summary.json)
+
+## Full-report benchmark
+
+Five US congressional reports from four committees produced 280 overlapping windows. The same 100 AI-authored questions were used across methods. The benchmark includes 80 answerable questions and 20 unsupported ones. The questions have automated source checks and still need independent label review.
+
+| Retrieval | Supporting window first /80 | Support in first five /80 | Wrong committee first /80 |
+|---|---:|---:|---:|
+| BM25 on body text | 67 | 75 | 2 |
+| BM25 with metadata | 67 | **77** | 4 |
+| MiniLM with metadata | 37 | 61 | 14 |
+| BM25 + MiniLM + cross-encoder | **71** | 76 | 2 |
+
+Hybrid retrieval improved first-window support from 83.75% to 88.75%. Metadata-aware BM25 had the best top-five result. Ranking a different passage from the same committee can still fail the support test.
+
+## What changed when a second reader checked the answer?
+
+Each method uses the same FLAN-T5-base generator. A verbatim check accepts spans found in the first passage. The stricter check also requires agreement with a RoBERTa SQuAD2 reader and looks for competing answers across three windows.
+
+| Retrieval and check | Answered /80 | Supported exact matches /80 | Wrong committee among answered | Abstained on unsupported /20 |
+|---|---:|---:|---:|---:|
+| Body BM25, verbatim | 78 | 56 | 2/78 | 13 |
+| Hybrid, verbatim | 79 | 58 | 1/79 | 9 |
+| Body BM25, second reader | 43 | 38 | 0/43 | 20 |
+| Hybrid, second reader | 47 | 40 | 0/47 | 20 |
+
+On hybrid retrieval the extra check blocked all 11 unsupported answers that had passed the verbatim check. It also withheld 18 answers that had passed the strict reference test. Of 80 answerable prompts, the final system answered 47, abstained on 32 and flagged one for review.
+
+**Inspect the misses.** Seven of the 47 answers missed the strict metric. Two were correct reference strings in windows lacking the labelled anchor, three differed in wording or name format, and two returned only a partial phrase. For example, including a senator's title caused an exact-match miss. The published labels and scores are unchanged. Reader agreement cannot establish factual accuracy.
+
+## Run locally
+
+Use Python 3.12. The first run downloads public reports and model weights. Inference uses CPU and needs no paid API key.
+
+```sh
+cd v3
+python -m venv .venv
+source .venv/bin/activate
+python -m unittest -v
+python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+python -m pip install -r requirements.txt
+python run.py --ask "Who introduced S. 4495?"
+python run.py
+python ../tools/review.py out
+```
+
+Open `out/audit.html` locally to search all decisions. The [workflow](.github/workflows/reports.yml) also produces a downloadable artifact with passages, model outputs, checks and environment details. Run the viewer on the extracted directory. See [reproduction notes](METHODS.md) for label review and input hashes.
+
+## Earlier experiments
+
+The following experiments use different documents, labels and scoring rules. Their percentages cannot measure improvement across versions.
+
+<details>
+<summary>Development notes and original offline demo</summary>
 
 ## Start with the committee benchmark
 
@@ -104,3 +159,5 @@ The quarterly lead question retrieves the correct passage but abstains because �
 Place UTF-8 Markdown files in private_reports/ (ignored by Git). Use a single # heading for the committee, ## headings for sections, and blank lines between paragraphs. Use --reports private_reports with either task. The parser expects prepared Markdown, not raw PDFs. Avoid committing confidential reports.
 
 For evaluation, copy cases.json and provide a question, expected passage IDs and, for single-source questions, the exact committee heading. Use an empty ID list for unanswerable questions. Freeze report versions before labeling because line numbers change with edits. Keep development and test questions separate, and compare modes on the same unseen questions.
+
+</details>

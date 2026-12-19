@@ -1,0 +1,57 @@
+{
+  "body": {
+    "answerable": 80,
+    "first_support": 67,
+    "top5_support": 75,
+    "wrong_report_first": 3,
+    "raw_exact": 56,
+    "answered": 78,
+    "supported_exact": 56,
+    "wrong_committee_first": 2,
+    "wrong_committee_cited": 2,
+    "review": 0,
+    "verified_answered": 43,
+    "verified_correct": 38,
+    "verified_wrong_committee": 0,
+    "unsupported": 20,
+    "correct_abstain": 13,
+    "verified_abstain": 20,
+    "unsupported_answer": 0
+  },
+  "heading": {
+    "answerable": 80,
+    "first_support": 67,
+    "top5_support": 77,
+    "wrong_report_first": 5,
+    "wrong_committee_first": 4,
+    "unsupported": 20
+  },
+  "dense": {
+    "answerable": 80,
+    "first_support": 37,
+    "top5_support": 61,
+    "wrong_report_first": 17,
+    "wrong_committee_first": 14,
+    "unsupported": 20
+  },
+  "hybrid": {
+    "answerable": 80,
+    "first_support": 71,
+    "top5_support": 76,
+    "wrong_report_first": 2,
+    "raw_exact": 60,
+    "answered": 79,
+    "supported_exact": 58,
+    "wrong_committee_first": 2,
+    "wrong_committee_cited": 1,
+    "review": 1,
+    "verified_answered": 47,
+    "verified_correct": 40,
+    "verified_wrong_committee": 0,
+    "unsupported": 20,
+    "correct_abstain": 9,
+    "verified_abstain": 20,
+    "unsupported_answer": 0
+  },
+  "question_sha256": "e9917744f4f0e78e1d504f78b36e667295c39594d50b649298ba096625cae3a3"
+}
