@@ -26,3 +26,10 @@ class AttributionTest(unittest.TestCase):
         self.assertEqual(stats["hybrid"]["verified_correct"], 1)
         self.assertEqual(stats["hybrid"]["verified_abstain"], 1)
         self.assertIn("1/1 (100.0%)", report(stats))
+
+        # A missing reader span must reduce coverage even for a correct quote.
+        spans["deadline?", 0] = None
+        stats, _ = evaluate(rows, cases, rankings, outputs, spans, {"A": "A"})
+        self.assertEqual(stats["hybrid"]["answered"], 1)
+        self.assertEqual(stats["hybrid"]["verified_answered"], 0)
+        self.assertIn("n/a", report(stats))
