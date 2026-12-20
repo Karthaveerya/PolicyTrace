@@ -1,5 +1,7 @@
 # PolicyTrace · Citation-grounded policy question answering
 
+[V4 pilot on 20 Senate reports](v4/README.md) · [Independent review worksheet](v4/REVIEW.md)
+
 PolicyTrace retrieves evidence from committee reports, generates a short answer locally and checks it against a second reader. It returns an answer with its source passage, abstains, or flags competing evidence for review.
 
 [Evaluation run](https://github.com/Karthaveerya/PolicyTrace/actions/runs/50445118201) · [Methods and limitations](METHODS.md) · [Source register](v3/sources.json) · [Questions](v3/questions.json) · [Per-question results](results/congress/decisions.csv) · [Metrics](results/congress/summary.json)

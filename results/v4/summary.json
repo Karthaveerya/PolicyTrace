@@ -1,0 +1,41 @@
+{
+  "naive": {
+    "answerable": 80,
+    "first_support": 41,
+    "top5_support": 53,
+    "wrong_report_first": 14,
+    "raw_exact": 26,
+    "answered": 80,
+    "supported_exact": 26,
+    "wrong_committee_first": 4,
+    "wrong_committee_cited": 4,
+    "review": 1,
+    "verified_answered": 15,
+    "verified_correct": 14,
+    "verified_wrong_committee": 0,
+    "unsupported": 20,
+    "correct_abstain": 10,
+    "verified_abstain": 19,
+    "unsupported_answer": 1
+  },
+  "hybrid": {
+    "answerable": 80,
+    "first_support": 49,
+    "top5_support": 70,
+    "wrong_report_first": 1,
+    "raw_exact": 47,
+    "answered": 79,
+    "supported_exact": 39,
+    "wrong_committee_first": 0,
+    "wrong_committee_cited": 0,
+    "review": 0,
+    "verified_answered": 24,
+    "verified_correct": 20,
+    "verified_wrong_committee": 0,
+    "unsupported": 20,
+    "correct_abstain": 12,
+    "verified_abstain": 20,
+    "unsupported_answer": 0
+  },
+  "question_sha256": "570115b7161862d2f716fd900e5a56a0d35e9441e3db0b73c7111b23f5f7bc1e"
+}
