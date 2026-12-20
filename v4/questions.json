@@ -1,0 +1,802 @@
+[
+  {
+    "question": "Whose order of reprisal does the contractor whistleblower proposal address?",
+    "source": "118srpt202",
+    "anchor": "reprisal",
+    "answers": [
+      "a federal employee"
+    ]
+  },
+  {
+    "question": "Which Senate bill number accompanies the report on contractor whistleblower protections?",
+    "source": "118srpt202",
+    "anchor": "contractors",
+    "answers": [
+      "S. 1524",
+      "1524"
+    ]
+  },
+  {
+    "question": "When was the report on contractor whistleblower protections ordered to be printed?",
+    "source": "118srpt202",
+    "anchor": "ordered to be printed",
+    "answers": [
+      "July 29, 2024"
+    ]
+  },
+  {
+    "question": "Which senator submitted the committee report on S. 1524?",
+    "source": "118srpt202",
+    "anchor": "submitted",
+    "answers": [
+      "Peters",
+      "Mr. Peters"
+    ]
+  },
+  {
+    "question": "How many retaliation complaints did contractors file in 2026 under the whistleblower proposal?",
+    "source": null,
+    "anchor": "",
+    "answers": []
+  },
+  {
+    "question": "How much land would the Wounded Knee memorial bill place under protection?",
+    "source": "118srpt208",
+    "anchor": "2088",
+    "answers": [
+      "40 acres"
+    ]
+  },
+  {
+    "question": "Which Senate bill number accompanies the report on the Wounded Knee sacred site?",
+    "source": "118srpt208",
+    "anchor": "memorial",
+    "answers": [
+      "S. 2088",
+      "2088"
+    ]
+  },
+  {
+    "question": "When was the report on the Wounded Knee sacred site ordered to be printed?",
+    "source": "118srpt208",
+    "anchor": "ordered to be printed",
+    "answers": [
+      "August 1, 2024"
+    ]
+  },
+  {
+    "question": "Which senator submitted the committee report on S. 2088?",
+    "source": "118srpt208",
+    "anchor": "submitted",
+    "answers": [
+      "Schatz",
+      "Mr. Schatz"
+    ]
+  },
+  {
+    "question": "What was the final 2026 appraisal of the Wounded Knee memorial parcel?",
+    "source": null,
+    "anchor": "",
+    "answers": []
+  },
+  {
+    "question": "Who would have to disclose royalties under the transparency proposal?",
+    "source": "118srpt210",
+    "anchor": "royalties",
+    "answers": [
+      "executive branch employees"
+    ]
+  },
+  {
+    "question": "Which Senate bill number accompanies the report on royalty disclosure?",
+    "source": "118srpt210",
+    "anchor": "royalty",
+    "answers": [
+      "S. 3664",
+      "3664"
+    ]
+  },
+  {
+    "question": "When was the report on royalty disclosure ordered to be printed?",
+    "source": "118srpt210",
+    "anchor": "ordered to be printed",
+    "answers": [
+      "September 9, 2024"
+    ]
+  },
+  {
+    "question": "Which senator submitted the committee report on S. 3664?",
+    "source": "118srpt210",
+    "anchor": "submitted",
+    "answers": [
+      "Peters",
+      "Mr. Peters"
+    ]
+  },
+  {
+    "question": "Which employee disclosed the highest royalty payment in 2026?",
+    "source": null,
+    "anchor": "",
+    "answers": []
+  },
+  {
+    "question": "In which state are the land disputes covered by S. 2796?",
+    "source": "118srpt211",
+    "anchor": "2796",
+    "answers": [
+      "Illinois"
+    ]
+  },
+  {
+    "question": "Which Senate bill number accompanies the report on settling disputed Indian land claims in Illinois?",
+    "source": "118srpt211",
+    "anchor": "Illinois",
+    "answers": [
+      "S. 2796",
+      "2796"
+    ]
+  },
+  {
+    "question": "When was the report on settling disputed Indian land claims in Illinois ordered to be printed?",
+    "source": "118srpt211",
+    "anchor": "ordered to be printed",
+    "answers": [
+      "September 9, 2024"
+    ]
+  },
+  {
+    "question": "Which senator submitted the committee report on S. 2796?",
+    "source": "118srpt211",
+    "anchor": "submitted",
+    "answers": [
+      "Schatz",
+      "Mr. Schatz"
+    ]
+  },
+  {
+    "question": "What was the final 2026 payout per household under the Illinois settlement?",
+    "source": null,
+    "anchor": "",
+    "answers": []
+  },
+  {
+    "question": "Which community requested revocation of its corporate charter in Minnesota?",
+    "source": "118srpt212",
+    "anchor": "charter",
+    "answers": [
+      "Lower Sioux Indian Community"
+    ]
+  },
+  {
+    "question": "Which Senate bill number accompanies the report on revoking the Lower Sioux corporate charter?",
+    "source": "118srpt212",
+    "anchor": "Lower Sioux",
+    "answers": [
+      "S. 2868",
+      "2868"
+    ]
+  },
+  {
+    "question": "When was the report on revoking the Lower Sioux corporate charter ordered to be printed?",
+    "source": "118srpt212",
+    "anchor": "ordered to be printed",
+    "answers": [
+      "September 9, 2024"
+    ]
+  },
+  {
+    "question": "Which senator submitted the committee report on S. 2868?",
+    "source": "118srpt212",
+    "anchor": "submitted",
+    "answers": [
+      "Schatz",
+      "Mr. Schatz"
+    ]
+  },
+  {
+    "question": "What was the 2026 vote count for reinstating the Lower Sioux charter?",
+    "source": null,
+    "anchor": "",
+    "answers": []
+  },
+  {
+    "question": "Whose protective equipment would the Better Ballistic Body Armor Act improve?",
+    "source": "118srpt214",
+    "anchor": "body armor",
+    "answers": [
+      "female agents and officers"
+    ]
+  },
+  {
+    "question": "Which Senate bill number accompanies the report on body armor for female DHS personnel?",
+    "source": "118srpt214",
+    "anchor": "ballistic",
+    "answers": [
+      "S. 4305",
+      "4305"
+    ]
+  },
+  {
+    "question": "When was the report on body armor for female DHS personnel ordered to be printed?",
+    "source": "118srpt214",
+    "anchor": "ordered to be printed",
+    "answers": [
+      "September 9, 2024"
+    ]
+  },
+  {
+    "question": "Which senator submitted the committee report on S. 4305?",
+    "source": "118srpt214",
+    "anchor": "submitted",
+    "answers": [
+      "Peters",
+      "Mr. Peters"
+    ]
+  },
+  {
+    "question": "How many female officers returned ill-fitting DHS armor in 2026?",
+    "source": null,
+    "anchor": "",
+    "answers": []
+  },
+  {
+    "question": "Which department's joint task forces would S. 4698 authorize?",
+    "source": "118srpt215",
+    "anchor": "4698",
+    "answers": [
+      "Department of Homeland Security"
+    ]
+  },
+  {
+    "question": "Which Senate bill number accompanies the report on renewing DHS joint task forces?",
+    "source": "118srpt215",
+    "anchor": "task forces",
+    "answers": [
+      "S. 4698",
+      "4698"
+    ]
+  },
+  {
+    "question": "When was the report on renewing DHS joint task forces ordered to be printed?",
+    "source": "118srpt215",
+    "anchor": "ordered to be printed",
+    "answers": [
+      "September 9, 2024"
+    ]
+  },
+  {
+    "question": "Which senator submitted the committee report on S. 4698?",
+    "source": "118srpt215",
+    "anchor": "submitted",
+    "answers": [
+      "Peters",
+      "Mr. Peters"
+    ]
+  },
+  {
+    "question": "Which DHS joint task force had the highest operating cost in 2026?",
+    "source": null,
+    "anchor": "",
+    "answers": []
+  },
+  {
+    "question": "What council would the AI LEAD proposal establish?",
+    "source": "118srpt216",
+    "anchor": "2293",
+    "answers": [
+      "Chief Artificial Intelligence Officers Council"
+    ]
+  },
+  {
+    "question": "Which Senate bill number accompanies the report on AI leadership and accountability?",
+    "source": "118srpt216",
+    "anchor": "AI LEAD",
+    "answers": [
+      "S. 2293",
+      "2293"
+    ]
+  },
+  {
+    "question": "When was the report on AI leadership and accountability ordered to be printed?",
+    "source": "118srpt216",
+    "anchor": "ordered to be printed",
+    "answers": [
+      "September 10, 2024"
+    ]
+  },
+  {
+    "question": "Which senator submitted the committee report on S. 2293?",
+    "source": "118srpt216",
+    "anchor": "submitted",
+    "answers": [
+      "Peters",
+      "Mr. Peters"
+    ]
+  },
+  {
+    "question": "Who chaired the AI officers council at its final meeting in 2026?",
+    "source": null,
+    "anchor": "",
+    "answers": []
+  },
+  {
+    "question": "What three qualities should federal services have under the customer experience bill?",
+    "source": "118srpt217",
+    "anchor": "federal services",
+    "answers": [
+      "simple, seamless, and secure"
+    ]
+  },
+  {
+    "question": "Which Senate bill number accompanies the report on improving federal service delivery?",
+    "source": "118srpt217",
+    "anchor": "government services",
+    "answers": [
+      "S. 2866",
+      "2866"
+    ]
+  },
+  {
+    "question": "When was the report on improving federal service delivery ordered to be printed?",
+    "source": "118srpt217",
+    "anchor": "ordered to be printed",
+    "answers": [
+      "September 10, 2024"
+    ]
+  },
+  {
+    "question": "Which senator submitted the committee report on S. 2866?",
+    "source": "118srpt217",
+    "anchor": "submitted",
+    "answers": [
+      "Peters",
+      "Mr. Peters"
+    ]
+  },
+  {
+    "question": "What customer satisfaction score did federal services actually achieve in 2026?",
+    "source": null,
+    "anchor": "",
+    "answers": []
+  },
+  {
+    "question": "Which section of the Stafford Act would the disaster management modernization measure amend?",
+    "source": "118srpt218",
+    "anchor": "Stafford",
+    "answers": [
+      "324"
+    ]
+  },
+  {
+    "question": "Which Senate bill number accompanies the report on reuse of disaster management funds?",
+    "source": "118srpt218",
+    "anchor": "disaster management",
+    "answers": [
+      "S. 3071",
+      "3071"
+    ]
+  },
+  {
+    "question": "When was the report on reuse of disaster management funds ordered to be printed?",
+    "source": "118srpt218",
+    "anchor": "ordered to be printed",
+    "answers": [
+      "September 10, 2024"
+    ]
+  },
+  {
+    "question": "Which senator submitted the committee report on S. 3071?",
+    "source": "118srpt218",
+    "anchor": "submitted",
+    "answers": [
+      "Peters",
+      "Mr. Peters"
+    ]
+  },
+  {
+    "question": "How much disaster management funding did Oregon reuse in 2026?",
+    "source": null,
+    "anchor": "",
+    "answers": []
+  },
+  {
+    "question": "Which title of the District of Columbia Official Code would the Words Matter bill amend?",
+    "source": "118srpt219",
+    "anchor": "District of Columbia",
+    "answers": [
+      "11"
+    ]
+  },
+  {
+    "question": "Which Senate bill number accompanies the report on disability terminology in DC courts?",
+    "source": "118srpt219",
+    "anchor": "Words Matter",
+    "answers": [
+      "S. 3698",
+      "3698"
+    ]
+  },
+  {
+    "question": "When was the report on disability terminology in DC courts ordered to be printed?",
+    "source": "118srpt219",
+    "anchor": "ordered to be printed",
+    "answers": [
+      "September 10, 2024"
+    ]
+  },
+  {
+    "question": "Which senator submitted the committee report on S. 3698?",
+    "source": "118srpt219",
+    "anchor": "submitted",
+    "answers": [
+      "Peters",
+      "Mr. Peters"
+    ]
+  },
+  {
+    "question": "How many DC court records were actually revised in 2026 under Words Matter?",
+    "source": null,
+    "anchor": "",
+    "answers": []
+  },
+  {
+    "question": "Which office's director would have duties under the FEHB Protection Act?",
+    "source": "118srpt220",
+    "anchor": "4035",
+    "answers": [
+      "Office of Personnel Management"
+    ]
+  },
+  {
+    "question": "Which Senate bill number accompanies the report on federal employee health insurance protection?",
+    "source": "118srpt220",
+    "anchor": "FEHB",
+    "answers": [
+      "S. 4035",
+      "4035"
+    ]
+  },
+  {
+    "question": "When was the report on federal employee health insurance protection ordered to be printed?",
+    "source": "118srpt220",
+    "anchor": "ordered to be printed",
+    "answers": [
+      "September 10, 2024"
+    ]
+  },
+  {
+    "question": "Which senator submitted the committee report on S. 4035?",
+    "source": "118srpt220",
+    "anchor": "submitted",
+    "answers": [
+      "Peters",
+      "Mr. Peters"
+    ]
+  },
+  {
+    "question": "How many FEHB enrollments did OPM cancel in 2026 after eligibility review?",
+    "source": null,
+    "anchor": "",
+    "answers": []
+  },
+  {
+    "question": "Which section did the committee propose striking from the Alaska Native communities recognition bill?",
+    "source": "118srpt221",
+    "anchor": "Strike",
+    "answers": [
+      "section 7"
+    ]
+  },
+  {
+    "question": "Which Senate bill number accompanies the report on recognition of Southeast Alaska Native communities?",
+    "source": "118srpt221",
+    "anchor": "Alaska Native",
+    "answers": [
+      "S. 1889",
+      "1889"
+    ]
+  },
+  {
+    "question": "When was the report on recognition of Southeast Alaska Native communities ordered to be printed?",
+    "source": "118srpt221",
+    "anchor": "ordered to be printed",
+    "answers": [
+      "September 10, 2024"
+    ]
+  },
+  {
+    "question": "Which senator submitted the committee report on S. 1889?",
+    "source": "118srpt221",
+    "anchor": "submitted",
+    "answers": [
+      "Manchin",
+      "Mr. Manchin"
+    ]
+  },
+  {
+    "question": "What dividends did the new Southeast Alaska corporations pay in 2026?",
+    "source": null,
+    "anchor": "",
+    "answers": []
+  },
+  {
+    "question": "Which state contains the federal grazing lands discussed in the Malheur proposal?",
+    "source": "118srpt222",
+    "anchor": "Malheur County",
+    "answers": [
+      "Oregon"
+    ]
+  },
+  {
+    "question": "Which Senate bill number accompanies the report on grazing management in Malheur County?",
+    "source": "118srpt222",
+    "anchor": "Malheur",
+    "answers": [
+      "S. 1890",
+      "1890"
+    ]
+  },
+  {
+    "question": "When was the report on grazing management in Malheur County ordered to be printed?",
+    "source": "118srpt222",
+    "anchor": "ordered to be printed",
+    "answers": [
+      "September 10, 2024"
+    ]
+  },
+  {
+    "question": "Which senator submitted the committee report on S. 1890?",
+    "source": "118srpt222",
+    "anchor": "submitted",
+    "answers": [
+      "Manchin",
+      "Mr. Manchin"
+    ]
+  },
+  {
+    "question": "Which Malheur grazing permit was revoked first in 2026?",
+    "source": null,
+    "anchor": "",
+    "answers": []
+  },
+  {
+    "question": "Which statute would S. 4000 reaffirm as applicable to the Lytton Rancheria?",
+    "source": "118srpt223",
+    "anchor": "Lytton",
+    "answers": [
+      "Indian Reorganization Act"
+    ]
+  },
+  {
+    "question": "Which Senate bill number accompanies the report on the Lytton Rancheria in California?",
+    "source": "118srpt223",
+    "anchor": "Lytton",
+    "answers": [
+      "S. 4000",
+      "4000"
+    ]
+  },
+  {
+    "question": "When was the report on the Lytton Rancheria in California ordered to be printed?",
+    "source": "118srpt223",
+    "anchor": "ordered to be printed",
+    "answers": [
+      "September 12, 2024"
+    ]
+  },
+  {
+    "question": "Which senator submitted the committee report on S. 4000?",
+    "source": "118srpt223",
+    "anchor": "submitted",
+    "answers": [
+      "Schatz",
+      "Mr. Schatz"
+    ]
+  },
+  {
+    "question": "How many new trust applications did Lytton Rancheria submit in 2026?",
+    "source": null,
+    "anchor": "",
+    "answers": []
+  },
+  {
+    "question": "Which state would receive federal land at Camp Williams for the corridor?",
+    "source": "118srpt224",
+    "anchor": "Camp Williams",
+    "answers": [
+      "Utah"
+    ]
+  },
+  {
+    "question": "Which Senate bill number accompanies the report on completion of the Mountain View Corridor?",
+    "source": "118srpt224",
+    "anchor": "Mountain View",
+    "answers": [
+      "S. 3036",
+      "3036"
+    ]
+  },
+  {
+    "question": "When was the report on completion of the Mountain View Corridor ordered to be printed?",
+    "source": "118srpt224",
+    "anchor": "ordered to be printed",
+    "answers": [
+      "September 18, 2024"
+    ]
+  },
+  {
+    "question": "Which senator submitted the committee report on S. 3036?",
+    "source": "118srpt224",
+    "anchor": "submitted",
+    "answers": [
+      "Manchin",
+      "Mr. Manchin"
+    ]
+  },
+  {
+    "question": "What was the measured traffic volume on the completed Mountain View Corridor in 2026?",
+    "source": null,
+    "anchor": "",
+    "answers": []
+  },
+  {
+    "question": "Which band would receive additional federal land under the reservation restoration corrections bill?",
+    "source": "118srpt225",
+    "anchor": "transfer",
+    "answers": [
+      "Leech Lake Band of Ojibwe"
+    ]
+  },
+  {
+    "question": "Which Senate bill number accompanies the report on Leech Lake reservation restoration corrections?",
+    "source": "118srpt225",
+    "anchor": "Leech Lake",
+    "answers": [
+      "S. 616",
+      "616"
+    ]
+  },
+  {
+    "question": "When was the report on Leech Lake reservation restoration corrections ordered to be printed?",
+    "source": "118srpt225",
+    "anchor": "ordered to be printed",
+    "answers": [
+      "September 18, 2024"
+    ]
+  },
+  {
+    "question": "Which senator submitted the committee report on S. 616?",
+    "source": "118srpt225",
+    "anchor": "submitted",
+    "answers": [
+      "Schatz",
+      "Mr. Schatz"
+    ]
+  },
+  {
+    "question": "How many acres did the Leech Lake Band actually receive during 2026?",
+    "source": null,
+    "anchor": "",
+    "answers": []
+  },
+  {
+    "question": "Which section of title 31 would the financial management risk reduction proposal change?",
+    "source": "118srpt226",
+    "anchor": "single audit",
+    "answers": [
+      "7504"
+    ]
+  },
+  {
+    "question": "Which Senate bill number accompanies the report on single audit risk reduction?",
+    "source": "118srpt226",
+    "anchor": "risk reduction",
+    "answers": [
+      "S. 4716",
+      "4716"
+    ]
+  },
+  {
+    "question": "When was the report on single audit risk reduction ordered to be printed?",
+    "source": "118srpt226",
+    "anchor": "ordered to be printed",
+    "answers": [
+      "September 19, 2024"
+    ]
+  },
+  {
+    "question": "Which senator submitted the committee report on S. 4716?",
+    "source": "118srpt226",
+    "anchor": "submitted",
+    "answers": [
+      "Peters",
+      "Mr. Peters"
+    ]
+  },
+  {
+    "question": "What percentage of single audits failed the revised requirements in 2026?",
+    "source": null,
+    "anchor": "",
+    "answers": []
+  },
+  {
+    "question": "Which agency would evaluate the complexity of hazard mitigation cost effectiveness rules?",
+    "source": "118srpt228",
+    "anchor": "3067",
+    "answers": [
+      "Federal Emergency Management Agency"
+    ]
+  },
+  {
+    "question": "Which Senate bill number accompanies the report on simplifying hazard mitigation assistance?",
+    "source": "118srpt228",
+    "anchor": "hazard mitigation",
+    "answers": [
+      "S. 3067",
+      "3067"
+    ]
+  },
+  {
+    "question": "When was the report on simplifying hazard mitigation assistance ordered to be printed?",
+    "source": "118srpt228",
+    "anchor": "ordered to be printed",
+    "answers": [
+      "September 23, 2024"
+    ]
+  },
+  {
+    "question": "Which senator submitted the committee report on S. 3067?",
+    "source": "118srpt228",
+    "anchor": "submitted",
+    "answers": [
+      "Peters",
+      "Mr. Peters"
+    ]
+  },
+  {
+    "question": "How many hazard mitigation applications did FEMA approve in 2026 under the simplified rules?",
+    "source": null,
+    "anchor": "",
+    "answers": []
+  },
+  {
+    "question": "What type of providers would face contracting restrictions under S. 3558?",
+    "source": "118srpt229",
+    "anchor": "3558",
+    "answers": [
+      "biotechnology providers"
+    ]
+  },
+  {
+    "question": "Which Senate bill number accompanies the report on restrictions on federal biotechnology contracts?",
+    "source": "118srpt229",
+    "anchor": "biotechnology",
+    "answers": [
+      "S. 3558",
+      "3558"
+    ]
+  },
+  {
+    "question": "When was the report on restrictions on federal biotechnology contracts ordered to be printed?",
+    "source": "118srpt229",
+    "anchor": "ordered to be printed",
+    "answers": [
+      "September 23, 2024"
+    ]
+  },
+  {
+    "question": "Which senator submitted the committee report on S. 3558?",
+    "source": "118srpt229",
+    "anchor": "submitted",
+    "answers": [
+      "Peters",
+      "Mr. Peters"
+    ]
+  },
+  {
+    "question": "Which biotechnology contractor received the largest exemption by dollar value in 2026?",
+    "source": null,
+    "anchor": "",
+    "answers": []
+  }
+]

@@ -1,8 +1,30 @@
 # PolicyTrace · Citation-grounded policy question answering
 
+[V4 pilot on 20 Senate reports](v4/README.md) · [Independent review worksheet](v4/REVIEW.md)
+
 PolicyTrace retrieves evidence from committee reports, generates a short answer locally and checks it against a second reader. It returns an answer with its source passage, abstains, or flags competing evidence for review.
 
 [Evaluation run](https://github.com/Karthaveerya/PolicyTrace/actions/runs/50445118201) · [Methods and limitations](METHODS.md) · [Source register](v3/sources.json) · [Questions](v3/questions.json) · [Per-question results](results/congress/decisions.csv) · [Metrics](results/congress/summary.json)
+
+## Comparing dense retrieval with hybrid retrieval
+
+Run `cd v3 && python run.py` after setup below. Open `out/comparison.md` in the workflow artifact or locally. Compare `naive` (body-only MiniLM) with `hybrid` on identical windows and questions. All five methods now use the same generator, citation rule and second reader. Ranking errors, cited errors and verified errors have different denominators. Check coverage alongside each error rate. See `out/decisions.json` for individual passages and decisions.
+
+[Full comparison run](https://github.com/Karthaveerya/PolicyTrace/actions/runs/50490150609) on 80 answerable and 20 unsupported questions from five reports
+
+| Stage | Body-only MiniLM | Hybrid |
+|---|---:|---:|
+| Supporting passage ranked first | 38/80 | 71/80 |
+| Wrong committee at rank one | 11/80 | 2/80 |
+| Wrong committee among verbatim-cited answers on answerable prompts | 10/73 | 1/79 |
+| Abstentions on unsupported prompts before second reader | 11/20 | 9/20 |
+| Wrong committee among verified answers on answerable prompts | 0/27 | 0/47 |
+| Verified answers matching reference and supporting passage | 22/80 | 40/80 |
+| Abstentions on unsupported prompts after second reader | 20/20 | 20/20 |
+
+Hybrid search improved source selection but let more unsupported answers through the initial citation check. The second reader withheld all unsupported answers for both methods. Even with correct committee citations, seven of the 47 verified hybrid answers missed the strict support and exact-match test.
+
+The tables below describe the archived run, which evaluated generation only for body BM25 and hybrid. The existing questions are an internal evaluation set. For a new held-out claim, freeze the system before evaluating independently reviewed unseen questions.
 
 ## Full-report benchmark
 

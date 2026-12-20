@@ -39,7 +39,7 @@ def evaluate(rows, cases, rankings, outputs, spans, committees):
         totals = Counter()
         for case, ids in zip(cases, lists, strict=True):
             hits = [rows[i] for i in ids[:5]]
-            result = outputs.get((case["question"], ids[0])) if mode in ("body", "hybrid") else None
+            result = outputs[case["question"], ids[0]] if outputs else None
             flags = score(case, hits, result)
             if case["source"]:
                 wrong = hits[0]["committee"] != committees[case["source"]]
@@ -87,6 +87,8 @@ def main():
     from search import rank, generate, read_spans
     questions = [args.ask] if args.ask else [c["question"] for c in cases]
     rankings = rank(rows, questions)
+    if args.ask:
+        rankings = {"hybrid": rankings["hybrid"]}
     outputs = generate(rows, questions, rankings)
     spans = read_spans(rows, questions, rankings)
     if args.ask:
@@ -97,6 +99,10 @@ def main():
         print(json.dumps(answer, indent=2))
         return
     stats, audit = evaluate(rows, cases, rankings, outputs, spans, {r["key"]: r["committee"] for r in reports})
+    from comparison import report
+    table = report(stats)
+    print(table, flush=True)
+    (folder / "comparison.md").write_text(table)
     stats["question_sha256"] = hashlib.sha256(Path("questions.json").read_bytes()).hexdigest()
     for name, data in [("summary", stats), ("decisions", audit), ("windows", rows)]:
         (folder / (name + ".json")).write_text(json.dumps(data, indent=2))
