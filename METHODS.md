@@ -1,29 +1,50 @@
-# How PolicyTrace evaluates committee attribution
+# How PolicyTrace scored five congressional reports
 
-## Corpus and labels
+Try [the first question](v3/questions.json#L2-L9) in the [five-method run](https://github.com/Karthaveerya/PolicyTrace/actions/runs/50490150609). It asks who introduced S. 4495. All five methods retrieved the same first passage and returned “Senator Gary Peters”. The reference says “Gary Peters”.
 
-Five full US congressional committee reports from [GovInfo](v3/sources.json) cover federal procurement, modernization, workplace statistics and small business uses of AI. Two Senate reports share a committee, so the wrong report and the wrong committee are separate errors. The reports describe legislative proposals and testimony. They do not establish what became law.
+The two readers agreed and the text supported the answer. The exact-match check still failed because it keeps the word “Senator”. Looking at the individual decision explains something the score alone can't.
 
-The [100 questions](v3/questions.json) include 16 short-answer prompts per report and 20 unsupported prompts. Several questions target similar dates, deadlines, legislative procedures or dollar amounts. They are AI-authored from the same reports, and some reuse evidence. They have not been independently annotated. The script checks the source hashes and requires every positive reference to match a real window. Negative labels and the completeness of accepted answers still require human judgment. This is an internal benchmark, not a generalization estimate.
+## Which results are in this repository?
 
-## Retrieval
+| Run | What it includes |
+| --- | --- |
+| [Original five-report run](https://github.com/Karthaveerya/PolicyTrace/actions/runs/50445118201) | Four retrieval methods. Only body BM25 and hybrid generated answers. The [saved summary](results/congress/summary.json) and [decision table](results/congress/decisions.csv) belong to this run. |
+| [Five-method comparison](https://github.com/Karthaveerya/PolicyTrace/actions/runs/50490150609) | Adds MiniLM on passage text alone. All five methods now use the same generator and second reader. The commands below run this version. |
+| [Senate pilot](v4/README.md) | A separate set of 20 reports and 100 questions. Only the passage-only MiniLM and hybrid methods are scored. |
 
-1. Extract the text inside the GPO HTML preformatted block and split into windows of 115 whitespace-separated words, advancing 68 words at a time. Character offsets refer to the extracted text, with the end excluded. Windows overlap and may cross section boundaries. The latest detected heading at the start of a window is a heuristic.
-2. Compare BM25 over window bodies, BM25 with report metadata, normalized MiniLM embeddings with the same metadata, and a hybrid method. The latter fuses the first 40 results from each metadata-aware ranking by reciprocal rank (constant 60). An MS MARCO MiniLM cross-encoder reranks the first 16 fused candidates.
-3. Count a window as supporting a question if the correct report, anchor phrase and an accepted answer are present. Record first-hit and top-five support over 80 answerable questions. Alternative valid passages can fail this rule. Repeated nearby words can also produce false positives.
+## What the system reads
 
-## Generation and checking
+The [five GovInfo reports](v3/sources.json) cover federal procurement, modernization, workforce statistics and small business uses of AI. Two share a Senate committee. That makes it possible to cite the correct committee while getting the report wrong.
 
-FLAN-T5-base receives the question and top window for body BM25 and hybrid retrieval. It decodes greedily for up to 24 tokens. The generator and ranker never receive reference answers. A matching window shared across methods needs only one generation per question.
+The [100 AI-authored questions](v3/questions.json) include 16 short-answer questions per report and 20 unsupported questions. Some reuse the same evidence. The labels still need independent review, particularly for alternate answers and questions marked unsupported.
 
-- **Raw exact** compares normalized output with a reference. Normalization ignores case and most punctuation, so it can obscure numeric formatting and penalize legitimate aliases.
-- **Verbatim** requires the output to occur in the cited text, allowing whitespace and case differences. A supported exact match additionally requires the reference answer and the supporting window.
-- **Verified** requires a RoBERTa SQuAD2 reader to prefer a span over the null answer and agree with the generated answer on the first window. If a different report in the next two windows suggests a different answer, the system returns review. This detects candidate disagreements and cannot determine authority or logical contradiction. Reader agreement is not proof of correctness.
-- **Abstention** is measured on 20 negative cases. Review is reported separately. Wrong-committee counts use answerable questions only. Coverage and exact answers must be read together.
+[The parser](v3/corpus.py) extracts text from each report's HTML `pre` block. [The passage splitter](v3/evidence.py) takes up to 115 words at a time, advancing 68 words. For example, `118srpt291:10583-11404` refers to characters 10583 through 11403 of the extracted text. A window can cross a section boundary. Its heading is the last one detected before the window starts.
 
-## Reproduction
+## How passages are ranked
 
-Use Python 3.12 on CPU with network access for the first download. Source hashes pin the five input documents. The model identifiers resolve through Hugging Face, so upstream revisions and library versions can affect reruns. The workflow archives the package list, raw inputs, extracted windows, decisions and summary. Retention depends on GitHub Actions settings.
+[The search code](v3/search.py) runs BM25 and MiniLM twice each, once on the passage alone and once with the committee, title and section attached. For the hybrid method, the top 40 results from each metadata-aware ranking contribute a score of `1 / (60 + rank)` per passage. A cross-encoder reranks the first 16 candidates by their fit to the question.
+
+A passage counts as supporting evidence when it comes from the expected report and contains both the anchor phrase and an accepted answer. The scorer checks the first passage and the first five separately across the 80 answerable questions. Two phrases can occur together without one explaining the other.
+
+## How an answer is checked
+
+FLAN-T5-base gets the question and the first passage. It generates up to 24 tokens using greedy decoding. Methods that chose the same passage for a question share a generation. The reference answers are reserved for scoring.
+
+| Check | Question it answers |
+| --- | --- |
+| Raw exact | Does the generated text match a reference after ignoring case and most punctuation? This can hide numeric formatting differences. |
+| Verbatim citation | Can the text be found in the passage, allowing differences in case and spacing? |
+| Supported exact | Did the answer pass both checks and come from a supporting passage? |
+| Second reader | Does a RoBERTa SQuAD2 reader prefer an answer over silence and agree on the first passage? |
+| Review | Did the reader find a different answer in a different report among the next two passages? |
+
+The [verification code](v3/evidence.py) can abstain or flag a disagreement. A review flag is counted separately from an abstention. The [comparison](v3/comparison.py) reports wrong-committee rates among answered questions at each stage, alongside coverage across all 80 answerable questions. The 20 unsupported questions are scored separately.
+
+## Inspect an answer
+
+From the repository root, run `python tools/review.py PATH_TO_EXTRACTED_FOLDER` on an extracted workflow artifact. Open `audit.html` and search for `Who introduced S. 4495?`. Switch methods to compare the retrieved passages.
+
+To repeat the run with Python 3.12 on CPU, start at the repository root.
 
 ```sh
 cd v3
@@ -38,6 +59,6 @@ python ../tools/review.py out
 python run.py --ask "Who introduced S. 4495?"
 ```
 
-Open out/audit.html locally. Filter by decision or search for a committee to compare the reference, first passage, generated span and final decision. To inspect a downloaded workflow artifact, use `python tools/review.py PATH_TO_EXTRACTED_FOLDER` from the repository root.
+The first run downloads the reports and model weights. [Source hashes](v3/hashes.json) fix the reports. Library versions and model revisions may change. The [workflow](.github/workflows/reports.yml) archives packages, raw inputs, windows, decisions and scores for the configured retention period.
 
-For a blind second annotation, run `python tools/review.py v3 --blind` from the root. Give the reviewer only the resulting question sheet and the source register. Record alternate passages and reconcile disagreements before adopting revised labels. The script leaves any existing review sheet intact.
+For a blind review, run `python tools/review.py v3 --blind` from the root. Share only the resulting question sheet and the source list. The script preserves any existing sheet. Record alternative passages and reconcile disagreements before changing a label.

@@ -1,9 +1,18 @@
-"""Export a blind question sheet or a filterable local audit from a v3 run."""
+"""Build a review sheet from questions or a searchable report from a saved run."""
 import argparse
 import csv
 from html import escape
 import json
 from pathlib import Path
+
+
+METHODS = {
+    "hybrid": "Hybrid search",
+    "naive": "MiniLM on passage text",
+    "dense": "MiniLM with metadata",
+    "body": "BM25 on passage text",
+    "heading": "BM25 with metadata",
+}
 
 
 def questions(folder):
@@ -15,60 +24,103 @@ def questions(folder):
             writer.writerow([case["question"], "", "", "", ""])
 
 
+def method_options(decisions):
+    # Older runs only generated answers for a subset of the retrieval methods.
+    present = {item["mode"] for item in decisions if item.get("decision")}
+    ordered = [key for key in METHODS if key in present]
+    ordered.extend(sorted(present.difference(METHODS)))
+    return "\n".join(
+        f'<option value="{escape(key)}">{escape(METHODS.get(key, key))}</option>'
+        for key in ordered
+    )
+
+
+def entry(item, windows):
+    question = item["case"]
+    decision = item["decision"]
+    passage = windows[item["top5"][0]]
+    status = decision["status"]
+    missed = status == "answer" and not item["metrics"].get("verified_correct")
+    label = "metric miss" if missed else status
+    reference = ", ".join(question["answers"]) or "unsupported"
+    spans = " / ".join(span or "—" for span in decision["spans"])
+    parts = [f"""
+<details data-mode="{escape(item['mode'])}" data-status="{escape(status)}" data-label="{escape(label)}">
+  <summary><small>{escape(label.upper())}</small> &nbsp; {escape(question['question'])}</summary>
+  <p>Reference &nbsp; {escape(reference)} · {escape(question['source'] or 'no report')}</p>
+  <p>FLAN-T5 &nbsp; {escape(item['result']['raw'])}<br>Reader spans &nbsp; {escape(spans)}</p>
+  <p>{escape(decision.get('reason', ''))}</p>
+  <h2>{escape(passage['committee'])}</h2>
+  <p>{escape(passage['title'])} · {escape(passage['id'])}</p>
+  <blockquote>{escape(passage['text'])}</blockquote>"""]
+    for other in decision.get("alternatives", [])[1:]:
+        parts.append(f"<h2>{escape(other['committee'])}</h2><blockquote>{escape(other['quote'])}</blockquote>")
+    parts.append("</details>")
+    return "\n".join(parts)
+
+
 def html(folder):
     decisions = json.loads((folder / "decisions.json").read_text())
     windows = {w["id"]: w for w in json.loads((folder / "windows.json").read_text())}
-    page = """<!doctype html><html lang=en><meta charset=utf-8>
-<meta name=viewport content="width=device-width,initial-scale=1">
-<title>PolicyTrace | Answer audit</title>
+    entries = (entry(item, windows) for item in decisions if item.get("decision"))
+    page = """<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PolicyTrace | Answer review</title>
 <style>
-body{font:16px/1.55 system-ui;max-width:940px;margin:auto;padding:4%;color:#162939;background:#f6f7f4}
-h1{letter-spacing:-.04em;margin:6px 0}h2{font-size:17px;color:#185e5b}
-details{padding:16px;background:white;border:1px solid #d7ded8;margin:10px 0;border-radius:8px}
-summary{cursor:pointer;font-weight:600}small{font-weight:650;color:#18645c}
-input,select{padding:10px;max-width:90%;margin:4px;font:inherit}blockquote{margin:12px 0;padding:12px;border-left:3px solid #bd833b;background:#fcf8ed}
-</style><small>POLICYTRACE / CONGRESSIONAL REPORTS</small><h1>Answer audit</h1>
-<p>Inspect the first retrieved passage, the raw model output and the final decision. A matching span may still be irrelevant.</p>
-<input type=search id=query aria-label="Search" placeholder="Search questions or evidence">
-<select id=method aria-label="Method"><option>hybrid</option><option>body</option></select>
-<select id=outcome aria-label="Decision"><option>all</option><option>answer</option><option>abstain</option><option>review</option><option>metric miss</option></select>
-<p id=count></p>"""
-    for item in decisions:
-        if not item.get("decision"):
-            continue
-        q = item["case"]
-        w = windows[item["top5"][0]]
-        decision = item["decision"]
-        status = decision["status"]
-        error = status == "answer" and not item["metrics"].get("verified_correct")
-        label = "metric miss" if error else status
-        gold = ", ".join(q["answers"]) or "unsupported"
-        page += f"""<details data-mode="{escape(item['mode'])}" data-status="{escape(status)}" data-label="{escape(label)}">
-<summary><small>{escape(label.upper())}</small> &nbsp; {escape(q['question'])}</summary>
-<p>Reference &nbsp; {escape(gold)} · {escape(q['source'] or 'no report')}</p>
-<p>FLAN-T5 &nbsp; {escape(item['result']['raw'])}<br>Reader spans &nbsp;
-{escape(' / '.join(x or '—' for x in decision['spans']))}</p>
-<p>{escape(decision.get('reason',''))}</p>
-<h2>{escape(w['committee'])}</h2><p>{escape(w['title'])} · {escape(w['id'])}</p>
-<blockquote>{escape(w['text'])}</blockquote>"""
-        for alt in decision.get("alternatives", [])[1:]:
-            page += f"<h2>{escape(alt['committee'])}</h2><blockquote>{escape(alt['quote'])}</blockquote>"
-        page += "</details>"
-    page += """<script>
-const field=id=>document.getElementById(id);
-function filter(){
- let n=0;
- for (const d of document.querySelectorAll('details')){
- const choice=field('outcome').value;
- d.hidden=d.dataset.mode!==field('method').value ||
- !['all',d.dataset.status,d.dataset.label].includes(choice) ||
- !d.textContent.toLowerCase().includes(field('query').value.toLowerCase());
- if(!d.hidden)n++;
- }
- field('count').textContent=n+' questions';
+body {font:16px/1.55 system-ui; max-width:940px; margin:auto; padding:4%; color:#162939; background:#f6f7f4}
+h1 {letter-spacing:-.04em; margin:6px 0}
+h2 {font-size:17px; color:#185e5b}
+details {padding:16px; background:white; border:1px solid #d7ded8; margin:10px 0; border-radius:8px}
+summary {cursor:pointer; font-weight:600}
+small {font-weight:650; color:#18645c}
+form {display:flex; gap:12px; flex-wrap:wrap}
+input, select {display:block; padding:10px; max-width:100%; box-sizing:border-box; font:inherit}
+blockquote {margin:12px 0; padding:12px; border-left:3px solid #bd833b; background:#fcf8ed}
+</style>
+<small>POLICYTRACE</small>
+<h1>Which passage led to this answer?</h1>
+<p>Open a question to compare the two readers with the first passage.
+A metric miss means the answer failed the reference or passage check. A difference in wording can be enough.</p>
+<form onsubmit="return false">
+  <label>Search<input type="search" id="query" placeholder="Question or passage"></label>
+  <label>Search method<select id="method">
+""" + method_options(decisions) + """
+  </select></label>
+  <label>Decision<select id="outcome">
+    <option value="all">All decisions</option>
+    <option value="answer">Answered</option>
+    <option value="abstain">Abstained</option>
+    <option value="review">Flagged for review</option>
+    <option value="metric miss">Metric miss</option>
+  </select></label>
+</form>
+<p id="count" aria-live="polite"></p>
+""" + "\n".join(entries) + """
+<script>
+const field = id => document.getElementById(id)
+const items = document.querySelectorAll('details')
+
+function filter() {
+    const method = field('method').value
+    const choice = field('outcome').value
+    const query = field('query').value.trim().toLowerCase()
+    let count = 0
+    for (const item of items) {
+        const {mode, status, label} = item.dataset
+        item.hidden = mode !== method || !['all', status, label].includes(choice)
+            || !item.textContent.toLowerCase().includes(query)
+        if (!item.hidden) count++
+    }
+    field('count').textContent = count === 1 ? '1 question' : count + ' questions'
 }
-document.addEventListener('input',filter);filter();
-</script></html>"""
+
+document.addEventListener('input', filter)
+filter()
+</script>
+</html>
+"""
     (folder / "audit.html").write_text(page, encoding="utf8")
 
 

@@ -35,7 +35,7 @@ The [Senate pilot](v4/README.md) covers 20 reports. Of the 100 questions, 80 hav
 | Verified answer matched the reference and had supporting text | 14/80 | 20/80 |
 | Abstained on unsupported questions after verification | 19/20 | 20/20 |
 
-Hybrid search found supporting text in the first five passages for **70 of 80** questions. Only **24** made it through verification. Of those, **20** matched the reference and cited a supporting passage.
+Hybrid search found supporting text in the first five passages for **70 of 80** questions. It answered 23 of those 70. It also answered [one question about royalties](v4/questions.json#L83-L89) even though none of the first five passages met the support rule. That brings the total to **24 answers**, of which **20** matched the reference and cited a supporting passage.
 
 The [questions and labels](v4/questions.json) are AI-authored and await [independent review](v4/REVIEW.md). Several prompts follow the same template. The unsupported questions ask about 2026 outcomes in 2024 reports, which makes them relatively easy to spot. These are exploratory results from one run.
 
@@ -73,7 +73,7 @@ PYTHONPATH=../v3 python audit.py
 python ../tools/review.py out
 ```
 
-Open `out/audit.html` inside `v4` and search for `S. 616` under `hybrid`. The [workflow](.github/workflows/v4.yml) also saves the raw passages and decisions. To inspect a downloaded run, use `python tools/review.py PATH_TO_EXTRACTED_FOLDER` from the root. See `decisions.json` for both retrieval methods.
+Open `out/audit.html` inside `v4` and search for `S. 616`. Switch between **Hybrid search** and **MiniLM on passage text** to inspect what each method found. The [workflow](.github/workflows/v4.yml) saves the raw passages and decisions. To inspect a downloaded run, use `python tools/review.py PATH_TO_EXTRACTED_FOLDER` from the root.
 
 ## Earlier experiments
 
@@ -104,7 +104,7 @@ python run.py
 python ../tools/review.py out
 ```
 
-See `out/comparison.md` for all five methods. The [earlier run](https://github.com/Karthaveerya/PolicyTrace/actions/runs/50445118201) evaluated generation for only body BM25 and hybrid. Its [methods](METHODS.md), [questions](v3/questions.json), [decisions](results/congress/decisions.csv) and [metrics](results/congress/summary.json) are archived separately.
+See `out/comparison.md` for all five methods. The [earlier run](https://github.com/Karthaveerya/PolicyTrace/actions/runs/50445118201) evaluated generation for only body BM25 and hybrid. See [how the runs differ](METHODS.md), the [questions](v3/questions.json) and the earlier run’s [decisions](results/congress/decisions.csv) and [metrics](results/congress/summary.json).
 
 </details>
 

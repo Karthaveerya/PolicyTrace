@@ -1,56 +1,61 @@
-# PolicyTrace v2
+# PolicyTrace v2 · Why did the system skip the best match?
 
-**Follow-up experiment · 19 December 2026**  
-This AI-assisted extension of [PolicyTrace](https://github.com/Karthaveerya/PolicyTrace) investigates where retrieval succeeds but citation selection fails. The original prototype used eight fictional development cases. This new experiment uses 100 templated development questions and was conducted separately. It does not establish any earlier benchmark, independent test result or reduction in wrong committee attributions.
+Ask “Who discussed competitive warehousing?” and the combined search ranks the [Shanta Kumar note](reports/Kumar.md#L12) first. The answer is still empty.
 
-Open **report.html** locally to search the 100 cases, inspect the top five results, and compare citations against the expected notes.
+The note says “competitive outsourcing for stocking operations”. After common words are removed from the question, only `competitive` and `warehousing` remain. One matches, so the note scores 50% on word overlap. The [filter](pipeline.py) requires 75%.
 
-## Evidence
-
-The five links in sources.psv point to public releases from India's Press Information Bureau. The releases summarize the Shanta Kumar, Bibek Debroy (interim), C. Rangarajan (financial inclusion), V. Kelkar and Ratan Watal committees. The corpus contains four short AI-written paraphrases per release. The quotes and line IDs in the program refer to these local paraphrases, not original government wording. Read the linked release for full context. The notes describe historical proposals, not current policy.
-
-prepare.py creates Markdown sections and 100 prompts from notes.psv. There are 20 heading queries, 20 with a committee name, 20 paraphrases, 20 questions assigning a topic to another committee, 10 dual-topic queries and 10 absent topics. The labels are assigned by construction. Some topics overlap and other labels may be defensible. Unanswerable means unsupported by this small collection. The labels were not independently reviewed. Closely related questions reuse facts and heading words, so this design favors heading-based retrieval. Do not treat the 100 prompts as independent samples.
-
-## Results
-
-| Mode | All expected notes in top five | Exact citation sets | No response on answerable cases | Correct abstentions |
-| --- | ---: | ---: | ---: | ---: |
-| BM25 body only | 39/70 | 32/100 | 61/70 | 30/30 |
-| BM25 with headings | 63/70 | 71/100 | 20/70 | 30/30 |
-| Character TF-IDF with 12-dimensional truncated SVD | 65/70 | 71/100 | 20/70 | 30/30 |
-| Reciprocal rank fusion of heading BM25 and SVD | 66/70 | 71/100 | 20/70 | 30/30 |
-
-Each query uses up to five candidates. Explicit dual-topic prompts interleave the two ranked lists. The lexical filter keeps candidates with at least 75% query token coverage, then retains ties at the highest coverage per part. Body-only filtering also omits headings, so the comparison changes both indexing and filtering. Multiple retained notes trigger review. Partial evidence is marked separately. The system does not judge contradictions.
-
-Exact citation sets include the 30 empty sets. On 60 single-target questions the body baseline returned evidence on only five, compared with 40 for each other method. No returned set on these questions included a wrong committee. Incorrect passage selection within the right committee still counts against citation accuracy. There is no measured improvement in wrong committee rate.
-
-Fusion retrieved the expected note in 16 of 20 paraphrase cases but abstained on all 20. Comparing paraphrase-sensitive evidence selection against the same threshold on fresh, independently labelled questions is a useful next experiment.
-
-## Reproduce on Python 3.12
-
-Run from the project directory. No API key, Docker or model download is needed for the recorded runs.
+Try a second question using the section heading. Both searches find the same note, but only the second returns it.
 
 ```sh
-python -m venv .venv
-source .venv/bin/activate
+cd benchmark
 python -m pip install -r requirements.txt
+python pipeline.py "Who discussed competitive warehousing?" --mode fusion
+python pipeline.py "What did Kumar say about storage contracts?" --mode fusion
+```
+
+You can also open [report.html](report.html) locally and choose **Fusion retrieved all but abstained**. The combined search found the expected note for 16 of 20 paraphrases. The filter rejected all 20.
+
+## What the development set measures
+
+This AI-assisted follow-up from December 19, 2026 uses [20 short notes](notes.psv) based on [five releases](sources.psv) from India's Press Information Bureau. Each release covers a committee led by Shanta Kumar, Bibek Debroy, C. Rangarajan, V. Kelkar or Ratan Watal. Citations point to AI-written paraphrases in this directory. Check the original releases for the wording and scope of the historical proposals.
+
+[The generator](prepare.py) creates 100 questions from those same notes. It uses 20 topic questions, 20 named-committee questions, 20 paraphrases, 20 wrong-premise questions, 10 questions about two topics and 10 about missing topics. The templates often reuse headings, giving methods that include headings an advantage. Labels come from those templates and haven't had independent review.
+
+| Method | All expected notes in first five | Exact citation sets | Answerable but skipped | Correct abstentions |
+| --- | ---: | ---: | ---: | ---: |
+| BM25 on body | 39/70 | 32/100 | 61/70 | 30/30 |
+| BM25 with headings | 63/70 | 71/100 | 20/70 | 30/30 |
+| Character TF-IDF with 12 SVD components | 65/70 | 71/100 | 20/70 | 30/30 |
+| Combined BM25 and SVD rankings | 66/70 | 71/100 | 20/70 | 30/30 |
+
+Each method gets 30 of its exact matches by correctly returning no citations for the 30 unsupported questions. Among the 60 questions asking for a single note, body BM25 gave evidence for five. The other methods each gave evidence for 40. None of those answers named the wrong committee, so the experiment can't establish a reduction in committee errors.
+
+For two-topic questions the search alternates candidates from each ranking before keeping five. The filter retains ties at the best passing overlap per topic. It can flag several matches or mark an answer partial. It doesn't resolve conflicts between sources.
+
+## Repeat the development run
+
+After the first commands above, stay in `benchmark/` with Python 3.12. The two BM25 modes work with the standard library alone.
+
+```sh
 python -m unittest -v
-python pipeline.py "What did Debroy say about railway regulation?"
 OPENBLAS_NUM_THREADS=1 python evaluate.py --output rerun
 ```
 
-The saved results contain input hashes, per-case outputs, category totals and error flags. Compare rerun/ with results/. The two BM25 modes work with the Python standard library alone. To rebuild the fixtures use python prepare.py. To regenerate the viewer from results/ use python report.py. Changes to the corpus require reviewing all line-based labels.
+Compare `rerun/` against [results](results). Each file records input hashes, per-question decisions and counts by category. The [challenge](CHALLENGE.md) reuses these notes with different questions. It also has a separate neural comparison.
 
-## Optional neural retrieval and generation
+To rebuild the development fixtures, run `python prepare.py`. Check line-based labels if the notes change. Running `python report.py` rebuilds the viewer from `results/`.
 
-These paths were implemented but not included in the measured runs. Install requirements-neural.txt for the neural modes. The first use downloads MiniLM and, for rerank, a cross-encoder. Neural mode uses cosine similarity. Rerank fuses BM25 and MiniLM rankings before cross-encoder scoring of up to 12 candidates.
+<details>
+<summary>Optional neural search and local generation</summary>
+
+The table above covers four methods. These commands add MiniLM and cross-encoder reranking to the development run. The first use downloads model weights. Reranking combines BM25 and MiniLM results and scores up to 12 candidates.
 
 ```sh
 python -m pip install -r requirements-neural.txt
 python evaluate.py --modes neural rerank --output neural-results
 ```
 
-For optional generation, run a local Ollama server and install the selected model. No external inference endpoint is used.
+To test generation with a local Ollama server, run
 
 ```sh
 ollama pull qwen2.5:1.5b
@@ -58,12 +63,6 @@ python pipeline.py "What did Debroy say about railway regulation?" --mode rerank
 python evaluate.py --modes rerank --ollama qwen2.5:1.5b --output generated-results
 ```
 
-Only single-passage answers are sent for generation. The validator checks the returned ID and exact excerpt. It cannot establish that the answer logically follows. The generation counters track requests, valid excerpts and citations to expected notes separately from retrieval. Review generated text manually before claiming factual accuracy. Unit tests mock the local model response.
+Only single-passage answers reach the model. [The scorer](evaluate.py) records whether generation ran, whether the returned ID and quotation were valid, and whether the ID was expected. A valid quote can still lead to the wrong answer. The [tests](test_v2.py) use mock responses.
 
-## Files
-
-- engine.py adapts the original PolicyTrace indexing code.
-- pipeline.py implements retrieval, evidence selection and optional generation.
-- evaluate.py scores decisions without passing target IDs to retrieval.
-- test_v2.py covers evidence, source links, attribution errors, abstention and mocked generation.
-- report.py builds the self-contained HTML viewer.
+</details>
