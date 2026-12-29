@@ -39,13 +39,14 @@ Hybrid search found supporting text in the first five passages for **70 of 80** 
 
 The [questions and labels](v4/questions.json) are AI-authored and await [independent review](v4/REVIEW.md). Several prompts follow the same template. The unsupported questions ask about 2026 outcomes in 2024 reports, which makes them relatively easy to spot. These are exploratory results from one run.
 
-## Three cases worth inspecting
+## Four cases worth inspecting
 
 | Question | What happened |
 | --- | --- |
 | [Q84 · S. 616](v4/questions.json#L668-L674) | Both readers picked the witness. The correct committee and a genuine quote still led to the wrong person. |
 | [Q54 · S. 3698](v4/questions.json#L428-L434) | The model produced “Peters” from a passage about S. 3067. The name matched the reference for the wrong reason. The second reader found no answer in that passage, so the system abstained. |
 | [Q51 · Words Matter bill](v4/questions.json#L403-L409) | The readers agreed on “Title 11” and the reference was “11”. The exact-match rule marked it wrong. |
+| [Q7 · Wounded Knee bill](v4/questions.json#L50-L58) | Asked for the Senate bill number (S. 2088), the model returned the House number (H.R. 3371). Both appeared in the cited passage. The second reader found no answer there, so the system [abstained](results/v4/q7-hybrid.json). |
 
 The last case shows why the four verified answers that missed the scoring rule need individual review. The [recorded scores](results/v4/summary.json) include all four misses.
 
