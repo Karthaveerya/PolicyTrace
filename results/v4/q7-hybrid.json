@@ -1,0 +1,55 @@
+{
+  "mode": "hybrid",
+  "case": {
+    "question": "Which Senate bill number accompanies the report on the Wounded Knee sacred site?",
+    "source": "118srpt208",
+    "anchor": "memorial",
+    "answers": [
+      "S. 2088",
+      "2088"
+    ]
+  },
+  "top5": [
+    "118srpt208:6054-6771",
+    "118srpt208:5615-6360",
+    "118srpt208:6471-7182",
+    "118srpt208:1-1254",
+    "118srpt208:6902-7635"
+  ],
+  "result": {
+    "raw": "H.R. 3371",
+    "citation": {
+      "answer": "H.R. 3371",
+      "passage": "118srpt208:6054-6771",
+      "committee": "Senate Committee on Indian Affairs",
+      "url": "https://www.govinfo.gov/content/pkg/CRPT-118srpt208/html/CRPT-118srpt208.htm",
+      "section": "LEGISLATIVE HISTORY",
+      "title": "WOUNDED KNEE MASSACRE MEMORIAL AND SACRED SITE ACT",
+      "quote": "2088. On November 15, 2023, the Committee met at a duly \nconvened business meeting and ordered S. 2088 reported \nfavorably, without amendment, by voice vote.\n    On May 16, 2023, Representative Johnson (R-SD) introduced \nH.R. 3371, the Wounded Knee Massacre Memorial and Sacred Site \nAct, an identical bill to S. 2088. On the same day, H.R. 3371 \nwas referred to the House Committee on Natural Resources. On \nMay 22, 2023, the bill was further referred to the Subcommittee \non Indian and Insular Affairs. On June 7, 2023, the \nSubcommittee held a hearing and received testimony on H.R. \n3371. On June 13, 2023, the Subcommittee discharged and the \nCommittee considered H.R. 3371, which was ordered reported \nfavorably"
+    }
+  },
+  "decision": {
+    "status": "abstain",
+    "reason": "No independent span in first passage",
+    "spans": [
+      null,
+      null,
+      "H.R. \n3371"
+    ]
+  },
+  "metrics": {
+    "answerable": 1,
+    "first_support": 1,
+    "top5_support": 1,
+    "wrong_report_first": 0,
+    "raw_exact": 0,
+    "answered": 1,
+    "supported_exact": 0,
+    "wrong_committee_first": 0,
+    "wrong_committee_cited": 0,
+    "review": 0,
+    "verified_answered": 0,
+    "verified_correct": 0,
+    "verified_wrong_committee": 0
+  }
+}
